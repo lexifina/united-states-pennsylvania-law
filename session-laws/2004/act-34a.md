@@ -1,0 +1,17 @@
+# EVERHART MUSEUM - OPERATING EXPENSES
+
+Act of Jul. 12, 2004, P.L. 2037, No. 34A (Cl. 84)
+
+AN ACT
+
+Making an appropriation to the Everhart Museum in Scranton for operating expenses.
+
+The General Assembly of the Commonwealth of Pennsylvania hereby enacts as follows:
+
+Section 1. The sum of $42,000 is hereby appropriated to the Everhart Museum in Scranton for the fiscal year July 1, 2004, to June 30, 2005, for operating expenses, including maintenance and the purchase of apparatus, supplies and equipment.
+
+Section 2. Payments to the Everhart Museum on account of the appropriation provided in section 1 shall be made quarterly by the Executive Director of the Pennsylvania Historical and Museum Commission.
+
+Section 3. The Everhart Museum shall provide full, complete and accurate information as may be required by the Pennsylvania Historical and Museum Commission or the chairman or the minority chairman of the Appropriations Committee of the Senate or the chairman or the minority chairman of the Appropriations Committee of the House of Representatives.
+
+Section 4. This act shall take effect July 1, 2004, or immediately, whichever is later.
