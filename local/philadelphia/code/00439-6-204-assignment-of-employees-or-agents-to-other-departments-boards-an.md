@@ -1,0 +1,9 @@
+# § 6-204. Assignment of Employees or Agents to Other Departments, Boards and Commissions.
+
+The Department of Collections shall assign its own employees to any department, in addition to the Department of Licenses and Inspections, and to any board and commission which receives money due to the City with regularity and in such volume as to warrant the full-time assignment of such employees. In any case in which any such department or any board or commission shall receive City money irregularly and in volume not sufficient to warrant the assignment of employees of the Department to such other department, board or commission, the Department shall designate one or more of the employees of such other department, board or commission as the agents of the Department who may receive money on behalf of the City. Such agents shall be appropriately bonded, shall issue official receipts for any money received by them, and shall daily transmit to the Department all moneys received, together with copies in duplicate of the receipts issued by them. The Department shall retain one copy of all such receipts, and shall forthwith deliver to the Auditing Department the other copy.
+
+**ANNOTATION**
+
+Sources: The Fiscal Code of 1929, Act of April 9, 1929, P.L. 343, Section 210, as amended.
+
+Purposes: Employees of the Department of Collections are, as a general rule, to collect any form of City revenues. See Annotation to Section6-201. Where the amount of revenues to be collected by any agency warrants it, a full-time employee of the Department of Collections is to be assigned to such agency. Otherwise, the Department of Collections has the responsibility of designating an employee of the agency to act as agent of the Department for this purpose. Strict accounting requirements are imposed in such instances and the employee must be appropriately bonded.
