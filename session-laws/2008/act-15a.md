@@ -1,0 +1,15 @@
+# BURN FOUNDATION - OUTPATIENT AND INPATIENT TREATMENT
+
+Act of Jul. 4, 2008, P.L. 1705, No. 15A (Cl. 84)
+
+AN ACT
+
+Making an appropriation to the Burn Foundation, Philadelphia, for outpatient and inpatient treatment.
+
+The General Assembly of the Commonwealth of Pennsylvania hereby enacts as follows:
+
+Section 1. The sum of $413,000 is hereby appropriated to the Burn Foundation, Philadelphia, for the fiscal year July 1, 2008, to June 30, 2009, for outpatient and inpatient treatment. Payment of this appropriation shall be made by the Secretary of Health in equal quarterly payments.
+
+Section 2. The Burn Foundation, Philadelphia, shall provide full, complete and accurate information as may be required by the Department of Health or the chairman or the minority chairman of the Appropriations Committee of the Senate or the chairman or the minority chairman of the Appropriations Committee of the House of Representatives.
+
+Section 3. This act shall take effect July 1, 2008, or immediately, whichever is later.
