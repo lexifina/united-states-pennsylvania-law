@@ -1,0 +1,7 @@
+# PM-314.3 Structural assessment rating:
+
+A rating system conforming to the following criteria shall be used in the structural assessment report to describe the overall condition of the pier or other waterfront structure:
+
+1. **Safe** - No visible damage or only minor to moderate defects or deterioration observed, but no overstressing observed. Structural elements may show very minor deterioration, but no overstressing observed. No repairs are required.
+2. **Safe with a Repair and Maintenance Program** - All primary structural elements are sound but minor to moderate defects or deterioration observed. Areas of moderate to advanced deterioration may be present but do not significantly reduce the load-bearing capacity of the structure. Repairs are recommended and may need to be carried out with moderate urgency.
+3. **Unsafe** - Advanced deterioration, overstressing, or breakage may have significantly affected the load-bearing capacity of primary structural components. Local failures are possible and loading restrictions may be necessary. Repairs may need to be carried out on a high-priority basis. The structure, or a portion thereof, must be posted with maximum permitted live load certificate(s) and the use restricted or portions barricaded until repairs are completed. Where widespread failure is possible, all occupancy must cease immediately and the structure barricaded and posted. The pier or other waterfront structure, or a portion thereof, must remain closed until repairs are completed and the structure deemed Safe.
