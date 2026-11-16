@@ -1,0 +1,3 @@
+# § 3-306. Citizenship and Residence. 83
+
+All officers and employees of the City shall be citizens of the United States. It shall not be necessary for the Managing Director, the Director of Finance, the Personnel Director, any appointed department head or any other employee not in the civil service to be a resident of the City at the time of the officer’s or employee’s appointment but residence in the City must be acquired within six months thereafter. Appointed members of boards and commissions shall be residents of the City or of a county of the Commonwealth of Pennsylvania adjacent to the City.
