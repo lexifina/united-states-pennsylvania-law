@@ -1,0 +1,15 @@
+# § 9-2806. Lease and Other Property Owner or Manager Requirements.
+
+(1) Upon notification to a property owner or manager by a student pursuant to Section 9-2802 that the lessee or tenant of a residence located in an Educational Housing District is a student, the property owner or manager shall:
+
+(a) provide the student with a copy of Chapters 10-1800 and 9-2800 of this Code;
+
+(b) determine, by September 1 of each year and maintain a current list of, the name and address of each student lessee or tenant to the college or university at which the student is enrolled if such college or university has a substantial portion of its facilities located in an Educational Housing District and provide, upon the written request of a college or university, a verification of the student(s) who resides at such property; and
+
+(c) determine whether the student lessee or tenant owns, operates or controls a vehicle kept at or near the leased property, and, if the student owns, operates or controls one or more vehicles, determine the year, make, license tag number and model of the vehicle. The property owner or manager shall provide the college or university at which the student is enrolled the information regarding the vehicle he or she obtains, if the college or university requests in writing a verification of vehicles owned, operated or controlled by students enrolled in such college or university.
+
+(2) The property owner or manager shall include in any lease with a student for a property in an Educational Housing District a provision stating that, if the student is determined to be in violation of any of the provisions referenced in Section 10-1802 three times during any one year period in connection with conduct at the residence leased to the student, the property owner or manager has cause to evict the student from the property. The lease shall also include a provision stating that the student has received a copy of the referenced Chapters of the Code and has read them, which provision must be specifically signed by the student. Nothing in this subsection shall prevent the property owner or manager from invoking any lawful remedies under the lease or otherwise, including eviction at any time upon violation of any lease provision, as may be permitted by law based on the behavior of the student.
+
+(3) At the time the lease is signed, the property owner or manager shall ask, and the student tenant shall provide, the names of all individuals residing, on a full or part-time basis, at the property. The names of all such residents shall be specifically stated in the lease and, after the lease is signed, must be added to the lease within 5 days of the individual becoming a resident of the property. The property owner or manager shall, by September 1 of each year, provide the name and address of each student residing at the property, including the student lessee, to the college or university at which such student is enrolled, and shall provide the college or university updated information upon receiving it from the student residents of the property, upon the written request of the college or university.
+
+---
