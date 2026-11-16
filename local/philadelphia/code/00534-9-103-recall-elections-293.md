@@ -1,0 +1,7 @@
+# § 9-103. Recall Elections. 293
+
+(1) If the incumbent against whom a recall petition is directed does not resign from the incumbent’s office within ten days after notice of the filing of such petition shall have been given to the incumbent, the board having jurisdiction over elections in the City shall arrange a recall election. If a regular or special recall election is to be held not less than thirty days nor more than ninety days after the ten days have expired, the recall question shall be placed before the electors at such an election. Otherwise a special recall election shall be fixed for a date not earlier than thirty days nor later than ninety days after the ten days have expired. The incumbent against whom a recall petition is directed may resign at any time prior to the recall election and thereupon the election shall not be held.
+
+(2) The following question shall be presented to each elector in a recall election: “Shall (name of officer) be recalled and removed from the office of (name of office)?” The above question shall appear as to every officer whose recall is to be voted upon and provision shall be made for the elector to vote “Yes” or “No” on the question.
+
+(3) If a majority of the registered electors who vote on the question at a recall election shall vote “Yes”, the incumbent shall be deemed recalled and removed from office, but if a majority of the registered electors shall vote “No”, the incumbent shall remain in office.
