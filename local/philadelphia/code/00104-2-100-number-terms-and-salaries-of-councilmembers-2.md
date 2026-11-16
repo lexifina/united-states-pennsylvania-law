@@ -1,0 +1,3 @@
+# § 2-100. Number, Terms and Salaries of Councilmembers. 2
+
+The Council shall consist of seventeen members, of whom ten shall be elected from districts and seven from the City at large. The terms of councilmembers shall be four years from the first Monday of January following the year in which they were elected except that a councilmember elected to fill a vacancy shall serve only for the balance of the unexpired term. Each councilmember shall receive a salary at the rate of $9,000 per annum, or such other sum as the Council shall from time to time ordain, and the President of Council shall receive in addition a salary at the rate of $1,000 per annum, or such other sum as the Council shall from time to time ordain.
