@@ -1,0 +1,7 @@
+# § 9-6302. Prohibited Conduct.
+
+(1) It is unlawful for any person to engage in unfair methods of competition or unfair or deceptive acts or practices in the conduct of any trade or commerce directly or indirectly impacting one or more individuals in the City.
+
+(2) This provision shall not apply to the extent that the conduct of any provider or user of interactive computer services is exempt from liability pursuant to Section 230 of the Communications Decency Act, codified as 47 U.S.C. § 230. This provision also shall not apply to any publisher of radio, television, or print medium who, in good faith and without knowledge of the falsity or deceptive character thereof, publishes, causes to be published or takes part in the publication of an advertisement for another.
+
+(3) Each individual statement, description, or other representation or omission that constitutes an unfair method of competition or unfair or deceptive act or practice shall give rise to a distinct and independent violation of this Chapter. Violations shall be further multiplied by one of the following, whichever is greater: (a) the number of days on which an individual statement, description or other representation or omission that constitutes an unfair method of competition or unfair or deceptive act or practice is distributed, broadcast, posted, published, or otherwise exposed to the public, or (b) the number of Philadelphia consumers reached by such statement, description or other representation or omission.
