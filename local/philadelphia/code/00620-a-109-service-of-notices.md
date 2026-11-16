@@ -1,0 +1,3 @@
+# § A-109. Service of Notices.
+
+Whenever reports or notices are now required or given, or papers or documents furnished or served by any person to or upon any office, department, board, commission, bureau or division, or deputy, assistant, officer, agent or other subordinate or employee thereof abolished by this charter, the same shall be made, given, furnished or served in the same manner to or upon the office, department, board or commission upon which are now conferred or imposed by this charter the rights, powers and duties now exercised or discharged by such office, department, board, commission, bureau or division, or deputy, assistant, officer, agent or other subordinate or employee thereof, and every penalty for failure to do so shall continue in effect.
