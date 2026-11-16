@@ -1,0 +1,4 @@
+# § 19-3604. Retaliatory Action Prohibited.
+
+(1) No employer shall discharge, demote, suspend, threaten, harass or in any other manner discriminate against an employee in the terms and conditions of employment because of lawful acts done by the employee in furtherance of an action under this Chapter, including investigation for, initiation of, testimony for, or other assistance in an action filed or to be filed under this Chapter.
+(2) Any employee who is found to have suffered retaliatory action as defined in subsection 19-3604(1) shall be entitled to all relief necessary to make the employee whole. Such relief shall include reinstatement with the same seniority status such employee would have had but for the discrimination, back pay, interest on the back pay, and compensation for any special damages sustained as a result of the discrimination, including litigation costs and reasonable attorneys’ fees.
