@@ -1,0 +1,3 @@
+# § 3-910. Art Commission. 123
+
+The Art Commission shall be composed of eight appointed members and the Commissioner of Public Property. Of the appointed members, one each shall be a painter, a sculptor, an architect, a landscape architect, a member of the Commission on Parks and Recreation, and an experienced business executive, and two shall be members of a faculty or governing body of a school of art or architecture. In all matters within the jurisdiction of the Commission pertaining to work under the special charge of any department of the City, the head of such department shall also for the time being act as a member but shall have no vote.
