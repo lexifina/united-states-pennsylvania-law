@@ -1,0 +1,9 @@
+# § 9-6809. Enforcement and Penalties.
+
+(1) Any Security Employer who violates any provision of this Section, or the regulations promulgated pursuant to this Section, shall be subject to a fine in the amount of five hundred dollars ($500). The penalties imposed pursuant to this section shall be imposed on a per Security Employee and per instance basis for each violation. The penalties prescribed by this Section shall be in addition to the penalties or remedies provided under other applicable laws and regulations.
+
+(2) Any person performing work as a Security Employee, or any representative of such person, including a collective bargaining representative, may file a complaint with the Agency to enforce the provisions of this Section.
+
+(3) In addition to the City, any person performing work as a Security Employee who is aggrieved by a violation of this Chapter or any entity a member of which is aggrieved by a violation of this Chapter may bring a civil action in a court of competent jurisdiction against an employer to enforce the requirements of this Chapter. Nothing in this Chapter or its implementing regulations shall be construed to require a complaint to be filed with the Agency before bringing an action in court. Upon prevailing in an action brought pursuant to this Section, the aggrieved person shall be entitled to such legal or equitable relief as may be appropriate to remedy the violation. The aggrieved person shall be entitled to an award of reasonable attorney’s fees and costs.
+
+(4) The provisions of subsection 9-6809(3) shall not apply if a Security Employer has established, through collective bargaining with a duly authorized bargaining representative of a unit of Security Employees, provisions that provide comparable rights and remedies through a grievance and binding arbitration process.
