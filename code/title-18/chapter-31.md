@@ -1,0 +1,863 @@
+# Title 18: CRIMES AND OFFENSES - Chapter 31 (relating to sexual offenses).
+
+Chapter 31 (relating to sexual offenses).
+
+Section 4302 (relating to incest).
+
+Section 4304 (relating to endangering welfare of children), if the offense involved sexual contact with the victim.
+
+Section 6301(a)(1)(ii) (relating to corruption of minors).
+
+Section 6312(b) (relating to sexual abuse of children).
+
+Section 6318 (relating to unlawful contact with minor).
+
+Section 6320 (relating to sexual exploitation of children).
+
+18c3104v
+
+(May 18, 1976, P.L.120, No.53, eff. 30 days; June 28, 2019, P.L.214, No.24, eff. 60 days)
+
+Cross References. Section 3104 is referred to in section 3018 of this title.
+
+18c3105s
+
+§ 3105. Prompt complaint.
+
+Prompt reporting to public authority is not required in a prosecution under this chapter: Provided, however, That nothing in this section shall be construed to prohibit a defendant from introducing evidence of the complainant's failure to promptly report the crime if such evidence would be admissible pursuant to the rules of evidence.
+
+18c3105v
+
+(May 18, 1976, P.L.120, No.53, eff. 30 days; Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days)
+
+1995 Amendment. Section 18 of Act 10, 1st Sp.Sess., provided that the amendment of section 3105 shall apply to offenses committed on or after the effective date of Act 10.
+
+18c3106s
+
+§ 3106. Testimony of complainants.
+
+The credibility of a complainant of an offense under this chapter shall be determined by the same standard as is the credibility of a complainant of any other crime. The testimony of a complainant need not be corroborated in prosecutions under this chapter. No instructions shall be given cautioning the jury to view the complainant's testimony in any other way than that in which all complainants' testimony is viewed.
+
+18c3106v
+
+(May 18, 1976, P.L.120, No.53, eff. 30 days; Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days)
+
+1995 Amendment. Section 18 of Act 10, 1st Sp.Sess., provided that the amendment of section 3106 shall apply to offenses committed on or after the effective date of Act 10.
+
+Prior Provisions. Former section 3106, which related to the same subject matter, was added December 6, 1972 (P.L.1482, No.334), and repealed November 21, 1973 (P.L.339, No.115), effective in 60 days.
+
+18c3107s
+
+§ 3107. Resistance not required.
+
+The alleged victim need not resist the actor in prosecutions under this chapter: Provided, however, That nothing in this section shall be construed to prohibit a defendant from introducing evidence that the alleged victim consented to the conduct in question.
+
+18c3107v
+
+(May 18, 1976, P.L.120, No.53, eff. 30 days)
+
+1976 Amendment. Act 53 added section 3107.
+
+18c3121h
+
+SUBCHAPTER B
+
+DEFINITION OF OFFENSES
+
+Sec.
+
+3121. Rape.
+
+3122. Statutory rape (Repealed).
+
+3122.1. Statutory sexual assault.
+
+3123. Involuntary deviate sexual intercourse.
+
+3124. Voluntary deviate sexual intercourse (Repealed).
+
+3124.1. Sexual assault.
+
+3124.2. Institutional sexual assault.
+
+3124.3. Sexual assault by sports official, volunteer or employee of nonprofit association.
+
+3125. Aggravated indecent assault.
+
+3126. Indecent assault.
+
+3127. Indecent exposure.
+
+3128. Spousal sexual assault (Repealed).
+
+3129. Sexual intercourse with animal.
+
+3130. Conduct relating to sex offenders.
+
+3131. Unlawful dissemination of intimate image.
+
+3132. Female mutilation.
+
+3133. Sexual extortion.
+
+18c3121s
+
+§ 3121. Rape.
+
+(a) Offense defined.-- A person commits a felony of the first degree when the person engages in sexual intercourse with a complainant:
+
+(1) By forcible compulsion.
+
+(2) By threat of forcible compulsion that would prevent resistance by a person of reasonable resolution.
+
+(3) Who is unconscious or where the person knows that the complainant is unaware that the sexual intercourse is occurring.
+
+(4) Where the person has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, drugs, intoxicants or other means for the purpose of preventing resistance.
+
+(5) Who suffers from a mental disability which renders the complainant incapable of consent.
+
+(6) (Deleted by amendment).
+
+(b) Additional penalties.-- In addition to the penalty provided for by subsection (a), a person may be sentenced to an additional term not to exceed ten years' confinement and an additional amount not to exceed $100,000 where the person engages in sexual intercourse with a complainant and has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, any substance for the purpose of preventing resistance through the inducement of euphoria, memory loss and any other effect of this substance.
+
+(c) Rape of a child.-- A person commits the offense of rape of a child, a felony of the first degree, when the person engages in sexual intercourse with a complainant who is less than 13 years of age.
+
+(d) Rape of a child with serious bodily injury.-- A person commits the offense of rape of a child resulting in serious bodily injury, a felony of the first degree, when the person violates this section and the complainant is under 13 years of age and suffers serious bodily injury in the course of the offense.
+
+(e) Sentences.-- Notwithstanding the provisions of section 1103 (relating to sentence of imprisonment for felony), a person convicted of an offense under:
+
+(1) Subsection (c) shall be sentenced to a term of imprisonment which shall be fixed by the court at not more than 40 years.
+
+(2) Subsection (d) shall be sentenced up to a maximum term of life imprisonment.
+
+18c3121v
+
+(Dec. 21, 1984, P.L.1210, No.230, eff. 60 days; Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days; Dec. 19, 1997, P.L.621, No.65, eff. 60 days; Dec. 9, 2002, P.L.1350, No.162, eff. 60 days; Dec. 16, 2002, P.L.1953, No.226, eff. 60 days)
+
+2002 Amendments. Act 226 overlooked the amendment by Act 162, but the amendments do not conflict in substance (except for the designation of the offenses in subsecs. (c) and (d) as felonies of the first degree, as to which Act 162 has been given effect) and both have been given effect in setting forth the text of section 3121.
+
+Effective Date. After February 6, 2003, and before February 14, 2003, section 3121 will reflect only the amendment by Act 162, as follows:
+
+§ 3121. Rape.
+
+(a) Offense defined.--A person commits a felony of the first degree when the person engages in sexual intercourse with a complainant:
+
+(1) By forcible compulsion.
+
+(2) By threat of forcible compulsion that would prevent resistance by a person of reasonable resolution.
+
+(3) Who is unconscious or where the person knows that the complainant is unaware that the sexual intercourse is occurring.
+
+(4) Where the person has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, drugs, intoxicants or other means for the purpose of preventing resistance.
+
+(5) Who suffers from a mental disability which renders the complainant incapable of consent.
+
+(b) Additional penalties.--In addition to the penalty provided for by subsection (a), a person may be sentenced to an additional term not to exceed ten years' confinement and an additional amount not to exceed $100,000 where the person engages in sexual intercourse with a complainant and has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, any substance for the purpose of preventing resistance through the inducement of euphoria, memory loss and any other effect of this substance.
+
+(c) Rape of a child.--A person commits a felony of the first degree when the person engages in sexual intercourse with a complainant who is less than 13 years of age.
+
+(d) Rape of a child with serious bodily injury.--A person commits a felony of the first degree when the person engages in sexual intercourse with a complainant who is less than 13 years of age and the complainant suffers serious bodily injury in the course of the offense.
+
+(e) Sentences.--Notwithstanding the provisions of section 1103 (relating to sentence of imprisonment for felony), a person convicted of an offense under:
+
+(1) Subsection (c) shall be sentenced to a term of imprisonment which shall be fixed by the court at not more than 40 years.
+
+(2) Subsection (d) shall be sentenced up to a maximum term of life imprisonment.
+
+Cross References. Section 3121 is referred to in sections 1111, 2709.1, 2714, 3122.1, 3124.1, 3124.2, 3124.3, 3125, 3141, 5702, 5708, 6105, 9122, 9123, 9158 of this title; sections 4321, 5329, 6303, 6304, 6344, 6702, 6711 of Title 23 (Domestic Relations); sections 5551, 5552, 6302, 6358, 6402, 6403, 9717, 9718, 9720.2, 9799.12, 9799.14, 9799.17, 9799.24, 9799.55, 9799.58 of Title 42 (Judiciary and Judicial Procedure); sections 6139, 7122 of Title 61 (Prisons and Parole).
+
+18c3122s
+
+§ 3122. Statutory rape (Repealed).
+
+18c3122v
+
+1995 Repeal. Section 3122 was repealed March 31, 1995 (1st Sp.Sess., P.L.985, No.10), effective in 60 days.
+
+18c3122.1s
+
+§ 3122.1. Statutory sexual assault.
+
+(a) Felony of the second degree.-- Except as provided in section 3121 (relating to rape), a person commits a felony of the second degree when that person engages in sexual intercourse with a complainant to whom the person is not married who is under the age of 16 years and that person is either:
+
+(1) four years older but less than eight years older than the complainant; or
+
+(2) eight years older but less than 11 years older than the complainant.
+
+(b) Felony of the first degree.-- A person commits a felony of the first degree when that person engages in sexual intercourse with a complainant under the age of 16 years and that person is 11 or more years older than the complainant and the complainant and the person are not married to each other.
+
+18c3122.1v
+
+(Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days; Dec. 20, 2011, P.L.446, No.111, eff. 60 days)
+
+Cross References. Section 3122.1 is referred to in sections 3124.2, 3124.3, 3125, 3141, 9122, 9158 of this title; sections 4321, 5329, 6303, 6344 of Title 23 (Domestic Relations); sections 5551, 5552, 6302, 9799.14, 9802 of Title 42 (Judiciary and Judicial Procedure); section 6139 of Title 61 (Prisons and Parole).
+
+18c3123s
+
+§ 3123. Involuntary deviate sexual intercourse.
+
+(a) Offense defined.-- A person commits a felony of the first degree when the person engages in deviate sexual intercourse with a complainant:
+
+(1) by forcible compulsion;
+
+(2) by threat of forcible compulsion that would prevent resistance by a person of reasonable resolution;
+
+(3) who is unconscious or where the person knows that the complainant is unaware that the sexual intercourse is occurring;
+
+(4) where the person has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, drugs, intoxicants or other means for the purpose of preventing resistance;
+
+(5) who suffers from a mental disability which renders him or her incapable of consent; or
+
+(6) (Deleted by amendment).
+
+(7) who is less than 16 years of age and the person is four or more years older than the complainant and the complainant and person are not married to each other.
+
+(b) Involuntary deviate sexual intercourse with a child.-- A person commits involuntary deviate sexual intercourse with a child, a felony of the first degree, when the person engages in deviate sexual intercourse with a complainant who is less than 13 years of age.
+
+(c) Involuntary deviate sexual intercourse with a child with serious bodily injury.-- A person commits an offense under this section with a child resulting in serious bodily injury, a felony of the first degree, when the person violates this section and the complainant is less than 13 years of age and the complainant suffers serious bodily injury in the course of the offense.
+
+(d) Sentences.-- Notwithstanding the provisions of section 1103 (relating to sentence of imprisonment for felony), a person convicted of an offense under:
+
+(1) Subsection (b) shall be sentenced to a term of imprisonment which shall be fixed by the court at not more than 40 years.
+
+(2) Subsection (c) shall be sentenced up to a maximum term of life imprisonment.
+
+(e) Definition.-- As used in this section, the term "forcible compulsion" includes, but is not limited to, compulsion resulting in another person's death, whether the death occurred before, during or after the sexual intercourse.
+
+18c3123v
+
+(Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days; Dec. 9, 2002, P.L.1350, No.162, eff. 60 days; Dec. 16, 2002, P.L.1953, No.226, eff. 60 days)
+
+2002 Amendments. Act 226 overlooked the amendment by Act 162, but the amendments do not conflict in substance (except for the designation of the offenses in subsecs. (b) and (c) as felonies of the first degree, as to which Act 162 has been given effect) and both have been given effect in setting forth the text of section 3123.
+
+Effective Date. After February 6, 2003, and before February 14, 2003, section 3123 will reflect only the amendment by Act 162, as follows:
+
+§ 3123. Involuntary deviate sexual intercourse.
+
+(a) Offense defined.--A person commits a felony of the first degree when the person engages in deviate sexual intercourse with a complainant:
+
+(1) by forcible compulsion;
+
+(2) by threat of forcible compulsion that would prevent resistance by a person of reasonable resolution;
+
+(3) who is unconscious or where the person knows that the complainant is unaware that the sexual intercourse is occurring;
+
+(4) where the person has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, drugs, intoxicants or other means for the purpose of preventing resistance;
+
+(5) who suffers from a mental disability which renders him or her incapable of consent; or
+
+(6) who is less than 16 years of age and the person is four or more years older than the complainant and the complainant and person are not married to each other.
+
+(b) Definition.--As used in this section, the term "forcible compulsion" includes, but is not limited to, compulsion resulting in another person's death, whether the death occurred before, during or after the sexual intercourse.
+
+(c) Involuntary deviate sexual intercourse with a child.--A person commits a felony of the first degree when the person engages in deviate sexual intercourse with a complainant who is less than 13 years of age.
+
+(d) Involuntary deviate sexual intercourse with a child with serious bodily injury.--A person commits a felony of the first degree when the person engages in deviate sexual intercourse with a complainant who is less than 13 years of age and the complainant suffers serious bodily injury in the course of the offense.
+
+(e) Sentences.--Notwithstanding the provisions of section 1103 (relating to sentence of imprisonment for felony), a person convicted of an offense under:
+
+(1) Subsection (c) shall be sentenced to a term of imprisonment which shall be fixed by the court at not more than 40 years.
+
+(2) Subsection (d) shall be sentenced up to a maximum term of life imprisonment.
+
+Cross References. Section 3123 is referred to in sections 1111, 2709.1, 2714, 3124.1, 3124.2, 3124.3, 3125, 3141, 5702, 5708, 6105, 9122, 9123, 9158 of this title; sections 5329, 6303, 6304, 6344, 6711 of Title 23 (Domestic Relations); sections 5551, 5552, 6302, 6358, 6402, 6403, 9717, 9718, 9720.2, 9799.12, 9799.14, 9799.17, 9799.24, 9799.55, 9799.58 of Title 42 (Judiciary and Judicial Procedure); sections 6139, 7122 of Title 61 (Prisons and Parole).
+
+18c3124s
+
+§ 3124. Voluntary deviate sexual intercourse (Repealed).
+
+18c3124v
+
+1995 Repeal. Section 3124 was repealed March 31, 1995 (1st Sp.Sess., P.L.985, No.10), effective in 60 days.
+
+18c3124.1s
+
+§ 3124.1. Sexual assault.
+
+Except as provided in section 3121 (relating to rape) or 3123 (relating to involuntary deviate sexual intercourse), a person commits a felony of the second degree when that person engages in sexual intercourse or deviate sexual intercourse with a complainant without the complainant's consent.
+
+18c3124.1v
+
+(Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days)
+
+1995 Amendment. Act 10, 1st Sp.Sess., added section 3124.1. Section 18 of Act 10, 1st Sp.Sess., provided that section 3124.1 shall apply to offenses committed on or after the effective date of Act 10.
+
+Cross References. Section 3124.1 is referred to in sections 3124.2, 3124.3, 3125, 3141, 5702, 5708, 9122, 9158 of this title; sections 4321, 5329, 6303, 6304, 6344 of Title 23 (Domestic Relations); sections 5551, 5552, 6302, 6307, 6308, 6358, 6402, 6403, 9799.14, 9799.24, 9799.53, 9799.55, 9799.58 of Title 42 (Judiciary and Judicial Procedure); section 6139 of Title 61 (Prisons and Parole).
+
+18c3124.2s
+
+§ 3124.2. Institutional sexual assault.
+
+(a) General rule.-- Except as provided under subsection (a.1) and in sections 3121 (relating to rape), 3122.1 (relating to statutory sexual assault), 3123 (relating to involuntary deviate sexual intercourse), 3124.1 (relating to sexual assault) and 3125 (relating to aggravated indecent assault), a person who is an employee or agent of the Department of Corrections or a county correctional authority, youth development center, youth forestry camp, State or county juvenile detention facility, other licensed residential facility serving children and youth, or mental health or mental retardation facility or institution commits a felony of the third degree when that person engages in sexual intercourse, deviate sexual intercourse or indecent contact with an inmate, detainee, another person being supervised by that person under probation or parole supervision, patient or resident.
+
+(a.1) Institutional sexual assault of a minor.-- A person who is an employee or agent of the Department of Corrections or a county correctional authority, youth development center, youth forestry camp, State or county juvenile detention facility, other licensed residential facility serving children and youth or mental health or mental retardation facility or institution commits a felony of the third degree when that person engages in sexual intercourse, deviate sexual intercourse or indecent contact with an inmate, another person being supervised by that person under probation or parole supervision, detainee, patient or resident who is under 18 years of age.
+
+(a.2) Schools.--
+
+(1) Except as provided in sections 3121, 3122.1, 3123, 3124.1 and 3125, a person who is a volunteer or an employee of a school or any other person who has direct contact with a student at a school commits a felony of the third degree when he engages in sexual intercourse, deviate sexual intercourse or indecent contact with a student of the school.
+
+(2) As used in this subsection, the following terms shall have the meanings given to them in this paragraph:
+
+(i) "Direct contact." Care, supervision, guidance or control.
+
+(ii) "Employee."
+
+(A) Includes:
+
+(I) A teacher, a supervisor, a supervising principal, a principal, an assistant principal, a vice principal, a director of vocational education, a dental hygienist, a visiting teacher, a home and school visitor, a school counselor, a child nutrition program specialist, a school librarian, a school secretary the selection of whom is on the basis of merit as determined by eligibility lists, a school nurse, a substitute teacher, a janitor, a cafeteria worker, a bus driver, a teacher aide and any other employee who has direct contact with school students.
+
+(II) An independent contractor who has a contract with a school for the purpose of performing a service for the school, a coach, an athletic trainer, a coach hired as an independent contractor by the Pennsylvania Interscholastic Athletic Association or an athletic trainer hired as an independent contractor by the Pennsylvania Interscholastic Athletic Association.
+
+(B) The term does not include:
+
+(I) A student employed at the school.
+
+(II) An independent contractor or any employee of an independent contractor who has no direct contact with school students.
+
+(iii) "School." A public or private school, intermediate unit or area vocational-technical school.
+
+(iv) "Volunteer." The term does not include a school student.
+
+(a.3) Child care.-- Except as provided in sections 3121, 3122.1, 3123, 3124.1 and 3125, a person who is a volunteer or an employee of a center for children commits a felony of the third degree when he engages in sexual intercourse, deviate sexual intercourse or indecent contact with a child who is receiving services at the center.
+
+(a.4) Peace officers.--
+
+(1) Except as provided under sections 3121, 3122.1, 3123, 3124.1 and 3125, a person who is a peace officer or employee of an agency employing a peace officer in his official capacity commits a felony of the third degree when the person engages in sexual intercourse, deviate sexual intercourse or indecent contact with another person who is under official detention or in the custody of the person or is a confidential informant of the person.
+
+(2) A person who is a peace officer commits a felony of the third degree when the person engages in sexual intercourse, deviate sexual intercourse or indecent contact with a child who is under official detention or in the custody of the person or is a confidential informant of the person.
+
+(a.5) Consent not a defense.-- Consent is not a defense to a violation of subsection (a), (a.1), (a.2), (a.3), (a.4) or (a.6).
+
+(a.6) Caretakers.--
+
+(1) Except as provided in paragraph (2) and in sections 3121, 3122.1, 3123, 3124.1 and 3125, a caretaker commits a felony of the third degree if the caretaker engages in sexual intercourse, deviate sexual intercourse or indecent contact with a care-dependent person who receives care, services or treatment in or from a facility.
+
+(2) Paragraph (1) does not apply if the victim and defendant are spouses, persons living as spouses or current sexual or intimate partners whose relationship preexisted the caretaker relationship.
+
+(3) As used in this subsection, the following terms shall have the meanings given to them in this paragraph:
+
+(i) "Care-dependent person." An adult who, due to physical or cognitive disability or impairment, requires assistance to meet the needs for food, shelter, clothing, personal care or health care.
+
+(ii) "Caretaker." A person who is any of the following:
+
+(A) An owner, operator, manager or employee of a facility.
+
+(B) An individual who provides care to a care-dependent person in a facility.
+
+(C) An individual who has an obligation to provide care to a care-dependent person for monetary consideration in a facility.
+
+(D) An individual who does not reside with a care-dependent person but who, with respect to the care-dependent person, has:
+
+(I) a legal duty to provide care;
+
+(II) affirmatively assumed a responsibility to provide care; or
+
+(III) responsibility by contract or court order to provide care.
+
+(iii) "Facility." Any of the following:
+
+(A) A nursing home, personal care home, assisted living facility, private care residence or the care-dependent person's residence.
+
+(B) A community residential facility or intermediate care facility for an individual with a mental disability.
+
+(C) An adult daily living center.
+
+(D) A home health care agency.
+
+(E) A health care facility, as defined in section 802.1 of the act of July 19, 1979 (P.L.130, No.48), known as the Health Care Facilities Act.
+
+(iv) "Private care residence." A private residence, including a domiciliary care home:
+
+(A) In which the owner of the residence or the legal entity responsible for the operation of the residence, for monetary consideration, provides or assists with or arranges for the provision of food, room, shelter, clothing, personal care or health care in the residence, for a period exceeding 24 hours, to fewer than four care-dependent persons who are not relatives of the owner.
+
+(B) That is not:
+
+(I) required to be licensed as a long-term care nursing facility, as defined in section 802.1 of the Health Care Facilities Act; and
+
+(II) specified in subparagraph (iii)(A).
+
+(b) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:
+
+"Agent." A person who is assigned to work in a State or county correctional or juvenile detention facility, a youth development center, youth forestry camp, other licensed residential facility serving children and youth or mental health or mental retardation facility or institution, who is employed by any State or county agency or any person employed by an entity providing contract services to the agency.
+
+"Center for children." Includes a child day-care center, group and family day-care home, boarding home for children, a center providing early intervention and drug and alcohol services for children or other facility which provides child-care services which are subject to approval, licensure, registration or certification by the Department of Public Welfare or a county social services agency or which are provided pursuant to a contract with the department or a county social services agency. The term does not include a youth development center, youth forestry camp, State or county juvenile detention facility and other licensed residential facility serving children and youth.
+
+"Child." An individual who is less than 18 years of age.
+
+"Confidential informant." An individual who engages in the activity of associating with persons engaged in criminal activity for the purpose of furnishing information to or acting as an agent for a law enforcement agency.
+
+"Custody." The term includes a traffic stop, a custodial interrogation or an interview conducted in connection with an investigation.
+
+"Official detention." As that term is defined in section 5121 (relating to escape).
+
+18c3124.2v
+
+(Dec. 21, 1998, P.L.1240, No.157, eff. 60 days; May 10, 2000, P.L.38, No.12, eff. imd.; Dec. 20, 2011, P.L.446, No.111, eff. 60 days; July 23, 2020, P.L.641, No.63, eff. 60 days; July 11, 2022, P.L.722, No.61, eff. 60 days)
+
+2022 Amendment. Act 61 amended subsec. (a.5) and added subsec. (a.6).
+
+2020 Amendment. Act 63 amended subsecs. (a), (a.1) and (b) and added subsecs. (a.4) and (a.5).
+
+References in Text. The Department of Public Welfare, referred to in this section, was redesignated as the Department of Human Services by Act 132 of 2014.
+
+Section 27 of Act 16 of 2019 provided that a reference in statute or regulation to "area vocational-technical school" shall be deemed a reference to "area career and technical school," and a reference in statute or regulation to "vocational curriculums" shall be deemed a reference to "career and technical curriculums."
+
+Cross References. Section 3124.2 is referred to in section 9158 of this title; sections 4321, 5329, 6303 of Title 23 (Domestic Relations); sections 5551, 5552, 9799.14, 9799.53, 9799.55 of Title 42 (Judiciary and Judicial Procedure); section 6139 of Title 61 (Prisons and Parole).
+
+18c3124.3s
+
+§ 3124.3. Sexual assault by sports official, volunteer or employee of nonprofit association.
+
+(a) Sports official.-- Except as provided in sections 3121 (relating to rape), 3122.1 (relating to statutory sexual assault), 3123 (relating to involuntary deviate sexual intercourse), 3124.1 (relating to sexual assault) and 3125 (relating to aggravated indecent assault), a person who serves as a sports official in a sports program of a nonprofit association or a for-profit association commits a felony of the third degree when that person engages in sexual intercourse, deviate sexual intercourse or indecent contact with a child under 18 years of age who is participating in a sports program of the nonprofit association or for-profit association.
+
+(b) Volunteer or employee of nonprofit association.-- Except as provided in sections 3121, 3122.1, 3123, 3124.1 and 3125, a volunteer or an employee of a nonprofit association having direct contact with a child under 18 years of age who participates in a program or activity of the nonprofit association commits a felony of the third degree if the volunteer or employee engages in sexual intercourse, deviate sexual intercourse or indecent contact with that child.
+
+(c) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:
+
+"Direct contact." Care, supervision, guidance or control.
+
+"Nonprofit association." As defined in 42 Pa.C.S. § 8332.1 (relating to manager, coach, umpire or referee and nonprofit association negligence standard).
+
+"Sports official." A person who supervises children participating in a sports program of a nonprofit association or a for-profit association, including, but not limited to, a coach, assistant coach, athletic trainer, team attendant, game manager, instructor or a person at a sports program who enforces the rules of a sporting event sponsored by a sports program of a nonprofit association or a for-profit association, including, but not limited to, an umpire or referee, whether receiving remuneration or holding the position as a volunteer.
+
+"Sports program." As defined in 42 Pa.C.S. § 8332.1.
+
+18c3124.3v
+
+(June 18, 2014, P.L.741, No.56, eff. 60 days)
+
+2014 Amendment. Act 56 added section 3124.3.
+
+Cross References. Section 3124.3 is referred to in section 9799.14 of Title 42 (Judiciary and Judicial Procedure).
+
+18c3125s
+
+§ 3125. Aggravated indecent assault.
+
+(a) Offenses defined.-- Except as provided in sections 3121 (relating to rape), 3122.1 (relating to statutory sexual assault), 3123 (relating to involuntary deviate sexual intercourse) and 3124.1 (relating to sexual assault), a person who engages in penetration, however slight, of the genitals or anus of a complainant with a part of the person's body for any purpose other than good faith medical, hygienic or law enforcement procedures commits aggravated indecent assault if:
+
+(1) the person does so without the complainant's consent;
+
+(2) the person does so by forcible compulsion;
+
+(3) the person does so by threat of forcible compulsion that would prevent resistance by a person of reasonable resolution;
+
+(4) the complainant is unconscious or the person knows that the complainant is unaware that the penetration is occurring;
+
+(5) the person has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, drugs, intoxicants or other means for the purpose of preventing resistance;
+
+(6) the complainant suffers from a mental disability which renders him or her incapable of consent;
+
+(7) the complainant is less than 13 years of age; or
+
+(8) the complainant is less than 16 years of age and the person is four or more years older than the complainant and the complainant and the person are not married to each other.
+
+(b) Aggravated indecent assault of a child.-- A person commits aggravated indecent assault of a child when the person violates subsection (a)(1), (2), (3), (4), (5) or (6) and the complainant is less than 13 years of age.
+
+(c) Grading and sentences.--
+
+(1) An offense under subsection (a) is a felony of the second degree.
+
+(2) An offense under subsection (b) is a felony of the first degree.
+
+18c3125v
+
+(Feb. 2, 1990, P.L.6, No.4, eff. 60 days; Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days; Dec. 9, 2002, P.L.1350, No.162, eff. 60 days; Dec. 16, 2002, P.L.1953, No.226, eff. 60 days)
+
+2002 Amendments. The amendments by Acts 162 and 226 are identical and therefore have been merged.
+
+Prior Provisions. Former section 3125, which related to corruption of minors, was added December 6, 1972 (P.L.1482, No.334), and repealed July 1, 1978 (P.L.573, No.104), effective in 60 days.
+
+Cross References. Section 3125 is referred to in sections 1111, 2714, 3124.2, 3124.3, 3141, 5702, 5708, 6105, 9122, 9123, 9158 of this title; sections 5329, 6303, 6304, 6344 of Title 23 (Domestic Relations); sections 5551, 5552, 6302, 6307, 6308, 6358, 6402, 6403, 9718, 9799.12, 9799.14, 9977.17, 9799.24, 9799.55, 9799.58 of Title 42 (Judiciary and Judicial Procedure); sections 6139, 7122 of Title 61 (Prisons and Parole).
+
+18c3126s
+
+§ 3126. Indecent assault.
+
+(a) Offense defined.-- A person is guilty of indecent assault if the person has indecent contact with the complainant, causes the complainant to have indecent contact with the person or intentionally causes the complainant to come into contact with seminal fluid, urine or feces for the purpose of arousing sexual desire in the person or the complainant and:
+
+(1) the person does so without the complainant's consent;
+
+(2) the person does so by forcible compulsion;
+
+(3) the person does so by threat of forcible compulsion that would prevent resistance by a person of reasonable resolution;
+
+(4) the complainant is unconscious or the person knows that the complainant is unaware that the indecent contact is occurring;
+
+(5) the person has substantially impaired the complainant's power to appraise or control his or her conduct by administering or employing, without the knowledge of the complainant, drugs, intoxicants or other means for the purpose of preventing resistance;
+
+(6) the complainant suffers from a mental disability which renders the complainant incapable of consent;
+
+(7) the complainant is less than 13 years of age; or
+
+(8) the complainant is less than 16 years of age and the person is four or more years older than the complainant and the complainant and the person are not married to each other.
+
+(b) Grading.-- Indecent assault shall be graded as follows:
+
+(1) An offense under subsection (a)(1) or (8) is a misdemeanor of the second degree.
+
+(2) An offense under subsection (a)(2), (3), (4), (5) or (6) is a misdemeanor of the first degree.
+
+(3) An offense under subsection (a)(7) is a misdemeanor of the first degree unless any of the following apply, in which case it is a felony of the third degree:
+
+(i) It is a second or subsequent offense.
+
+(ii) There has been a course of conduct of indecent assault by the person.
+
+(iii) The indecent assault was committed by touching the complainant's sexual or intimate parts with sexual or intimate parts of the person.
+
+(iv) The indecent assault is committed by touching the person's sexual or intimate parts with the complainant's sexual or intimate parts.
+
+18c3126v
+
+(May 18, 1976, P.L.120, No.53, eff. 30 days; Feb. 2, 1990, P.L.6, No.4, eff. 60 days; Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days; Nov. 23, 2005, P.L.412, No.76, eff. 60 days)
+
+Cross References. Section 3126 is referred to in sections 2714, 3141, 9122, 9123, 9158 of this title; sections 5329, 6303, 6304, 6344 of Title 23 (Domestic Relations); sections 5552, 6302, 6304, 6352, 6358, 6402, 6403, 9799.14, 9799.24, 9799.55, 9799.58 of Title 42 (Judiciary and Judicial Procedure); sections 6139, 7122 of Title 61 (Prisons and Parole).
+
+18c3127s
+
+§ 3127. Indecent exposure.
+
+(a) Offense defined.-- A person commits indecent exposure if that person exposes his or her genitals in any public place or in any place where there are present other persons under circumstances in which he or she knows or should know that this conduct is likely to offend, affront or alarm.
+
+(b) Grading.-- If the person knows or should have known that any of the persons present are less than 16 years of age, indecent exposure under subsection (a) is a misdemeanor of the first degree. Otherwise, indecent exposure under subsection (a) is a misdemeanor of the second degree.
+
+18c3127v
+
+(Mar. 31, 1995, 1st Sp.Sess., P.L.985, No.10, eff. 60 days)
+
+1995 Amendment. Section 18 of Act 10, 1st Sp.Sess., provided that the amendment of section 3127 shall apply to offenses committed on or after the effective date of Act 10.
+
+Cross References. Section 3127 is referred to in sections 9122, 9122.1, 9122.3, 9158 of this title; sections 5329, 6303, 6304, 6344 of Title 23 (Domestic Relations); section 5552 of Title 42 (Judiciary and Judicial Procedure); section 2303 of Title 44 (Law and Justice).
+
+18c3128s
+
+§ 3128. Spousal sexual assault (Repealed).
+
+18c3128v
+
+1995 Repeal. Section 3128 was repealed March 31, 1995 (1st Sp.Sess., P.L.985, No.10), effective in 60 days.
+
+18c3129s
+
+§ 3129. Sexual intercourse with animal.
+
+A person who engages in any form of sexual intercourse with an animal commits a misdemeanor of the second degree.
+
+18c3129v
+
+(June 18, 1999, P.L.67, No.8, eff. 60 days)
+
+1999 Amendment. Act 8 added section 3129.
+
+Cross References. Section 3129 is referred to in sections 9122.1, 9122.3 of this title; section 5329 of Title 23 (Domestic Relations); section 62A03 of Title 42 (Judiciary and Judicial Procedure).
+
+18c3130s
+
+§ 3130. Conduct relating to sex offenders.
+
+(a) Offense defined.-- A person commits a felony of the third degree if the person has reason to believe that a sex offender is not complying with or has not complied with the requirements of the sex offender's probation or parole, imposed by statute or court order, or with the registration requirements of 42 Pa.C.S. Ch. 97 Subch. H (relating to registration of sexual offenders) or I (relating to continued registration of sexual offenders), and the person, with the intent to assist the sex offender in eluding a law enforcement agent or agency that is seeking to find the sex offender to question the sex offender about, or to arrest the sex offender for, noncompliance with the requirements of the sex offender's probation or parole or the requirements of 42 Pa.C.S. Ch. 97 Subch. H or I:
+
+(1) withholds information from or does not notify the law enforcement agent or agency about the sex offender's noncompliance with the requirements of parole, the requirements of 42 Pa.C.S. Ch. 97 Subch. H or I or, if known, the sex offender's whereabouts;
+
+(2) harbors or attempts to harbor or assist another person in harboring or attempting to harbor the sex offender;
+
+(3) conceals or attempts to conceal, or assists another person in concealing or attempting to conceal, the sex offender; or
+
+(4) provides information to the law enforcement agent or agency regarding the sex offender which the person knows to be false.
+
+(b) Definition.-- As used in this section, the term "sex offender" means a person who is required to register with the Pennsylvania State Police pursuant to the provisions of 42 Pa.C.S. Ch. 97 Subch. H or I.
+
+18c3130v
+
+(Nov. 29, 2006, P.L.1567, No.178, eff. Jan. 1, 2007; Dec. 20, 2011, P.L.446, No.111, eff. one year; Feb. 21, 2018, P.L.27, No.10, eff. imd.; June 12, 2018, P.L.140, No.29, eff. imd.)
+
+2018 Amendment. Act 29 reenacted section 3130.
+
+2006 Amendment. See the preamble to Act 178 in the appendix to this title for special provisions relating to legislative intent.
+
+Cross References. Section 3130 is referred to in section 5329 of Title 23 (Domestic Relations); section 62A03 of Title 42 (Judiciary and Judicial Procedure).
+
+18c3131s
+
+§ 3131. Unlawful dissemination of intimate image.
+
+(a) Offense defined.-- Except as provided in sections 5903 (relating to obscene and other sexual materials and performances), 6312 (relating to sexual abuse of children) and 6321 (relating to transmission of sexually explicit images by minor), a person commits the offense of unlawful dissemination of intimate image if, with intent to harass, annoy or alarm another, the person disseminates:
+
+(1) A visual depiction of the current or former sexual or intimate partner in a state of nudity or engaged in sexual conduct.
+
+(2) An artificially generated sexual depiction of an individual.
+
+(b) Defense.-- It is a defense to a prosecution under this section that the actor disseminated the visual depiction with the consent of the person depicted.
+
+(c) Grading.--
+
+(1) An offense under subsection (a)(1) shall be:
+
+(i) A misdemeanor of the first degree, when the person depicted is a minor.
+
+(ii) A misdemeanor of the second degree, when the person depicted is not a minor.
+
+(2) An offense under subsection (a)(2) shall be:
+
+(i) A misdemeanor of the first degree, when the person depicted is a minor.
+
+(ii) A misdemeanor of the second degree, when the person depicted is not a minor.
+
+(d) Territorial applicability.-- A person may be convicted under the provisions of this section if the victim or the offender is located within this Commonwealth.
+
+(e) Nonapplicability.-- Nothing in this section shall be construed to apply to a law enforcement officer engaged in the performance of the law enforcement officer's official duties.
+
+(f) Concurrent jurisdiction to prosecute.-- In addition to the authority conferred upon the Attorney General by the act of October 15, 1980 (P.L.950, No.164), known as the Commonwealth Attorneys Act, the Attorney General shall have the authority to investigate and to institute criminal proceedings for any violation of this section or any series of violations involving more than one county of this Commonwealth or another state. No person charged with a violation of this section by the Attorney General shall have standing to challenge the authority of the Attorney General to investigate or prosecute the case, and, if a challenge is made, the challenge shall be dismissed, and no relief shall be made available in the courts of this Commonwealth to the person making the challenge.
+
+(g) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:
+
+"Artificial intelligence."
+
+(1) A machine-based system that can, for a given set of human-defined objectives, make predictions, recommendations or decisions influencing real or virtual environments, including the ability to:
+
+(i) perceive real and virtual environments;
+
+(ii) abstract perceptions made under this paragraph into models through analysis in an automated manner; and
+
+(iii) use model inference to formulate options for information or action based on outcomes under subparagraphs (i) and (ii).
+
+(2) The term includes generative artificial intelligence.
+
+"Artificially generated sexual depiction." A visual depiction:
+
+(1) that appears to authentically depict an individual in a state of nudity or engaged in sexual conduct that did not occur in reality; and
+
+(2) the production of which was substantially dependent upon technical means, including artificial intelligence or photo editing software, rather than the ability of another person to physically impersonate the other person.
+
+"Generative artificial intelligence." The class of models that emulate the structure and characteristics of input data in order to generate derived synthetic content, including information such as images, videos, audio clips or text, that has been significantly modified or generated by algorithms, including by artificial intelligence.
+
+"Law enforcement officer." Any officer of the United States, of the Commonwealth or political subdivision thereof, or of another state or subdivision thereof, who is empowered to conduct investigations of or to make arrests for offenses enumerated in this title or an equivalent crime in another jurisdiction, and any attorney authorized by law to prosecute or participate in the prosecution of such offense.
+
+"Minor." An individual under 18 years of age.
+
+"Nudity." As defined in section 5903(e).
+
+"Photo editing software." A software used primarily for editing photographs, videos or computer depictions that contains a variety of filters, effects or tools that can be used to manipulate photographs, videos or computer depictions.
+
+"Sexual conduct." As defined in section 5903(e).
+
+"Visual depiction." As defined in section 6321.
+
+18c3131v
+
+(July 9, 2014, P.L.1013, No.115, eff. 60 days; Oct. 29, 2024, P.L.1095, No.125, eff. 60 days)
+
+2024 Amendment. Act 125 amended subsecs. (a) and (c) and added the defs. of "artificial intelligence," "artificially generated sexual depiction," "generative artificial intelligence" and "photo editing software" in subsec. (g).
+
+2014 Amendment. Act 115 added section 3131.
+
+Cross References. Section 3131 is referred to in sections 6312, 6321 of this title; section 6304 of Title 23 (Domestic Relations); section 8316.1 of Title 42 (Judiciary and Judicial Procedure).
+
+18c3132s
+
+§ 3132. Female mutilation.
+
+(a) Offense defined.-- A person commits the offense of female mutilation if the person:
+
+(1) knowingly circumcises, excises or infibulates the whole or any part of the genitalia of a minor;
+
+(2) is a parent of a minor and the parent knowingly consents or permits the circumcision, excision or infibulation of the whole or any part of the minor's genitalia; or
+
+(3) knowingly removes or permits the removal of a minor from this Commonwealth for the purpose of circumcising, excising or infibulating, in whole or in part, the genitalia of the minor.
+
+(b) Grading.-- Female mutilation is a felony of the first degree.
+
+(c) Exception.-- The provisions of subsection (a) shall not apply if the circumcision, excision or infibulation is:
+
+(1) necessary to the health of the minor on whom it is performed and either is performed by a physician or is performed in the presence of a physician by a person in training to become a physician in accordance with the act of October 5, 1978 (P.L.1109, No.261), known as the Osteopathic Medical Practice Act, or the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985; or
+
+(2) performed on a minor in labor or who has just given birth and is performed for medical reasons connected with that labor or birth by a physician or in the presence of a physician by a person in training to become a physician in accordance with the Osteopathic Medical Practice Act or the Medical Practice Act of 1985.
+
+(d) Custom or consent not a defense.-- It shall not be a defense to a prosecution under this section that:
+
+(1) the actor believed that the procedure was necessary or appropriate as a matter of custom, ritual or standard practice; or
+
+(2) the minor upon whom the circumcision, excision or infibulation was performed consented to the procedure or that the minor's parent consented to the procedure.
+
+(e) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:
+
+"Minor." A natural person who is a female under 18 years of age.
+
+"Parent." The term includes a natural parent, stepparent, adoptive parent, guardian or custodian of the minor.
+
+18c3132v
+
+(June 28, 2019, P.L.210, No.21, eff. 60 days)
+
+2019 Amendment. Act 21 added section 3132.
+
+18c3133s
+
+§ 3133. Sexual extortion.
+
+(a) Offense defined.-- A person commits the offense of sexual extortion if the person knowingly or intentionally coerces or causes a complainant, through any means set forth in subsection (b), to:
+
+(1) engage in sexual conduct, the simulation of sexual conduct or a state of nudity; or
+
+(2) make, produce, disseminate, transmit or distribute any image, video, recording or other material depicting the complainant in a state of nudity or engaging in sexual conduct or in the simulation of sexual conduct.
+
+(b) Means of subjecting complainant to sexual extortion.-- A person subjects a complainant to sexual extortion through any of the following means:
+
+(1) Harming or threatening to harm the complainant or the property of the complainant, the reputation of the complainant or any other thing of value of the complainant.
+
+(2) Making, producing, disseminating, transmitting or distributing or threatening to make, produce, disseminate, transmit or distribute any image, video, recording or other material depicting the complainant in a state of nudity or engaged in sexual conduct or in the simulation of sexual conduct.
+
+(3) Exposing or threatening to expose any fact or piece of information that, if revealed, would tend to subject the complainant to criminal proceedings, a civil action, hatred, contempt, embarrassment or ridicule.
+
+(4) Holding out, withholding or threatening to withhold a service, employment, position or other thing of value.
+
+(5) Threatening to cause or causing a loss, disadvantage or injury, including a loss, disadvantage or injury to a family or household member.
+
+(c) Demanding property.-- A person commits the offense of sexual extortion if the person knowingly or intentionally:
+
+(1) solicits or demands the payment of money, property or services or any other thing of value from the complainant or a family or household member of the complainant in exchange for removing from public view or preventing the disclosure of any image, video, recording or other material obtained through a violation of subsection (a)(2); or
+
+(2) disseminates, transmits or distributes, or threatens to disseminate, transmit or distribute, an image, video, recording or other material depicting the complainant in a state of nudity or engaging in sexual conduct or the simulation of sexual conduct to another person or entity, including a commercial social networking site, and solicits or demands the payment of money, property or services or any other thing of value from the complainant or a family or household member of the complainant in exchange for removing from public view or preventing disclosure of the image, video, recording or other material.
+
+(d) Grading.--
+
+(1) Except as otherwise provided in paragraphs (2) and (3), a violation of this section shall constitute a misdemeanor of the first degree.
+
+(2) A violation of this section shall constitute a felony of the third degree if the actor is at least 18 years of age and:
+
+(i) the complainant is under 18 years of age;
+
+(ii) the complainant has an intellectual disability; or
+
+(iii) the actor holds a position of trust or supervisory or disciplinary power over the complainant by virtue of the actor's legal, professional or occupational status.
+
+(3) A violation of this section shall constitute a felony of the third degree if:
+
+(i) the violation is part of a course of conduct of sexual extortion by the actor; or
+
+(ii) the actor was previously convicted or adjudicated delinquent of a violation of this section or of a similar offense in another jurisdiction.
+
+(e) Sentencing.-- The Pennsylvania Commission on Sentencing, in accordance with 42 Pa.C.S. § 2154 (relating to adoption of guidelines for sentencing), shall provide for a sentence enhancement within its guidelines for an offense under this section when:
+
+(1) at the time of the offense the complainant is under 18 years of age or has an intellectual disability or the actor holds a position of trust or supervisory or disciplinary power over the complainant by virtue of the actor's legal, professional or occupational status; or
+
+(2) the complainant attempts suicide resulting in serious bodily injury or dies by suicide, within 90 days of the commission of the offense, as a proximate result of the trauma that the complainant experienced during or following the commission of the offense.
+
+(f) Venue.--
+
+(1) An offense committed under this section may be deemed to have been committed at either the place at which the communication was made or at the place where the communication was received.
+
+(2) Acts indicating a course of conduct which occur in more than one jurisdiction may be used by any other jurisdiction in which an act occurred as evidence of a continuing pattern of conduct or a course of conduct.
+
+(g) Territorial applicability.-- A person may be convicted under the provisions of this section if the complainant or the offender is located within this Commonwealth.
+
+(h) Concurrent jurisdiction to prosecute.-- In addition to the authority conferred upon the Attorney General by the act of October 15, 1980 (P.L.950, No.164), known as the Commonwealth Attorneys Act, the Attorney General shall have the authority to investigate and to institute criminal proceedings for any violation of this section or any series of violations involving more than one county of this Commonwealth or another state. No person charged with a violation of this section by the Attorney General shall have standing to challenge the authority of the Attorney General to investigate or prosecute the case, and, if a challenge is made, the challenge shall be dismissed, and no relief shall be made available in the courts of this Commonwealth to the person making the challenge.
+
+(i) Applicability.-- Nothing in this section shall be construed to apply to:
+
+(1) A person who acts within the legitimate and lawful course of the person's employment.
+
+(2) Works of public interest, including commentary, satire or parody.
+
+(j) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:
+
+"Commercial social networking site." A business, organization or other similar entity that operates an Internet website and permits persons to become registered users for the purposes of establishing personal relationships with other users through direct or real-time communication with other users or the creation of web pages or profiles available to the public or to other users. The term does not include an electronic mail program or a message board program.
+
+"Course of conduct." A pattern of actions composed of more than one act over a period of time, however short, evidencing a continuity of conduct.
+
+"Disseminate." To cause or make an electronic or actual communication from one place or electronic communication device to two or more other persons, places or electronic communication devices.
+
+"Distribute." To sell, lend, rent, lease, give, advertise, publish or exhibit in a physical or electronic medium.
+
+"Family or household member." As defined in section 2709.1(f) (relating to stalking).
+
+"Intellectual disability." Regardless of the age of the individual, significantly subaverage general intellectual functioning that is accompanied by significant limitations in adaptive functioning in at least two of the following skill areas: communication; self-care; home living; social and interpersonal skills; use of community resources'; self-direction; functional academic skills; work; health; and safety.
+
+"Nudity." As defined in section 5903(e) (relating to obscene and other sexual materials and performances).
+
+"Sexual conduct." Any of the following:
+
+(1) Intentional touching by the complainant or actor, either directly or through clothing, of the complainant's or actor's intimate parts. Sexual contact of the actor with himself must be in view of the complainant whom the actor knows to be present.
+
+(2) Sexual intercourse as defined in section 3101 (relating to definitions), masturbation, sadism, masochism, bestiality, fellatio, cunnilingus or lewd exhibition of the genitals.
+
+"Simulation." Conduct engaged in that is depicted in a manner that would cause a reasonable viewer to believe was sexual conduct, even if sexual conduct did not occur.
+
+"Transmit." To cause or make an electronic or actual communication from one place or electronic communication device to another person, place or electronic communication device.
+
+18c3133v
+
+(Nov. 27, 2019, P.L.691, No.100, eff. 60 days; July 11, 2022, P.L.772, No.75, eff. 60 days)
+
+2022 Amendment. Act 75 amended subsec. (e). Section 2 of Act 75 provided that the addition of subsec. (e)(2) shall apply to offenses committed on or after the effective date of section 2.
+
+2019 Amendment. Act 100 added section 3133.
+
+Cross References. Section 3133 is referred to in section 6702 of Title 23 (Domestic Relations).
+
+18c3141h
+
+SUBCHAPTER C
+
+LOSS OF PROPERTY RIGHTS
+
+Sec.
+
+3141. General rule.
+
+3142. Process and seizure (Repealed).
+
+3143. Custody of property (Repealed).
+
+3144. Disposal of property(Repealed).
+
+Enactment. Subchapter C was added November 29, 2006, P.L.1567, No.178, effective January 1, 2007.
+
+Special Provisions in Appendix. See the preamble to Act 178 of 2006 in the appendix to this title for special provisions relating to legislative intent.
+
+18c3141s
+
+§ 3141. General rule.
+
+A person:
+
+(1) convicted under section 3121 (relating to rape), 3122.1 (relating to statutory sexual assault), 3123 (relating to involuntary deviate sexual intercourse), 3124.1 (relating to sexual assault), 3125 (relating to aggravated indecent assault) or 3126 (relating to indecent assault); or
+
+(2) required to register with the Pennsylvania State Police under 42 Pa.C.S. Ch. 97 Subch. H (relating to registration of sexual offenders) or I (relating to continued registration of sexual offenders);
+
+may be required to forfeit property rights in any property or assets used to implement or facilitate commission of the crime or crimes of which the person has been convicted. The forfeiture shall be conducted in accordance with 42 Pa.C.S. §§ 5803 (relating to asset forfeiture), 5805 (relating to forfeiture procedure), 5806 (relating to motion for return of property), 5807 (relating to restrictions on use), 5807.1 (relating to prohibition on adoptive seizures) and 5808 (relating to exceptions).
+
+18c3141v
+
+(Dec. 20, 2011, P.L.446, No.111, eff. one year; June 29, 2017, P.L.247, No.13, eff. July 1, 2017; Feb. 21, 2018, P.L.27, No.10, eff. imd.; June 12, 2018, P.L.140, No.29, eff. imd.)
+
+2018 Amendment. Act 29 reenacted section 3141.
+
+Cross References. Section 3141 is referred to in section 5803 of Title 42 (Judiciary and Judicial Procedure).
+
+18c3142s
+
+§ 3142. Process and seizure (Repealed).
+
+18c3142v
+
+2017 Repeal. Section 3142 was repealed June 29, 2017, P.L.247, No.13, effective July 1, 2017.
+
+18c3143s
+
+§ 3143. Custody of property (Repealed).
+
+18c3143v
+
+2017 Repeal. Section 3143 was repealed June 29, 2017, P.L.247, No.13, effective July 1, 2017.
+
+18c3144s
+
+§ 3144. Disposal of property (Repealed).
+
+18c3144v
+
+2017 Repeal. Section 3144 was repealed June 29, 2017, P.L.247, No.13, effective July 1, 2017.
+
+18c3201h
