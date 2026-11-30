@@ -1,0 +1,13 @@
+# Title 15: CORPORATIONS AND UNINCORPORATED ASSOCIATIONS - CHAPTER 74
+
+CHAPTER 74
+
+GENERATION CHOICE FOR CUSTOMERS
+
+OF ELECTRIC COOPERATIVES
+
+(Expired)
+
+2014 Expiration. Chapter 74 (§§ 7401 - 7411) was added December 3, 1996, P.L.802, No.138, effective January 1, 1997 and expired December 31, 2014. See Act 172 of 2014.
+
+15c7501h
