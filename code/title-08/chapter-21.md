@@ -1,0 +1,13 @@
+# Title 8: BOROUGHS AND INCORPORATED TOWNS - CHAPTER 21
+
+CHAPTER 21
+
+COLLECTION BY INSTALLMENT OF
+
+STREET AND SEWER ASSESSMENTS
+
+(Reserved)
+
+Enactment. Chapter 21 (Reserved) was added April 18, 2014, P.L.432, No.37, effective in 60 days.
+
+08c21A00h
