@@ -1,0 +1,1745 @@
+# Title 24: EDUCATION - CHAPTER 83
+
+CHAPTER 83
+
+MEMBERSHIP, CONTRIBUTIONS AND BENEFITS
+
+Subchapter
+
+A. General Provisions
+
+B. Contributions
+
+C. Benefits
+
+Enactment. Chapter 83 was added October 2, 1975, P.L.298, No.96, effective immediately.
+
+Cross References. Chapter 83 is referred to in sections 8522, 8523, 8524 of this title.
+
+SUBCHAPTER A
+
+GENERAL PROVISIONS
+
+Sec.
+
+8301. Mandatory and optional membership in the system and participation in the plan.
+
+8302. Credited school service.
+
+8303. Eligibility points for retention and reinstatement of service credits.
+
+8303.1. Waiver of adjustments.
+
+8304. Creditable nonschool service.
+
+8305. Classes of service.
+
+8305.1. Election to become a Class T-D member.
+
+8305.2. Election to become a Class T-F member.
+
+8305.3. Election to become a Class T-H member.
+
+8305.4. Election to become a Class DC participant.
+
+8305.5. Election to become Class T-G, Class T-H or Class DC.
+
+8306. Eligibility points.
+
+8307. Eligibility for annuities.
+
+8308. Eligibility for vesting.
+
+8309. Eligibility for death benefits.
+
+8310. Eligibility for refunds.
+
+8311. Eligibility for early retirement.
+
+8312. Eligibility for special early retirement.
+
+8313. Eligibility for limited early retirement.
+
+24c8301s
+
+§ 8301. Mandatory and optional membership in the system and participation in the plan.
+
+(a) Mandatory membership.-- Membership in the system shall be mandatory as of the effective date of employment for all school employees except the following:
+
+(1) Any officer or employee of the Department of Education, State-owned educational institutions, community colleges, area vocational-technical schools, technical institutes, or The Pennsylvania State University and who is a member of the State Employees' Retirement System or a member of another retirement program approved by the employer.
+
+(2) Any school employee who is not a member of the system and who is employed on a per diem or hourly basis for less than 80 full-day sessions or 500 hours in any fiscal year or annuitant who returns to school service under the provisions of section 8346(b) (relating to termination of annuities).
+
+(3) Any officer or employee of a governmental entity who subsequent to December 22, 1965 and prior to July 1, 1975 administers, supervises, or teaches classes financed wholly or in part by the Federal Government so long as he continues in such service.
+
+(4) Any part-time school employee who has an individual retirement account pursuant to the Federal act of September 2, 1974 (Public Law 93-406, 88 Stat. 829), known as the Employee Retirement Income Security Act of 1974.
+
+(b) Prohibited membership.-- The school employees categorized in subsection (a)(1) and (2) shall not have the right to elect membership in the system and shall not be eligible to participate in the plan.
+
+(c) Optional membership.-- The school employees categorized in subsection (a)(3) and, if otherwise eligible, subsection (a)(4) shall have the right to elect membership in the system. Once such election is exercised, membership shall commence from the original date of eligibility and shall continue until the termination of such service.
+
+(d) Mandatory participation in the plan.-- A school employee who is a mandatory member of either Class T-G or Class T-H shall also be a mandatory participant in the plan as of the effective date of membership in the system.
+
+24c8301v
+
+(July 9, 1976, P.L.965, No.189, eff. imd.; Aug. 5, 1991, P.L.183, No.23, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+Special Provisions in Appendix. See section 4(4) of Act 96 of 1975 in the appendix to this title for the effective date of provisions relating to membership of part-time employees.
+
+References in Text. Section 27 of Act 16 of 2019 provided that a reference in statute or regulation to "area vocational-technical school" shall be deemed a reference to "area career and technical school," and a reference in statute or regulation to "vocational curriculums" shall be deemed a reference to "career and technical curriculums."
+
+Cross References. Section 8301 is referred to in section 8304 of this title; section 5303.2 of Title 71 (State Government).
+
+24c8302s
+
+§ 8302. Credited school service.
+
+(a) Computation of credited service.-- In computing credited school service of a member for the determination of benefits, a full-time salaried school employee shall receive one year of credit for each school year or the corresponding fraction thereof, in accordance with the proportion of the full school year for which the required regular member contributions have been made to the fund, or for which such contributions otherwise required for such service were not made to the fund solely by reason of any provision of this part relating to the limitations under IRC § 401(a)(17) or 415. A per diem or hourly school employee shall receive one year of credited service for each nonoverlapping period of 12 consecutive months in which he is employed and for which contributions are made to the fund, or would have been made to the fund but for such limitations under the IRC, for at least 180 full-day sessions or 1,100 hours of employment. If such member was employed and contributions were made to the fund for less than 180 full-day sessions or 1,100 hours, he shall be credited with a fractional portion of a year determined by the ratio of the number of full-day sessions or hours of service actually rendered to 180 full-day sessions or 1,100 hours, as the case may be. A part-time salaried employee shall be credited with the fractional portion of the year which corresponds to the service actually rendered and for which contributions are or would have been made to the fund except for the limitations under the IRC in relation to the service required as a comparable full-time salaried employee. In no case shall a member receive more than one year of credited service for any 12 consecutive months or a member who has elected multiple service receive an aggregate in the two systems of more than one year of credited service for any 12 consecutive months.
+
+(b) Approved leaves of absence.-- An active member shall receive credit for an approved leave of absence provided that:
+
+(1) the member returns for a period at least equal to the length of the leave or one year, whichever is less, to the school district which granted his leave, unless such condition is waived by the employer; and
+
+(2) the proper contributions are made by the member and the employer.
+
+(b.1) Optional credit for leave of absence for activated military service.--
+
+(1) Notwithstanding any other provision of this part to the contrary, a member who is granted leave of absence for activated military service shall be entitled to exercise any one of the following options in regard thereto:
+
+(i) He may continue to make payments into the fund as provided for in this part during the period of his leave of absence for activated military service.
+
+(ii) He may discontinue making payments into the fund during the period of his leave of absence for activated military service. In such event, the employer shall continue to make its contributions during this period. The employee's retirement rights shall be determined by completely disregarding the period of his leave of absence for activated military leave for all purposes.
+
+(2) Any member desiring to exercise option (i) in paragraph (1) shall file in writing with the board such an election within 60 days after the commencement of his leave of absence for activated military service or within 60 days after the effective date of this subsection, whichever shall later occur. Any member who does not exercise option (i) in this manner will be deemed to have exercised option (ii).
+
+(3) Any member who has exercised option (ii) in paragraph (1), but who, upon the expiration of his leave of absence for activated military service, returns to his employment and desires to receive the benefits of option (i), shall have the right to receive such benefits if he shall comply with the following requirements:
+
+(i) He shall, within one year after he returns to his employment, give written notice to the board of his desire to receive the benefits of option (i).
+
+(ii) He shall pay into the fund an amount equal to the total payments he would have made had he exercised option (i), plus statutory interest that would have been credited to his members' savings account, had such contributions been credited with statutory interest during the period the contributions would have been made and during all periods of subsequent school and State service up to the date of payment. Upon certification of the amount due, payment may be made in a lump sum within 90 days or, in the case of an active member, it may be amortized with statutory interest through salary deductions or by personal checks in amounts agreed upon by the member and board.
+
+(4) This subsection shall apply to leaves of absence for activated military service that commence on or before June 30, 2013.
+
+(b.2) Credited service as retirement incentive.-- Notwithstanding any provisions of this title to the contrary, for the period of May 15, 1992, to August 31, 1993, a member who is not an annuitant on May 15, 1992, who terminates school service between May 15, 1992, and August 31, 1993, inclusive, who will be 55 years of age or older on August 31, 1993, with ten or more eligibility points, who files an application for retirement before September 1, 1993, and who declares his intent to retire prior to April 1, 1993, shall be credited with an additional 10% of their credited service.
+
+(c) Cancellation of credited service.-- All credited service in the system shall be cancelled if a member withdraws his accumulated deductions, except that a partial or total distribution of accumulated total defined contributions to a participant who is also a member may not cancel service credited in the system.
+
+(d) Credit for military service.-- A school employee who has performed USERRA leave may receive credit in the system as follows:
+
+(1) For purposes of determining whether a member is eligible to receive credited service in the system for a period of active military service, other than active duty service to meet periodic training requirements, rendered after August 5, 1991, and that began before the effective date of this paragraph, the provisions of 51 Pa.C.S. Ch. 73 (relating to military leave of absence) shall apply to all individuals who were active members of the system when the period of military service began, notwithstanding if the member is not defined as an employee under 51 Pa.C.S. § 7301 (relating to definitions). School employees may not receive service credit or exercise the options under 51 Pa.C.S. § 7306(a), (b) and (c) (relating to retirement rights) for military leaves that begin on or after the effective date of this subsection, except otherwise provided under this subsection.
+
+(2) A school employee who has performed USERRA leave may receive credit as provided by this paragraph.
+
+(i) A school employee who is reemployed from USERRA leave as an active member of the system shall be treated as not having incurred a break in school service by reason of the USERRA leave and shall be granted eligibility points as if the school employee had not been on the USERRA leave. If a school employee who is reemployed from USERRA leave as an active member of the system subsequently makes regular member contributions, shared-risk member contributions and any other member contributions in the amounts and in the time periods required by 38 U.S.C. Ch. 43 (relating to employment and reemployment rights of members of the uniformed services) and IRC § 414(u) as if the school employee had continued in his school office or employment and performed school service and been compensated during the period of USERRA leave, then the school employee shall be granted school service credit for the period of USERRA leave. The employee shall have his benefits, rights and obligations determined under this part as if he was an active member who performed creditable school service during the USERRA leave in the job position that he would have held had he not been on USERRA leave and received the compensation on which the member contributions to receive school service credit for the USERRA leave were determined.
+
+(ii) For purposes of determining whether a school employee has made the required employee contributions for school service credit for USERRA leave, if an employee who is reemployed from USERRA leave as an active member of the system terminates school service or dies in school service before the expiration of the allowed payment period, school service credit for the USERRA leave shall be granted as if the required member contributions were paid the day before termination or death. The amount of the required member contributions shall be treated as an incomplete payment subject to the provisions of section 8325 (relating to incomplete payments). Upon a subsequent return to school service or to State service as a multiple service member, the required member contributions treated as incomplete payments shall be treated as member contributions that were either withdrawn in a lump sum at termination or paid as a lump sum under section 8345(a)(4) (relating to member's options). For this purpose, the exclusion of Class T-E and Class T-F members from electing a form of payment under section 8345(a)(4)(iii) shall be ignored.
+
+(iii) A school employee who is reemployed from USERRA leave as an active member of the system and who does not make the required member contributions or makes only part of the required member contributions within the allowed payment period shall not be:
+
+(A) Granted credited service for the period of USERRA leave for which the required member contributions were not timely made.
+
+(B) Eligible to subsequently make contributions.
+
+(C) Granted either school service credit or nonschool service credit for the period of USERRA leave for which the required member contributions were not timely made.
+
+(3) A school employee who is a member of the system and performs USERRA leave from which the employee could have been reemployed from USERRA leave had the school employee returned to school service in the time frames required by 38 U.S.C. Ch. 43 for reemployment rights, but did not do so, shall be able to receive creditable nonschool service as nonintervening military service for the period of USERRA leave if the employee later returns to school service and is otherwise eligible to purchase the service as nonintervening military service.
+
+(4) An active or inactive member who, on or after the effective date of this subsection, is granted a leave of absence under section 1178 of the Public School Code, a leave of absence under 51 Pa.C.S. § 4102 (relating to leaves of absence for certain government employees) or a military leave under 51 Pa.C.S. Ch. 73, that is not USERRA leave shall be able to receive creditable nonschool service as nonintervening military service should the employee return to school service as an active member of the system and is otherwise eligible to purchase the service as nonintervening military service.
+
+(5) If a member dies while performing USERRA leave, the beneficiaries or survivor annuitants of the deceased member shall be entitled to any additional benefits, including eligibility points, other than benefit accruals relating to the period of qualified military service, provided under this part as if the member resumed and then terminated employment on account of death.
+
+(6) A school employee who is on a leave of absence from his duties as a school employee and for which 51 Pa.C.S. § 4102 provides that he is not to suffer a loss of pay, time or efficiency shall not be an active member, receive service credit or make member contributions for the leave of absence except as provided for in this part. Notwithstanding this paragraph, any pay the member receives under section 1178 of the Public School Code or 51 Pa.C.S. § 4102 shall be included in the determination of final average salary and other calculations in the system utilizing compensation as if the payments were compensation under this part.
+
+(e) Military service by a participant.-- A participant who has performed USERRA leave shall be treated and may make contributions as follows:
+
+(1) A participant who is reemployed from USERRA leave may not be treated as having incurred a break in school service by reason of the USERRA leave and shall be granted eligibility points as if the participant had not been on USERRA leave. If a participant who is reemployed from USERRA leave subsequently makes mandatory pickup participant contributions in the amounts and in the time periods required by 38 U.S.C. Ch. 43 and IRC § 414(u) as if the participant had continued in the participant's school employment and performed school service and been compensated during the period of USERRA leave, then the participant's employer shall make the corresponding employer defined contributions. The employee shall have contributions, benefits, rights and obligations determined under this part as if the employee was an active participant who performed school service during the USERRA leave in the job position that the employee would have held had the employee not been on USERRA leave and received the compensation on which the mandatory pickup participant contributions to receive school service credit for the USERRA leave were determined, including the right to make voluntary contributions on such compensation as permitted by law.
+
+(2) A participant who is reemployed from USERRA leave and does not make the mandatory pickup participant contributions or makes only part of the mandatory pickup participant contributions within the allowed payment period may not be eligible to make mandatory pickup participant contributions and voluntary contributions at a later date for the period of USERRA leave for which the mandatory pickup participant contributions were not timely made.
+
+(3) A participant who performs USERRA leave from which the employee could have been reemployed from USERRA leave had the school employee returned to school service in the time frames required by 38 U.S.C. Ch. 43 for reemployment rights, but did not do so, may not be eligible to make mandatory pickup participant contributions or voluntary contributions for the period of USERRA leave should the employee later return to school service and be a participant in the plan.
+
+(4) An active participant or inactive participant who, on or after the effective date of this subsection, is granted a leave of absence under 51 Pa.C.S. § 4102 or a military leave under 51 Pa.C.S. Ch. 73 that is not USERRA leave may not be eligible to make mandatory pickup participant contributions or voluntary contributions during or for the leave of absence or military leave, and may not have employer defined contributions made during such leave, without regard to whether or not the participant received salary, wages, stipends, differential wage payments or other payments from the participant's employer during the leave, notwithstanding any provision to the contrary in 51 Pa.C.S. § 4102 or 51 Pa.C.S. Ch. 73.
+
+(5) If a participant dies while performing USERRA leave, then the beneficiaries or successor payees of the deceased participant are entitled to any additional benefits, other than benefit accruals relating to the period of qualified military service, provided under this part had the participant resumed and then terminated employment on account of death.
+
+24c8302v
+
+(July 22, 1983, P.L.104, No.31, eff. imd.; Dec. 19, 1984, P.L.1191, No.226, eff. imd.; Aug. 5, 1991, P.L.183, No.23, eff. imd.; Dec. 22, 1992, P.L.1686, No.186, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. 60 days; Dec. 20, 1995, P.L.689, No.77, eff. July 1, 1996; May 17, 2001, P.L.26, No.9, eff. imd.; July 1, 2013, P.L.174, No.32, eff. July 1, 2013; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsecs. (a), (c) and (d) and added subsec. (e).
+
+2013 Amendment. Act 32 added subsecs. (b.1)(4) and (d).
+
+1994 Amendment. Act 29 amended subsec. (b.2).
+
+Cross References. Section 8302 is referred to in sections 8102, 8327, 8346, 8348.3 of this title.
+
+24c8303s
+
+§ 8303. Eligibility points for retention and reinstatement of service credits.
+
+(a) Accrued credited service.-- Eligibility points shall be computed in accordance with section 8306 (relating to eligibility points) with respect to all credited service accrued as of the effective date of this part.
+
+(b) Future school service.-- Every active member of the system shall accrue an eligibility point for each year of school service rendered subsequent to the effective date of this part.
+
+(b.1) USERRA leave.-- A member who is reemployed from USERRA leave or who dies while performing USERRA leave shall receive eligibility points in accordance with section 8306 for the school service that would have been performed had the member not performed USERRA leave.
+
+(c) Purchase of previous creditable service.-- Every active member of the system or a multiple service member who is an active member of the State Employees' Retirement System on or after the effective date of this part may purchase credit and receive eligibility points:
+
+(1) as a member of Class T-C, Class T-E, Class T-F, Class T-G or Class T-H for previous creditable school service or creditable nonschool service; or
+
+(2) as a member of Class T-D for previous creditable school service, provided the member elects to become a Class T-D member pursuant to section 8305.1 (relating to election to become a Class T-D member);
+
+upon written agreement by the member and the board as to the manner of payment of the amount due for credit for such service; except, that any purchase for reinstatement of service credit shall be for all service previously credited.
+
+(d) Purchase of previous noncreditable service.-- Class T-C and Class T-D members who are active members on the effective date of this subsection shall have three years from the effective date of this subsection to file a written application with the board to purchase any previous noncreditable school service. Class T-C and Class T-D members who are not active members on the effective date of this subsection but who become active members after the effective date of this subsection and Class T-E, class T-F, Class T-G and Class T-H members shall have 365 days from entry into the system to file a written application with the board to purchase any previous noncreditable school service.
+
+24c8303v
+
+(May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; July 1, 2013, P.L.174, No.32, eff. July 1, 2013; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsecs. (c) and (d).
+
+2013 Amendment. Act 32 added subsec. (b.1).
+
+Special Provisions in Appendix. See section 4(1) of Act 96 of 1975 in the appendix to this title for the effective date of provisions relating to the purchase of credit for previous service.
+
+24c8303.1s
+
+§ 8303.1. Waiver of adjustments.
+
+(a) Allowance.-- Upon appeal by an affected member, beneficiary or survivor annuitant, the board may waive an adjustment or any portion of an adjustment made under section 8534(b) (relating to fraud and adjustment of errors) if in the opinion of the board or the board's designated representative:
+
+(1) the adjustment or portion of the adjustment will cause undue hardship to the member, beneficiary or survivor annuitant;
+
+(2) the adjustment was not the result of erroneous information supplied by the member, beneficiary or survivor annuitant;
+
+(3) the member had no knowledge or notice of the error before adjustment was made, and the member, beneficiary or survivor annuitant took action with respect to their benefits based on erroneous information provided by the system; and
+
+(4) the member, beneficiary or survivor annuitant had no reasonable grounds to believe the erroneous information was incorrect before the adjustment was made.
+
+(b) Time period.-- In order to obtain consideration of a waiver under this section, the affected member, beneficiary or survivor annuitant must appeal to the board in writing within 30 days after receipt of notice that benefits have been adjusted or, if no notice was given, within 30 days after the adjustment was known or should have been known to the affected member, beneficiary or survivor annuitant. For any adjustments made prior to the effective date of this subsection for which the member, beneficiary or survivor annuitant appealed to the board and was denied, an appeal under this section must be filed within 90 days of the effective date of this subsection.
+
+24c8303.1v
+
+(June 18, 1998, P.L.685, No.88, eff. imd.)
+
+1998 Amendment. Act 88 added section 8303.1.
+
+24c8304s
+
+§ 8304. Creditable nonschool service.
+
+(a) Eligibility.-- An active member or a multiple service member who is an active member of the State Employees' Retirement System shall be eligible to receive Class T-C, Class T-E, Class T-F, Class T-G or Class T-H service credit for creditable nonschool service and Class T-D, Class T-E, Class T-F, Class T-G or Class T-H service for intervening military service, provided the member becomes a Class T-D member pursuant to section 8305.1 (relating to election to become a Class T-D member) or Class T-F member pursuant to section 8305.2 (relating to election to become a Class T-F member) or 8305 (relating to classes of service) or Class T-H service pursuant to section 8305.3 (relating to election to become a Class T-H member), as set forth in subsection (b) provided that he is not entitled to receive, eligible to receive now or in the future, or is receiving retirement benefits for such service under a retirement system administered and wholly or partially paid for by any other governmental agency or by any private employer, or a retirement program approved by the employer in accordance with section 8301(a)(1) (relating to mandatory and optional membership), and further provided that such service is certified by the previous employer and the manner of payment of the amount due is agreed upon by the member, the employer, and the board.
+
+(b) Limitations on nonschool service.-- Creditable nonschool service credit shall be limited to:
+
+(1) Intervening military service, if the member returned to school service before July 1, 2013.
+
+(2) Military service other than intervening military service, activated military service or service performed during USERRA leave not exceeding five years provided that a member with multiple service may not purchase more than a total of five years of military service in both the system and the State Employees' Retirement System.
+
+(3) Service in any public school or public educational institution in any state other than this Commonwealth or in any territory or area under the jurisdiction of the United States. This paragraph includes service, prior to July 1, 1965, at a community college established under the act of August 24, 1963 (P.L.1132, No.484), known as the Community College Act of 1963.
+
+(4) Service as an administrator, teacher, or instructor in the field of public school education for any agency or department of the government of the United States whether or not such area was under the jurisdiction of the United States.
+
+(5) Previous service as an employee of a county board of school directors which employment was terminated because of the transfer of the administration of such service or of the entire agency to a governmental entity.
+
+(6) Previous service as a county employee as a nurse. For every three years or major fraction thereof in previous work experience, an individual may buy one year of creditable service, not to exceed a total of five years. The purchase of this service shall begin within three years of the employee's eligibility to purchase this creditable service.
+
+(7) (i) Service for the period of time spent on a maternity leave of absence required by the employer, which creditable service shall not exceed two years per leave and shall be applicable only to a maternity leave which was mandatory prior to May 17, 1975. The purchase of this service shall begin within one year of the employee's eligibility to purchase the creditable service under this subparagraph as originally enacted by the act of August 5, 1991 (P.L.183, No.23), entitled "An act amending Titles 24 (Education) and 71 (State Government) of the Pennsylvania Consolidated Statutes, further providing for the Public School Employees' Retirement System and the State Employees' Retirement System; adding and amending certain definitions; further providing for membership in the systems, for creditable nonschool and nonstate service and the purchase of credit, for incentives for special early retirement, for contributions to the retirement funds, for annuities and the rights and duties of annuitants, for health insurance premium assistance, for board membership and for the re-amortization and management of the retirement funds."
+
+(ii) Service for the period of time spent on a maternity leave of absence required by the employer, which creditable service shall not exceed two years per leave and shall be applicable only to a maternity leave that was mandatory and began after May 16, 1975, and prior to November 1, 1978. The purchase of this service shall begin within one year of the employee's eligibility to purchase the creditable service under this subparagraph.
+
+(8) Service in the Cadet Nurse Corps with respect to any period of training as a student or graduate nurse under a plan approved under section 2 of the act of June 15, 1943 (Public Law 78-73, 57 Stat. 153), if the total period of training under the plan was at least two years, the credit for such service not to exceed three years.
+
+(c) Limitations on years of credit.-- Service listed in subsection (b)(3) and (4) must have been for a period of at least one school year and credit for such service shall be limited to the lesser of 12 years or the number of years of school service credited in the system. In no case shall the total credit for nonschool service other than that listed in subsection (b)(5) exceed the number of years of school service credited in the system, plus, in the case of a multiple service member, any additional years of State service credited in the State Employees' Retirement System. In no case shall a member be permitted to purchase any service in violation of the limitations of IRC § 415(n).
+
+24c8304v
+
+(Dec. 19, 1984, P.L.1191, No.226, eff. 60 days; Oct. 21, 1988, P.L.844, No.112, eff. Jan. 1, 1989; Aug. 5, 1991, P.L.183, No.23; June 18, 1998, P.L.685, No.88, eff. imd.; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Apr. 23, 2002, P.L.272, No.38, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; July 1, 2013, P.L.174, No.32, eff. July 1, 2013; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsec. (a).
+
+2015 Amendment. Act 93 amended subsec. (c).
+
+2013 Amendment. Act 32 amended subsec. (b).
+
+1991 Amendment. See section 31 of Act 23 in the appendix to this title for special provisions relating to limitations on creditable nonschool service in Cadet Nurse Corps.
+
+Cross References. Section 8304 is referred to in sections 8324, 8348.4 of this title.
+
+24c8305s
+
+§ 8305. Classes of service.
+
+(a) Class T-C membership.-- A school employee who is a member of Class T-C on the effective date of this part or who becomes a member of the system subsequent to the effective date of this part shall be classified as a Class T-C member, provided the school employee does not become a member of Class T-D pursuant to subsection (c).
+
+(b) Other class membership.-- A school employee who is a member of a class of service other than Class T-C on the effective date of this part may elect to become a member of Class T-C or Class T-D or may retain his membership in such other class until the service is discontinued or he elects to become a full coverage member or elects to purchase credit for previous school or creditable nonschool service. Any service thereafter shall be credited as Class T-C or T-D service as applicable.
+
+(c) Class T-D membership.--
+
+(1) A person who becomes a school employee and an active member, or a person who becomes a multiple service member who is a State employee and a member of the State Employees' Retirement System, on or after the effective date of this subsection and before July 1, 2011, shall be classified as a Class T-D member upon payment of regular member contributions. Any prior school service credited as Class T-C service shall be credited as Class T-D service, subject to the limitations contained in paragraph (4).
+
+(2) A school employee who, on the day before and on the effective date of this subsection, is either an active member or an inactive member shall be classified as a Class T-D member and receive credit for Class T-D service performed on or after the effective date of this subsection upon payment of regular member contributions, provided the school employee elects to become a Class T-D member pursuant to section 8305.1 (relating to election to become a Class T-D member). A school employee who becomes a Class T-D member shall also receive Class T-D service credit for all Class T-C school service performed before the effective date of this subsection, subject to the limitations contained in paragraph (4).
+
+(3) A former school employee who, on the effective date of this subsection, is a multiple service member who is a State employee and a member of the State Employees' Retirement System shall receive Class T-D service credit for all Class T-C school service performed before the effective date of this subsection, subject to the limitations contained in paragraph (4), provided the former school employee elects to become a Class T-D member pursuant to section 8305.1.
+
+(4) (i) School service performed as Class T-C service before the effective date of this subsection shall be credited as Class T-D service only upon completion of all acts necessary for the school service to be credited as Class T-C service had this subsection not been enacted.
+
+(ii) A person who is not a school employee or a State employee on June 30, 2001, and July 1, 2001, and who has previous school service shall not receive Class T-D service credit for school service performed before July 1, 2001, until the person becomes an active member or an active member of the State Employees' Retirement System and a multiple service member and earns three eligibility points by performing credited school service or State service after June 30, 2001. This subparagraph does not apply to a disability annuitant who returns to school service after June 30, 2001, upon termination of the disability annuity.
+
+(d) Class T-E membership.-- Notwithstanding any other provision, a person who first becomes a school employee and an active member, or a person who first becomes a multiple service member who is a State employee and a member of the State Employees' Retirement System, on or after the effective date of this subsection and before July 1, 2019, shall be classified as a Class T-E member upon payment of regular member contributions and the shared-risk contributions.
+
+(e) Class T-F membership.-- Notwithstanding any other provision, a person who first becomes a school employee and an active member, or a person who first becomes a multiple service member who is a State employee and a member of the State Employees' Retirement System, on or after the effective date of this subsection and who is eligible to become a Class T-E member shall have the right to elect into Class T-F membership, provided the person elects to become a Class T-F member pursuant to section 8305.2 (relating to election to become a Class T-F member), upon written election filed with the board and payment of regular member contributions and the shared-risk contributions.
+
+(f) Class T-G membership.-- A person who first becomes a school employee and an active member on or after July 1, 2019, shall be classified as a Class T-G member upon payment of regular member contributions and the shared-risk contributions.
+
+(g) Class T-H membership or Class DC participant.-- A person who first becomes a school employee and an active member on or after July 1, 2019, and who is eligible to become a Class T-G member shall have the right to elect to become one of the following:
+
+(1) a Class T-H member, provided the person elects to become a Class T-H member pursuant to section 8305.3 (relating to election to become a Class T-H member), upon written election filed with the board and payment of regular member contributions and the shared-risk contributions; or
+
+(2) a Class DC participant, provided the person elects to become a Class DC participant pursuant to section 8305.4 (relating to election to become a Class DC participant), upon written election filed with the board and payment of mandatory pickup participant contributions.
+
+24c8305v
+
+(May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsecs. (c)(1) and (d) and added subsecs. (f) and (g).
+
+2010 Amendment. Act 120 added subsecs. (d) and (e).
+
+Cross References. Section 8305 is referred to in sections 8304, 8305.5, 8322.1, 8346 of this title.
+
+24c8305.1s
+
+§ 8305.1. Election to become a Class T-D member.
+
+(a) General rule.-- A person who is:
+
+(1) a member of the system; or
+
+(2) a multiple service member who is a State employee and a member of the State Employees' Retirement System;
+
+and who, on the effective date of this subsection, is eligible for Class T-D membership may elect to become a member of Class T-D.
+
+(b) Time for making election.-- The member must elect to become a Class T-D member by filing a written notice with the board on or before December 31, 2001, or before the termination of school service or State service as applicable, whichever first occurs.
+
+(c) Effect of election.-- An election to become a Class T-D member shall remain in effect until the termination of employment. Those members who, on the effective date of this section, contribute at the rate of 5 1/4% shall be deemed to have accepted the basic contribution rate of 6 1/2% for all Class T-D service performed on or after January 1, 2002. Those members who, on the effective date of this section, contribute at the rate of 6 1/4% shall be deemed to have accepted the basic contribution rate of 7 1/2% for all Class T-D service performed on or after January 1, 2002.
+
+(d) Effect of failure to make election.-- If the member fails to timely file an election to become a Class T-D member, then all of the member's Class T-C school service shall be credited as Class T-C service, and said service shall not be eligible for Class T-D service credit upon termination of service and subsequent employment as an active member.
+
+24c8305.1v
+
+(May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Apr. 23, 2002, P.L.272, No.38, eff. imd.)
+
+2002 Amendment. Act 38 amended subsec. (c).
+
+2001 Amendment. Act 9 added section 8305.1. See section 38(a) of Act 9 in the appendix to this title for special provisions relating to elections to change member classification.
+
+Cross References. Section 8305.1 is referred to in sections 8303, 8304, 8305 of this title.
+
+24c8305.2s
+
+§ 8305.2. Election to become a Class T-F member.
+
+(a) General rule.-- A person who first becomes a school employee and an active member, or a person who first becomes a multiple service member who is a State employee and a member of the State Employees' Retirement System, on or after the effective date of this subsection and who is eligible to become a Class T-E member may elect to become a member of Class T-F.
+
+(b) Time for making election.-- A member must elect to become a Class T-F member by filing a written election with the board within 45 days of notification by the board that such member is eligible for such election. A school employee who is eligible to elect to become a Class T-F member who begins USERRA leave during the election period without having elected Class T-F membership may make the election within 45 days after being reemployed from USERRA leave.
+
+(c) Effect of election.-- An election to become a Class T-F member shall be irrevocable and shall commence from the original date of eligibility. A member who elects Class T-F membership shall receive Class T-F service credit on any and all future service, regardless of whether the member terminates service or has a break in service.
+
+(d) Effect of failure to make election.-- If a member fails to timely file an election to become a Class T-F member, then the member shall be enrolled as a member of Class T-E and the member shall never be able to elect Class T-F service, regardless of whether the member terminates service or has a break in service.
+
+24c8305.2v
+
+(Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; July 1, 2013, P.L.174, No.32, eff. July 1, 2013)
+
+2013 Amendment. Act 32 amended subsec. (b).
+
+2010 Amendment. Act 120 added section 8305.2.
+
+Cross References. Section 8305.2 is referred to in sections 8304, 8305 of this title.
+
+24c8305.3s
+
+§ 8305.3. Election to become a Class T-H member.
+
+(a) General rule.-- A person who first becomes a school employee and an active member on or after July 1, 2019, and who is eligible to become a Class T-G member may elect to become a member of Class T-H.
+
+(b) Time for making election.-- A member must elect to become a Class T-H member by filing a written election with the board within 90 days of notification by the board that the member is eligible for the election. A school employee who is eligible to elect to become a Class T-H member who begins USERRA leave during the election period without having elected Class T-H membership may make the election within 90 days after being reemployed from USERRA leave.
+
+(c) Effect of election.-- An election to become a Class T-H member shall be irrevocable and shall commence from the original date of eligibility. A member who elects Class T-H membership shall receive Class T-H service credit on any and all future service, regardless of whether the member terminates service or has a break in service.
+
+(d) Effect of failure to make election.-- If a member fails to timely file an election to become a Class T-H member, and does not elect to become a Class DC participant under section 8305.4 (relating to election to become a Class DC participant), then the member shall be enrolled as a member of Class T-G, and the member shall never be able to elect Class T-H service, regardless of whether the member terminates service or has a break in service.
+
+24c8305.3v
+
+(June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 added section 8305.3.
+
+Cross References. Section 8305.3 is referred to in sections 8304, 8305, 8305.4 of this title.
+
+24c8305.4s
+
+§ 8305.4. Election to become a Class DC participant.
+
+(a) General rule.-- A person who first becomes a school employee and an active member on or after July 1, 2019, and who is eligible to become a Class T-G member may elect to become a participant of Class DC.
+
+(b) Time for making election.-- A member must elect to become a Class DC participant by filing a written election with the board within 90 days of notification by the board that the member is eligible for the election. A school employee who is eligible to elect to become a Class DC participant who begins USERRA leave during the election period without having elected to become a Class DC participant may make the election within 90 days after being reemployed from USERRA leave.
+
+(c) Effect of election.-- An election to become a Class DC participant shall be irrevocable and shall commence from the original date of eligibility. A member who elects to become a Class DC participant shall remain a Class DC participant on any and all future service, regardless of whether the participant terminates service or has a break in service.
+
+(d) Effect of failure to make election.-- If a member fails to timely file an election to become a Class DC participant, and does not elect to become a member of Class T-H under section 8305.3 (relating to election to become a Class T-H member), then the member shall be enrolled as a member of Class T-G, and the member shall never be able to elect to become a Class DC participant, regardless of whether the member terminates service or has a break in service.
+
+24c8305.4v
+
+(June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 added section 8305.4.
+
+Cross References. Section 8305.4 is referred to in sections 8305, 8305.3 of this title.
+
+24c8305.5s
+
+§ 8305.5. Election to become Class T-G, Class T-H or Class DC.
+
+(a) General rule.-- A person who:
+
+(1) is a Class T-C, Class T-D, Class T-E or Class T-F member of the system or a Class T-C, Class T-D, Class T-E or Class T-F multiple service member who is a State employee and a member of the State Employees' Retirement System; and
+
+(2) on July 1, 2019, is an active member of the system or an active member of the State Employees' Retirement System if a multiple service member,
+
+may elect to become a member of Class T-G, Class T-H or a participant of Class DC.
+
+(b) Time for making election.-- The member must elect to become a member of Class T-G or Class T-H or a participant of Class DC by filing a written notice with the board within 90 days of notification by the board that the member is eligible to make the election or before the termination of school service or State service, as applicable, whichever occurs first. A school employee who is eligible to elect to become a member of Class T-G or Class T-H or a participant of Class DC who begins USERRA leave during the election period without having elected the membership may make the election within 90 days after being reemployed from USERRA leave.
+
+(c) Effect of election.-- An election to become a member of Class T-G or Class T-H or a participant in Class DC shall be irrevocable. The election shall apply to all service performed on or after January 1, 2020.
+
+(1) Total contribution rate. A member electing membership in Class T-G or Class T-H shall be deemed to have accepted the basic contribution rate for the class of membership as defined in section 8102 (relating to definitions) in effect at the time of the election, provided that the sum of the total contribution rate plus the mandatory pickup participant contributions of a member who elects membership in Class T-G or Class T-H shall not be more or less than the total contribution rate the member would have contributed had the member not elected such membership. Class T-C and Class T-D members electing membership in Class T-G or Class T-H shall not be subject to the shared-risk contribution rate as determined by section 8321 (relating to regular member contributions for current service).
+
+(2) Mandatory pickup participant contributions. The mandatory pickup participant contribution of a member electing Class T-G or Class T-H shall be the difference between the total contribution rate of the member's prior class of service and the total contribution rate of the elected class of service. A member electing participation in Class DC shall be deemed to have accepted the mandatory pickup participant contribution rate for Class DC equal to the total contribution rate the member would have contributed had the member not elected participation.
+
+(d) Effect of failure to make election.-- If the member fails to timely file an election to become a member of Class T-G or Class T-H or a participant of Class DC, the member shall continue to be enrolled as a member of Class T-C, Class T-D, Class T-E or Class T-F as applicable and the member shall never be able to elect membership in Class T-G or Class T-H or participation in Class DC, regardless of whether the member terminates service, has a break in service or refunds and returns to service.
+
+(e) Former members.-- Class T-C, Class T-D, Class T-E and Class T-F members, or former Class T-C, Class T-D, Class T-E and Class T-F members who, on July 1, 2019, are not eligible to make an election, or who return to service on or after July 1, 2019, shall not be eligible to elect membership in Class T-G or Class T-H or participation in Class DC.
+
+(f) Multiple classes of service.-- A member with more than one class of service who vests the member's retirement benefits in any class of service may not receive distributions from other classes of service until the member's effective date of retirement, regardless of whether the member's benefits resulting from such other classes of service are vested or the member is eligible to receive an annuity. A member with service credited in more than one class of service may not separately vest the benefits and receive annuities from different classes of service with different effective dates.
+
+(g) Eligibility points.-- In determining whether a member, who elects membership in Class T-G or Class T-H or participation in Class DC, accrues the eligibility points required in sections 8102, 8305 (relating to classes of service), 8307 (relating to eligibility for annuities), 8308 (relating to eligibility for vesting), 8345 (relating to member's options) and 8346 (relating to termination of annuities), eligibility points earned by performing credited school service as a member of Class T-C, Class T-D, Class T-E, Class T-F, Class T-G and Class T-H shall be counted in the aggregate for eligibility purposes only. A member who elects participation in Class DC shall earn one eligibility point for each fiscal year in which the Class DC participant contributes to the trust.
+
+24c8305.5v
+
+(June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 added section 8305.5.
+
+Cross References. Section 8305.5 is referred to in section 8345 of this title.
+
+24c8306s
+
+§ 8306. Eligibility points.
+
+(a) General rule.-- An active member of the system shall accrue one eligibility point for each year of credited service as a member of the system or if a multiple service member, as a member of the State Employees' Retirement System. A member shall accrue an additional two-thirds of an eligibility point for each year of Class D-3 credited service under the State Employees' Retirement System. In the case of a fractional part of a year of credited service, a member shall accrue the corresponding fractional portion of an eligibility point.
+
+(a.1) USERRA leave.-- A member or participant who is reemployed from USERRA leave or who dies while performing USERRA leave shall be granted the eligibility points that he would have accrued had he continued in his school office or employment instead of performing USERRA leave. If a school employee who is reemployed from USERRA leave makes the member or mandatory pickup participant contributions to be granted school service credit for the USERRA leave, no additional eligibility points may be granted.
+
+(b) Transitional rule.-- For the purposes of the transition:
+
+(1) In determining whether a member, other than a disability annuitant who returns to school service after June 30, 2001, upon termination of the disability annuity, who is not a school employee or a State employee on June 30, 2001, and July 1, 2001, and who has previous school service, has the five eligibility points required by the definition of "vestee" in sections 8102 (relating to definitions), 8307 (relating to eligibility for annuities), 8308 (relating to eligibility for vesting) and 8345 (relating to member's options), only eligibility points earned by performing credited school service, USERRA leave or credited State service as an active member of the State Employees' Retirement System after June 30, 2001, shall be counted until such member earns one eligibility point by performing credited school service or, if a multiple service member, credited State service after June 30, 2001, at which time all eligibility points as determined under subsection (a) shall be counted.
+
+(2) A member subject to paragraph (1) shall be considered to have satisfied any requirement for five eligibility points contained in this part if the member has at least ten eligibility points determined under subsection (a).
+
+24c8306v
+
+(May 17, 2001, P.L.26, No.9, eff. July 1, 2001; July 1, 2013, P.L.174, No.32, eff. July 1, 2013; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+Cross References. Section 8306 is referred to in sections 8102, 8303 of this title.
+
+24c8307s
+
+§ 8307. Eligibility for annuities.
+
+(a) Superannuation annuity.-- An active or an inactive member who attains superannuation age shall be entitled to receive a superannuation annuity upon termination of service and filing of a proper application. All members must begin receiving a superannuation annuity by the member's required beginning date.
+
+(b) Withdrawal annuity.--
+
+(1) A vestee in Class T-C or Class T-D with five or more eligibility points or an active or inactive Class T-C or Class T-D member who terminates school service having five or more eligibility points shall, upon filing a proper application, be entitled to receive an early annuity.
+
+(2) A vestee in Class T-E or Class T-F with ten or more eligibility points or an active or inactive Class T-E or Class T-F member who terminates school service having ten or more eligibility points shall, upon filing a proper application, be entitled to receive an early annuity.
+
+(3) A vestee in Class T-G or Class T-H with ten or more eligibility points or an active or inactive Class T-G or Class T-H member who terminates school service having ten or more eligibility points shall, upon filing a proper application, be entitled to receive an early annuity.
+
+(c) Disability annuity.-- An active or inactive member who has credit for at least five years of service shall, upon filing of a proper application, be entitled to a disability annuity if he becomes mentally or physically incapable of continuing to perform the duties for which he is employed and qualifies for an annuity in accordance with the provisions of section 8505(c)(1) (relating to duties of board regarding applications and elections of members and participants).
+
+24c8307v
+
+(Apr. 29, 1994, P.L.159, No.29, eff. 60 days; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2001 Amendment. See section 36.1 of Act 9 in the appendix to this title for special provisions relating to applicability of amendment to Public School Employees' Retirement System members.
+
+Special Provisions in Appendix. See section 4(5) of Act 96 of 1975 in the appendix to this title for the effective date of provisions relating to eligibility for disability annuities.
+
+Cross References. Section 8307 is referred to in sections 8305.5, 8306, 8309, 8342, 8343, 8344, 8347, 8507 of this title.
+
+24c8308s
+
+§ 8308. Eligibility for vesting.
+
+Any Class T-C or Class T-D member who terminates school service, or if a multiple service member and an active member of the State Employees' Retirement System who terminates State service, with five or more eligibility points shall be entitled to vest his retirement benefits until the member's required beginning date. Any Class T-E, Class T-F, Class T-G or Class T-H member who terminates school service, or if a multiple service member and an active member of the State Employees' Retirement System who terminates State service, with ten or more eligibility points shall be entitled to vest his retirement benefits until his required beginning date.
+
+24c8308v
+
+(May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2001 Amendment. See section 36.1 of Act 9 in the appendix to this title for special provisions relating to applicability of amendment to Public School Employees' Retirement System members.
+
+Cross References. Section 8308 is referred to in sections 8305.5, 8306 of this title.
+
+24c8309s
+
+§ 8309. Eligibility for death benefits.
+
+In the event of the death of a member who is eligible for an annuity in accordance with section 8307(a) or (b) (relating to eligibility for annuities) his beneficiary shall be entitled to a death benefit as provided in section 8347 (relating to death benefits). In the event of the death of a member not eligible for an annuity his beneficiary shall receive the accumulated deductions standing to the member's credit in the fund.
+
+24c8310s
+
+§ 8310. Eligibility for refunds.
+
+Upon termination of service any active member, regardless of eligibility for benefits, may elect to receive his accumulated deductions by his required beginning date in lieu of any benefit from the system to which he is entitled.
+
+24c8310v
+
+(Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+Cross References. Section 8310 is referred to in section 8505.1 of this title.
+
+24c8311s
+
+§ 8311. Eligibility for early retirement.
+
+Notwithstanding any provisions of this title to the contrary, for the period only of June 1, 1982 through August 31, 1982, the following retirement options shall be available to specified eligible members as follows:
+
+(1) During the period June 1, 1982 through August 31, 1982, those members 55 years or older with a minimum of 25 eligibility points who choose to retire, may do so with no reduction in the sum of his or her single life annuities because of age.
+
+(2) During the period June 1, 1982 through August 31, 1982, in the case of those members age 50 to 55 having a minimum of 25 eligibility points, the sum of single life annuities for members who choose to retire shall be reduced by a percentage determined by multiplying the number of months, including a fraction of a month as a full month, by which the effective date precedes age 55 by one-fourth percent.
+
+24c8311v
+
+(June 17, 1982, P.L.534, No.152, eff. imd.)
+
+1982 Amendment. Act 152 added section 8311. See sections 2, 3 and 4 of Act 152 in the appendix to this title for special provisions relating to legislative intent, nonseverability and retroactivity.
+
+24c8312s
+
+§ 8312. Eligibility for special early retirement.
+
+Notwithstanding any provisions of this title to the contrary, for the period only of July 1, 1985, to July 1, 1997, the following special early retirement provisions shall be applicable to specified eligible members as follows:
+
+(1) During the period of July 1, 1985 to June 30, 1986, any member who has attained the age of at least 53 years and has credit for at least 30 eligibility points shall be entitled, upon termination of service and filing of a proper application, to receive a maximum single life annuity calculated pursuant to section 8342 (relating to maximum single life annuity) without any reduction by virtue of an effective date of retirement which is under the superannuation age.
+
+(2) During the period of July 1, 1985 to June 30, 1986, any member who has attained the age of at least 50 years but not greater than 53 years and has credit for at least 30 eligibility points shall be entitled, upon termination of service and filing of a proper application, to receive a maximum single life annuity calculated pursuant to section 8342 with a reduction by virtue of an effective date of retirement which is under the superannuation age of a percentage determined by multiplying the number of months, including a fraction of a month as a full month, by which the effective date of retirement precedes the attainment of age 53 by 0.25%.
+
+(3) During the period of July 1, 1987, to June 30, 1993, a member who has credit for at least 30 eligibility points shall be entitled, upon termination of service and filing of a proper application, to receive a maximum single life annuity calculated pursuant to section 8342 without any reduction by virtue of an effective date of retirement which is under the superannuation age.
+
+(4) During the period of July 1, 1993, to July 1, 1997, a member who has credit for at least 30 eligibility points shall be entitled, upon termination of service and filing of a proper application, to receive a maximum single life annuity calculated pursuant to section 8342 without any reduction by virtue of an effective date of retirement which is under the superannuation age.
+
+24c8312v
+
+(June 29, 1984, P.L.450, No.95, eff. imd.; July 8, 1986, P.L.435, No.91, eff. imd.; July 13, 1987, P.L.354, No.69, eff. imd.; Oct. 21, 1988, P.L.844, No.112, eff. Jan. 1, 1989; Aug. 5, 1991, P.L.183, No.23, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. imd.)
+
+1994 Amendment. Section 21 of Act 29 provided that the amendment of section 8312 shall be retroactive to July 1, 1993. See section 19 of Act 29 in the appendix to this title for special provisions relating to liability for additional benefits.
+
+24c8313s
+
+§ 8313. Eligibility for limited early retirement.
+
+Notwithstanding any provisions of this title to the contrary, the following early retirement provisions shall be applicable to eligible members:
+
+(1) Any member who, during the period of time from the effective date of this section through July 10, 1998:
+
+(i) has credit for at least 30 eligibility points;
+
+(ii) terminates school service; and
+
+(iii) files an application for an annuity with an effective date of retirement not later than July 11, 1998,
+
+shall be entitled to receive a maximum single life annuity calculated pursuant to section 8342 (relating to maximum single life annuity) without any reduction by virtue of an effective date of retirement which is under the superannuation age.
+
+(2) Any member who, during the period of time from April 1, 1999, through June 30, 1999:
+
+(i) has credit for at least 30 eligibility points;
+
+(ii) terminates school service; and
+
+(iii) files an application for an annuity with an effective date of retirement not later than July 1, 1999,
+
+shall be entitled to receive a maximum single life annuity calculated pursuant to section 8342 without any reduction by virtue of an effective date of retirement which is under the superannuation age.
+
+24c8313v
+
+(Apr. 2, 1998, P.L.229, No.41, eff. imd.)
+
+1998 Amendment. Act 41 added section 8313.
+
+24c8321h
+
+SUBCHAPTER B
+
+CONTRIBUTIONS
+
+Sec.
+
+8321. Regular member contributions for current service.
+
+8322. Joint coverage member contributions.
+
+8322.1. Pickup contributions.
+
+8323. Member contributions for creditable school service.
+
+8324. Contributions for purchase of credit for creditable nonschool service and noncreditable school service.
+
+8325. Incomplete payments.
+
+8325.1. Annual compensation limit under IRC § 401(a)(17).
+
+8326. Contributions by the Commonwealth.
+
+8327. Payments by employers.
+
+8327.1. Nonparticipating employer withdrawal liability.
+
+8328. Actuarial cost method.
+
+8329. Payments on account of social security deductions from appropriations.
+
+8330. Appropriations by the Commonwealth.
+
+24c8321s
+
+§ 8321. Regular member contributions for current service.
+
+(a) General.-- Regular member contributions shall be made to the fund on behalf of each active member for current service except for any period of current service in which the making of such contributions has ceased solely by reason of any provision of this part relating to the limitations under IRC § 401(a)(17) or 415.
+
+(b) Class T-E, Class T-F, Class T-G and Class T-H shared-risk contributions.--
+
+(1) Commencing with the annual actuarial valuation performed under section 8502(j) (relating to administrative duties of board), for the period ending June 30, 2014, and every three years thereafter, the board shall compare the actual investment rate of return, net of fees, to the annual interest rate adopted by the board for the calculation of the normal contribution rate, based on the market value of assets, for the prior ten-year period. If the actual investment rate of return, net of fees, is less than the annual interest rate adopted by the board by an amount of 1% or more, then the shared-risk contribution rate of Class T-E and T-F members will increase by .5% and the shared-risk contribution rate of Class T-G and Class T-H members will increase by .75%. If the actual investment rate of return, net of fees, is equal to or exceeds the annual interest rate adopted by the board by less than 1%, then the shared-risk contributions rate of Class T-E and T-F members will decrease by .5% and the shared-risk contribution rate of Class T-G and Class T-H members will decrease by .75%, provided the total member contribution rate on the date of the actuarial valuation is above the member's basic contribution rate. If the actual investment rate of return, net of fees, is more than the annual interest rate adopted by the board by an amount of 1% or more, then the shared-risk contribution rate of Class T-E and Class T-F members will decrease by .5% and the shared-risk contribution rate of Class T-G and Class T-H members will decrease by .75%. If the actual investment rate of return, net of fees, is equal to or below the annual interest rate adopted by the board by less than 1%, then:
+
+(i) the shared-risk contribution rate of Class T-E and Class T-F members will increase by .5%; and
+
+(ii) the shared-risk contribution rate of Class T-G and Class T-H members will increase by .75%, provided the total member contribution rate on the date of the actuarial valuation is below the member's basic contribution rate.
+
+(2) Notwithstanding paragraph (1), the total member contribution rate for Class T-E members shall not be less than 5.5%, nor more than 9.5%. The total member contribution rate for Class T-F members shall not be less than 8.3%, nor more than 12.3%. The total member contribution rate for Class T-G members shall not be less than 2.5% nor more than 8.5%. The total member contribution rate for Class T-H members shall not be less than 1.5% nor more than 7.5%. Notwithstanding this subsection, if the system's actuarial funded status is 100% or more as of the date used for the comparison required under this subsection, as determined in the current annual actuarial valuation, the shared-risk contribution rate shall not be greater than zero. In the event that the annual interest rate adopted by the board for the calculation of the normal contribution rate is changed during the period used to determine the shared-risk contribution rate, the board, with the advice of the actuary, shall determine the applicable rate during the entire period, expressed as an annual rate. The following provisions apply:
+
+(i) Until the system has a ten-year period of investment rate of return experience following the effective date of this subsection, the look-back period shall begin not earlier than the effective date of this subsection.
+
+(ii) For any fiscal year in which the employer contribution rate is lower than the final contribution rate under section 8328(h) (relating to actuarial cost method), the total member contribution rate for Class T-E, Class T-F, Class T-G and Class T-H members shall be prospectively reset to the basic contribution rate, provided the total member contribution rate is at or above the basic contribution rate.
+
+(iii) There shall be no increase in the member contribution rate if there has not been an equivalent increase to the employer contribution rate over the previous three-year period.
+
+(3) Notwithstanding paragraph (1), shared-risk member contributions for Class T-E, Class T-F, Class T-G and Class T-H service shall not be made in any fiscal year in which the Commonwealth fails to make the annually required contribution to the fund as provided under section 8328.
+
+24c8321v
+
+(July 22, 1983, P.L.104, No.31, eff. imd.; Dec. 19, 1984, P.L.1191, No.226, eff. imd.; Dec. 20, 1995, P.L.689, No.77, eff. July 1, 1996; May 17, 2001, P.L.26, No.9, eff. imd.; Nov. 23, 2010, P.L.1269, No.120; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2010 Amendment. Act 120 amended the entire section, effective July 1, 2011, as to subsec. (b) and immediately as to the remainder of the section. See section 21 of Act 120 in the appendix to this title for special provisions relating to changes in accrued liability of Public School Employees' Retirement System.
+
+Special Provisions in Appendix. See section 3(3) of Act 96 of 1975 in the appendix to this title for the continuation of rights of members of Class T-B under former provisions of law relating to contributions for current service.
+
+Cross References. Section 8321 is referred to in sections 8102, 8305.5, 8322, 8322.1, 8502, 8536 of this title.
+
+24c8322s
+
+§ 8322. Joint coverage member contributions.
+
+The regular member contributions made to the fund as and to the extent required by section 8321 (relating to regular member contributions for current service) for current service of a joint coverage member shall be reduced by 40% of the tax on taxable wages prescribed by the Federal Insurance Contributions Act, IRC § 3101 et seq., exclusive of that portion of such tax attributable to coverage for disability and medical benefits.
+
+24c8322v
+
+(Dec. 20, 1995, P.L.689, No.77, eff. July 1, 1996)
+
+Cross References. Section 8322 is referred to in section 8322.1 of this title.
+
+24c8322.1s
+
+§ 8322.1. Pickup contributions.
+
+(a) Treatment for purposes of IRC § 414(h).-- All contributions to the fund required to be made under sections 8321 (relating to regular member contributions for current service), 8322 (relating to joint coverage member contributions) and 8305 (relating to classes of service), with respect to current school service rendered by an active member on or after January 1, 1983, shall be picked up by the employer and shall be treated as the employer's contribution for purposes of IRC § 414(h).
+
+(b) Treatment for other purposes.-- For all other purposes, under this part and otherwise, such pickup contributions shall be treated as contributions made by a member in the same manner and to the same extent as contributions made by a member prior to January 1, 1983.
+
+24c8322.1v
+
+(July 22, 1983, P.L.104, No.31, eff. imd.; Dec. 19, 1984, P.L.1191, No.226, eff. imd.; Dec. 20, 1995, P.L.689, No.77, eff. imd.; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsec. (a).
+
+1995 Amendment. Section 15(2) of Act 77 provided that the amendment shall be retroactive to January 1, 1983, but shall be deemed a clarifying amendment and declaratory of original intent.
+
+1984 Amendment. Act 226 reenacted the entire section, retroactive to January 1, 1983. See section 9 of Act 226 in the appendix to this title for special provisions relating to applicability of existing rules and regulations.
+
+24c8323s
+
+§ 8323. Member contributions for creditable school service.
+
+(a) Previous school service, sabbatical leave and full coverage.-- The contributions to be paid by an active member or an eligible State employee for credit in the system for reinstatement of all previously credited school service, school service not previously credited, sabbatical leave as if he had been in full-time daily attendance, or full-coverage membership shall be sufficient to provide an amount equal to the accumulated deductions which would have been standing to the credit of the member for such service had regular member contributions been made with full coverage at the rate of contribution necessary to be credited as Class T-C service, Class T-D service if the member is a Class T-D member, Class T-E service if the member is a Class T-E member, Class T-F service if the member is a Class T-F member, Class T-G service if the member is a Class T-G member or Class T-H service if the member is a Class T-H member and had such contributions been credited with statutory interest during the period the contributions would have been made and during all periods of subsequent school and State service up to the date of purchase.
+
+(b) Class T-C membership.-- The contributions to be paid by a member who elects to transfer to Class T-C shall be equal to the amount of additional contributions, if any, which he would have made had he become a member of Class T-C on July 1, 1967 and had such contributions been credited with statutory interest during all periods of subsequent school and State service up to the date of purchase.
+
+(c) Approved leave of absence other than sabbatical leave and activated military service leave.-- The contributions to be paid by an active member for credit for an approved leave of absence, other than sabbatical leave and activated military service leave, shall be sufficient to transfer his membership to Class T-C or to Class T-D if the member is a Class T-D member, to Class T-E if the member is a Class T-E member, to Class T-F if the member is a Class T-F member, to Class T-G service if the member is a Class T-G member or to Class T-H service if the member is a Class T-H member and further to provide an annuity as a Class T-C member or Class T-D member if the member is a Class T-D member, to Class T-E if the member is a Class T-E member, to Class T-F if the member is a Class T-F member, to Class T-G service if the member is a Class T-G member or to Class T-H service if the member is a Class T-H member for such additional credited service. Such amount shall be the sum of the amount required in accordance with the provisions of subsection (b) and an amount determined as the sum of the member's basic contribution rate and the normal contribution rate as provided in section 8328 (relating to actuarial cost method) during such period multiplied by the compensation which was received or which would have been received during such period and with statutory interest during all periods of subsequent school and State service up to the date of purchase.
+
+(c.1) Activated military service leave.-- The contributions to be paid by an active member for credit for all activated military service leave as if he had been in regular attendance in the duties for which he is employed shall be sufficient to provide an amount equal to the accumulated deductions which would have been standing to the credit of the member for such service had regular member contributions been made with full coverage at the rate of contribution necessary to be credited as Class T-C service or Class T-D service if the member is a Class T-D member, Class T-E service if the member is a Class T-E member or Class T-F if the member is a Class T-F member and had such contributions been credited with statutory interest during the period the contributions would have been made and during all periods of subsequent State and school service up to the date of purchase. In the case of activated military service leave beginning after the date of enactment of this subsection, contributions due from the member shall be made as if he is in regular attendance in the duties for which he is employed.
+
+(d) Certification and payment of contributions.--
+
+(1) In all cases other than for the purchase of credit for sabbatical leave and activated military service leave beginning before the effective date of paragraph (2), the amount payable shall be certified by the board in accordance with methods approved by the actuary and may be paid in a lump sum within 90 days or in the case of an active member or an eligible State employee who is an active member of the State Employees' Retirement System it may be amortized with statutory interest through salary deductions to the system in amounts agreed upon by the member and the board. The salary deduction amortization plans agreed to by members and the board may include a deferral of payment amounts and statutory interest until the termination of school service or State service as the board in its sole discretion decides to allow. The board may limit salary deduction amortization plans to such terms as the board in its sole discretion determines. In the case of an eligible State employee who is an active member of the State Employees' Retirement System, the agreed upon salary deductions shall be remitted to the State Employees' Retirement Board, which shall certify and transfer to the board the amounts paid.
+
+(2) In the case of activated military service leave beginning before the effective date of this paragraph, the amount payable may be paid according to this subsection or subsection (c.1), but all lump sum payments must be made within one year of the termination of activated military service leave.
+
+24c8323v
+
+(July 22, 1983, P.L.104, No.31, eff. imd.; Dec. 19, 1984, P.L.1191, No.226, eff. imd; Aug. 5, 1991, P.L.183, No.23, eff. imd.; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsecs. (a), (c) and (d)(1).
+
+2010 Amendment. Act 120 amended subsecs. (a), (c) and (c.1).
+
+2001 Amendment. Act 9 amended subsecs. (a), (c), (c.1) and (d).
+
+Special Provisions in Appendix. See section 3(2) and 4(1) of Act 96 of 1975 in the appendix to this title for special provisions relating to payment of interest on contributions for purchase of creditable service under former provisions of law and to the effective date of provisions relating to the purchase of credit for previous creditable service.
+
+Cross References. Section 8323 is referred to in section 8504 of this title.
+
+24c8324s
+
+§ 8324. Contributions for purchase of credit for creditable nonschool service and noncreditable school service.
+
+(a) Source of contributions.-- The total contributions to purchase credit as a member of Class T-C, Class T-E, Class T-F, Class T-G or Class T-H for creditable nonschool service of an active member or an eligible State employee shall be paid either by the member, the member's previous employer, the Commonwealth, or a combination thereof, as provided by law.
+
+(b) Nonintervening military service.-- The amount due for the purchase of credit for military service other than intervening military service shall be determined by applying the member's basic contribution rate plus the normal contribution rate as provided in section 8328 (relating to actuarial cost method) at the time of entry of the member into school service subsequent to such military service to one-third of his total compensation received during the first three years of such subsequent credited school service and multiplying the product by the number of years and fractional part of a year of creditable nonintervening military service being purchased together with statutory interest during all periods of subsequent school and State service to date of purchase. Upon certification of the amount due, payment may be made in a lump sum within 90 days or in the case of an active member or an eligible State employee who is an active member of the State Employees' Retirement System it may be amortized with statutory interest through salary deductions to the system in amounts agreed upon by the member and the board. The salary deduction amortization plans agreed to by members and the board may include a deferral of payment amounts and statutory interest until the termination of school service or State service as the board in its sole discretion decides to allow. The board may limit salary deduction amortization plans to such terms as the board in its sole discretion determines. In the case of an eligible State employee who is an active member of the State Employees' Retirement System, the agreed upon salary deductions shall be remitted to the State Employees' Retirement Board, which shall certify and transfer to the board the amounts paid. Application may be filed for all such military service credit upon completion of three years of subsequent credited school service and shall be credited as Class T-C service. In the event that a Class T-E member makes a purchase of credit for such military service, then such service shall be credited as Class T-E service. In the event that a Class T-F member makes a purchase of credit for such military service, then such service shall be credited as Class T-F service. In the event that a Class T-G member makes a purchase of credit for such military service, then such service shall be credited as Class T-G service. In the event that a Class T-H member makes a purchase of credit for such military service, then such service shall be credited as Class T-H service.
+
+(c) Intervening military service.-- Contributions on account of credit for intervening military service shall be determined by the member's basic contribution rate and compensation at the time of entry of the member into active military service, together with statutory interest during all periods of subsequent school and State service to date of purchase. Upon application for such credit the amount due shall be certified in the case of each member by the board, in accordance with methods approved by the actuary, and contributions may be made by one of the following methods:
+
+(1) Regular monthly payments during active military service.
+
+(2) A lump sum payment within 90 days of certification of the amount due.
+
+(3) Salary deductions to the system in amounts agreed upon by the member and the board. The salary deduction amortization plans agreed to by the members and the board may include a deferral of payment amounts and statutory interest until the termination of school service or State service as the board in its sole discretion decides to allow. The board may limit salary deduction amortization plans to such terms as the board in its sole discretion determines. In the case of an eligible State employee who is an active member of the State Employees' Retirement System, the agreed upon salary deductions shall be remitted to the State Employees' Retirement Board, which shall certify and transfer to the board the amounts paid.
+
+(d) Other creditable nonschool service and noncreditable school service.--
+
+(1) Contributions on account of Class T-C credit for creditable nonschool service other than military service shall be determined by applying the member's basic contribution rate plus the normal contribution rate as provided in section 8328 at the time of the member's entry into school service subsequent to such creditable nonschool service to his total compensation received during the first year of subsequent credited school service and multiplying the product by the number of years and fractional part of a year of creditable nonschool service being purchased together with statutory interest during all periods of subsequent school or State service to the date of purchase, except that in the case of purchase of credit for creditable nonschool service as set forth in section 8304(b)(5) (relating to creditable nonschool service) the member shall pay only the employee's share unless otherwise provided by law. Upon certification of the amount due, payment may be made in a lump sum within 90 days or in the case of an active member or an eligible State employee who is an active member of the State Employees' Retirement System it may be amortized with statutory interest through salary deductions to the system in amounts agreed upon by the member and the board. The salary deduction amortization plans agreed to by the members and the board may include a deferral of payment amounts and statutory interest until the termination of school service or State service as the board in its sole discretion decides to allow. The board may limit salary deduction amortization plans to such terms as the board in its sole discretion determines. In the case of an eligible State employee who is an active member of the State Employees' Retirement System, the agreed upon salary deductions shall be remitted to the State Employees' Retirement Board, which shall certify and transfer to the board the amounts paid.
+
+(2) Contributions on account of Class T-E, Class T-F, Class T-G or Class T-H credit for creditable nonschool service other than military service shall be the present value of the full actuarial cost of the increase in the projected superannuation annuity caused by the additional service credited on account of the purchase. Upon certification of the amount due, payment may be made in a lump sum within 90 days or, in the case of an active member or an eligible State employee who is an active member of the State Employees' Retirement System, it may be amortized with statutory interest through salary deductions to the system in amounts agreed upon by the member and the board. The salary deduction amortization plans agreed to by the members and the board may include a deferral of payment amounts and statutory interest until the termination of school service or State service as the board in its sole discretion decides to allow. The board may limit salary deduction amortization plans to the terms as the board in its sole discretion determines. In the case of an eligible State employee who is an active member of the State Employees' Retirement System, the agreed upon salary deductions shall be remitted to the State Employees' Retirement Board, which shall certify and transfer to the board the amounts paid.
+
+(3) Contributions on account of Class T-E, Class T-F, Class T-G or Class T-H credit for noncreditable school service other than military service shall be the present value of the full actuarial cost of the increase in the projected superannuation annuity caused by the additional service credited on account of the purchase. Upon certification of the amount due, payment may be made in a lump sum within 90 days or, in the case of an active member or an eligible State employee who is an active member of the State Employees' Retirement System, it may be amortized with statutory interest through salary deductions to the system in amounts agreed upon by the member and the board. The salary deduction amortization plans agreed to by the members and the board may include a deferral of payment amounts and statutory interest until the termination of school service or State service as the board in its sole discretion decides to allow. The board may limit salary deduction amortization plans to the terms as the board in its sole discretion determines. In the case of an eligible State employee who is an active member of the State Employees' Retirement System, the agreed upon salary deductions shall be remitted to the State Employees' Retirement Board, which shall certify and transfer to the board the amounts paid.
+
+(e) Creditable work experience.-- Contributions on account of Class T-C, Class T-E, Class T-F, Class T-G or Class T-H credit for creditable work experience pursuant to section 8304(b)(6) shall be the present value of the full actuarial cost of the increase in the projected superannuation annuity caused by the additional service credited on account of the purchase of creditable work experience. The amount paid for the purchase of credit for creditable work experience shall not be payable as a lump sum under section 8345(a)(4)(iii) (relating to member's options). Any individual eligible to receive an annuity, excluding an annuity received under the Federal Social Security Act (42 U.S.C. § 301 et seq.), in another pension system, other than a military pension system, shall not be eligible to purchase this service.
+
+(f) Creditable maternity leave.-- Contributions on account of Class T-C, Class T-E or Class T-F credit for creditable maternity leave pursuant to section 8304(b)(7) shall be determined by applying the member's basic contribution rate plus the normal contribution rate as provided in section 8328 at the time of the member's return to school service to the total compensation received during the first year of subsequent school service and multiplying the product by the number of years and fractional part of a year of creditable service being purchased, together with statutory interest during all periods of subsequent school or State service to the date of purchase. The amount paid for the purchase of credit for creditable maternity leave shall not be eligible for withdrawal as a lump sum under section 8345(a)(4)(iii).
+
+24c8324v
+
+(Dec. 19, 1984, P.L.1191, No.226, eff. 60 days; Aug. 5, 1991, P.L.183, No.23, eff. imd.; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+Special Provisions in Appendix. See sections 3(2) and 4(1) of Act 96 of 1975 in the appendix to this title for special provisions relating to payment of interest on contributions for purchase of creditable service under former provisions of law and to the effective date of provisions relating to the purchase of credit for previous creditable service.
+
+Cross References. Section 8324 is referred to in section 8504 of this title.
+
+24c8325s
+
+§ 8325. Incomplete payments.
+
+In the event that a member terminates school service or a multiple service member who is an active member of the State Employees' Retirement System terminates State service before any agreed upon payments, including USERRA leave, or return of benefits on account of returning to school service or entering State service and electing multiple service have been completed, the member or multiple service member who is an active member of the State Employees' Retirement System shall have the right to pay within 30 days of termination of school service or State service the balance due, including interest, in a lump sum, and the annuity shall be calculated including full credit for the previous school service, creditable nonschool service, or full-coverage membership. In the event a member does not pay the balance due within 30 days of termination of school service or in the event a member dies in school service or within 30 days of termination of school service or in the case of a multiple service member who is an active member of the State Employees' Retirement System does not pay the balance due within 30 days of termination of State service or dies in State service or within 30 days of termination of State service and before the agreed upon payments have been completed, the present value of the benefit otherwise payable shall be reduced by the balance due, including interest, and the benefit payable shall be calculated as the actuarial equivalent of such reduced present value.
+
+24c8325v
+
+(May 17, 2001, P.L.26, No.9, eff. July 1, 2001; July 1, 2013, P.L.174, No.32, eff. July 1, 2013)
+
+Cross References. Section 8325 is referred to in sections 8302, 8326, 8327, 8507 of this title.
+
+24c8325.1s
+
+§ 8325.1. Annual compensation limit under IRC § 401(a)(17).
+
+(a) General rule.-- In addition to other applicable limitations set forth in this part, and notwithstanding any provision of this part to the contrary, the annual compensation of each noneligible member and each participant taken into account for benefit purposes under this subchapter shall not exceed the limitation under IRC § 401(a)(17). On and after July 1, 1996, any reference in this part to the limitation under IRC § 401(a)(17) shall mean the Omnibus Budget Reconciliation Act of 1993 (OBRA '93) (Public Law 103-66, 107 Stat. 312) annual compensation limit set forth in this subsection. The OBRA '93 annual compensation limit is $150,000, as adjusted by the commissioner for increases in the cost of living in accordance with IRC § 401(a)(17)(B). The cost-of-living adjustment in effect for a calendar year applies to any determination period which is a period, not exceeding 12 months, over which compensation is determined, beginning in such calendar year. If a determination period consists of fewer than 12 months, the OBRA '93 compensation limit will be multiplied by a fraction, the numerator of which is the number of months in the determination period and the denominator of which is 12.
+
+(b) Grandfather exception.-- The limitation under IRC § 401(a)(17) shall not apply to an individual who first became a member of the system prior to July 1, 1996, to the extent that the application of such limitation to such member would reduce the amount of compensation that is allowed to be taken into account for benefit purposes under this subchapter below the amount that was allowed to be taken into account under this subchapter as in effect on July 1, 1993.
+
+24c8325.1v
+
+(Dec. 20, 1995, P.L.689, No.77, eff. July 1, 1996; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsec. (a).
+
+1995 Amendment. Act 77 added section 8325.1.
+
+Cross References. Section 8325.1 is referred to in section 8102 of this title.
+
+24c8326s
+
+§ 8326. Contributions by the Commonwealth.
+
+(a) Contributions on behalf of active members.-- The Commonwealth shall make contributions into the fund on behalf of all active members and participants, including members and participants on activated military service leave, in an amount equal to one-half the amount certified by the board as necessary to provide, together with the members' contributions, annuity reserves on account of prospective annuities as provided in this part in accordance with section 8328 (relating to actuarial cost method). In case a school employee has elected membership in a retirement program approved by the employer, the Commonwealth shall contribute to such program on account of his membership an amount no greater than the amount it would have contributed had the employee been a member of the Public School Employees' Retirement System.
+
+(b) Contributions on behalf of annuitants.-- The Commonwealth shall make contributions on behalf of all annuitants in an amount equal to one-half of the amount certified by the board as necessary to fund the additional liabilities for minimum and supplemental annuities in accordance with section 8328(d). The Commonwealth shall make contributions to be deposited into the health insurance account on behalf of all eligible annuitants in an amount equal to one-half of the amount certified by the board as necessary to fund the premium assistance program in accordance with section 8509 (relating to health insurance premium assistance program).
+
+(c) Contributions after June 30, 1995.--
+
+(1) The Commonwealth shall make contributions into the fund on behalf of all active members and participants, including members and participants on activated military service leave, for service performed after June 30, 1995, in the following manner:
+
+(i) For members and participants who are employees of employers that are school entities, no Commonwealth contributions shall be made.
+
+(ii) For members and participants who are employees of employers that are not school entities, the amount computed under subsection (a).
+
+(2) The Commonwealth shall make contributions into the fund on behalf of annuitants for all amounts due to the fund after June 30, 1995, including, but not limited to, amounts due pursuant to section 8328(d) and (f), in the following manner:
+
+(i) For members and participants who are employees of employers who are school entities, no Commonwealth contributions shall be made.
+
+(ii) For members and participants who are employees of employers who are not school entities, the amount computed under subsection (b).
+
+(d) Contributions resulting from members reemployed from USERRA leave.-- When a school employee reemployed from USERRA leave makes the member contributions required to be granted school service credit for the USERRA leave, either by actual payment or by actuarial debt under section 8325 (relating to incomplete payments), the Commonwealth employer or other employer by whom the school employee is employed at the time the member contributions are made, or the last employer before termination in the case of payment under sections 8327 (relating to payments by employers) and 8535 (relating to payments to school entities by Commonwealth), shall make any employer contributions that would have been made under this section as if the employee making the member contributions after being reemployed from USERRA leave continued to be employed in his school office or position instead of performing USERRA leave.
+
+24c8326v
+
+(Aug. 5, 1991, P.L.183, No.23, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. July 1, 1995; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; July 1, 2013, P.L.174, No.32, eff. July 1, 2013; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsecs. (a) and (c).
+
+2013 Amendment. Act 32 added subsec. (d).
+
+2010 Amendment. See section 21 of Act 120 in the appendix to this title for special provisions relating to changes in accrued liability of Public School Employees' Retirement System.
+
+1994 Amendment. See section 18 of Act 29 in the appendix to this title for special provisions relating to applicability to 1995-1996 and succeeding school years.
+
+24c8327s
+
+§ 8327. Payments by employers.
+
+(a) General rule.-- Each employer, including the Commonwealth as employer of employees of the Department of Education, State-owned colleges and universities, Thaddeus Stevens College of Technology, Western Pennsylvania School for the Deaf, Scotland School for Veterans' Children and The Pennsylvania State University, shall make payments to the fund each quarter in an amount equal to one-half the sum of the percentages, as determined under section 8328 (relating to actuarial cost method), applied to the total compensation during the pay periods in the preceding quarter of all its employees who were members of the system during such period, including members on activated military service leave. In the event a member on activated military service leave does not return to service for the necessary time or receives an undesirable, bad conduct or dishonorable discharge or does not elect to receive credit for activated military service under section 8302(b.1)(3) (relating to credited school service), the contributions made by the employer on behalf of such member shall be returned with valuation interest upon application by the employer.
+
+(b) Deduction from appropriations.--
+
+(1) To facilitate the payment of amounts due from any employer to the fund and the trust through the State Treasurer and to permit the exchange of credits between the State Treasurer and any employer, the Secretary of Education and the State Treasurer shall cause to be deducted and paid into the fund and the trust from the amount of any moneys due to any employer on account of any appropriation for schools or other purposes amounts equal to the employer contributions, employer defined contributions, pickup contributions, mandatory participant contributions, voluntary contributions, amounts owed pursuant to section 8327.1 (relating to nonparticipating employer withdrawal liability) and other amounts related to plan administration that an employer is required to pay to the fund and the trust, as certified by the board, and as remains unpaid on the date such appropriations would otherwise be paid to the employer. Such amount shall be credited to the appropriate accounts in the fund and the trust.
+
+(2) To facilitate the payments of amounts due from any charter school, as defined in Article XVII-A of the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, to the fund and the trust through the State Treasurer and to permit the exchange of credits between the State Treasurer and any employer, the Secretary of Education and the State Treasurer shall cause to be deducted and paid into the fund and the trust from any funds appropriated to the Department of Education for public school employees' retirement contributions and basic education of the chartering school district of a charter school equal to the employer contributions, employer defined contributions, pickup contributions, mandatory participant contributions, voluntary contributions, amounts pursuant to section 8327.1 and other amounts related to plan administration that a charter school is required to pay to the fund and the trust, as certified by the board, and as remains unpaid on the date such appropriations would otherwise be paid to the chartering school district or charter school. Such amounts shall be credited to the appropriate accounts in the fund and the trust. Any reduction in payments to a chartering school district made pursuant to this section shall be deducted from the amount due to the charter school district pursuant to the Public School Code of 1949.
+
+(c) Payments by employers after June 30, 1995, and before June 30, 2019.-- After June 30, 1995, and before June 30, 2019, each employer, including the Commonwealth as employer of employees of the Department of Education, State-owned colleges and universities, Thaddeus Stevens College of Technology, Western Pennsylvania School for the Deaf, Scotland School for Veterans' Children and The Pennsylvania State University, shall make payments to the fund and the trust each quarter in an amount computed in the following manner:
+
+(1) For an employer that is a school entity, the amount shall be the sum of the percentages as determined under section 8328 applied to the total compensation during the pay periods in the preceding quarter of all employees who were active members of the system or active participants of the plan during such period, including members or active participants on activated military service leave. In the event a member on activated military service leave does not return to service for the necessary time or receives an undesirable, bad conduct or dishonorable discharge or does not elect to receive credit for activated military service under section 8302(b.1)(3), the contribution made by the employer on behalf of such member shall be returned with valuation interest upon application by the employer.
+
+(2) For an employer that is not a school entity, the amount computed under subsection (a).
+
+(3) For any employer, whether or not a school entity, in computing the amount of payment due each quarter, there shall be excluded from the total compensation referred to in this subsection and subsection (a) any amount of compensation of a noneligible member on the basis of which member or participant contributions have not been made by reason of the limitation under IRC § 401(a)(17), except as otherwise provided in this part. Any amount of contribution to the fund paid by the employer on behalf of a noneligible member on the basis of compensation which was subject to exclusion from total compensation in accordance with the provisions of this paragraph shall, upon the board's determination or upon application by the employer, be returned to the employer with valuation interest. Any amount of contribution to the trust paid by the employer on behalf of a noneligible member on the basis of compensation that was subject to exclusion from total compensation in accordance with the provisions of this paragraph shall, upon the board's determination or upon application by the employer, be returned to the employer plus interest and investment gains or losses on such amount but minus investment fees and administrative charges.
+
+(d) Payments by employers after June 30, 2019.-- After June 30, 2019, each employer, including the Commonwealth as employer of employees of the Department of Education, State-owned colleges and universities, Thaddeus Stevens College of Technology, Western Pennsylvania School for the Deaf, Scotland School for Veterans' Children and The Pennsylvania State University, shall make payments to the fund and the trust within 30 days after the end of each quarter, or as determined by the board, in an amount computed in the following manner:
+
+(1) For an employer that is a school entity, the amount shall be the sum of the percentages as determined under section 8328 applied to the total compensation during the pay periods in the preceding quarter of all employees who were active members of the system during such period, including members on activated military service leave and USERRA leave. In the event a member on activated military service leave or USERRA leave does not return to service for the necessary time or receives an undesirable, bad conduct or dishonorable discharge or does not elect to receive credit for activated military service under section 8302(b.1)(3), the contribution made by the employer on behalf of such member shall be returned with valuation interest upon application by the employer.
+
+(2) For an employer that is not a school entity, the amount computed under subsection (a).
+
+(3) For any employer, whether or not a school entity, in computing the amount of payment due each quarter, there shall be excluded from the total compensation referred to in this subsection and subsection (a) any amount of compensation of a noneligible member or participant on the basis of which member or participant contributions have not been made by reason of the limitation under IRC § 401(a)(17). Any amount of contribution to the fund paid by the employer on behalf of a noneligible member or participant on the basis of compensation that was subject to exclusion from total compensation in accordance with the provisions of this paragraph shall, upon the board's determination or upon application by the employer, be returned to the employer with valuation interest.
+
+(e) Agreement.-- The agreement of an employer listed in the definition of school employee under section 8102 (relating to definitions) or any other law to make contributions to the fund or to enroll its employees as members in the system shall be deemed to be an agreement to make contributions to the trust or enroll its employees in the plan.
+
+(f) Contributions.-- The employer employing a participant shall pick up the required mandatory participant contributions by a reduction in the compensation of the participant.
+
+(g) Reemployed from USERRA leave.-- When a school employee reemployed from USERRA leave makes the member contributions required to be granted school service credit for the USERRA leave after June 30, 2019, either by actual payment or by actuarial debt under section 8325 (relating to incomplete payments), the employer that employed the school employee when the member contributions are made, or the last employer before termination in the case of payment under section 8325, shall make the employer contributions that would have been made under this section if the employee making the member contributions after he is reemployed from USERRA leave continued to be employed in his school office or position instead of performing USERRA leave.
+
+24c8327v
+
+(June 13, 1985, P.L.40, No.19, eff. imd.; Aug. 5, 1991, P.L.183, No.23, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. July 1, 1995; Dec. 20, 1995, P.L.689, No.77, eff. July 1, 1996; May 17, 2001, P.L.26, No.9, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; June 12, 2017, P.L.11, No.5, eff. imd.; July 2, 2019, P.L.434, No.72, eff. 60 days)
+
+2019 Amendment. Act 72 amended subsecs. (b) and (d). See section 6.2 of Act 72 in the appendix to this title for special provisions relating to severability.
+
+2009 Partial Repeal. Section 7 of Act 50 of 2009 provided that section 8327 is repealed insofar as it is inconsistent with Act 50.
+
+1994 Amendment. See section 18 of Act 29 in the appendix to this title for special provisions relating to applicability to 1995-1996 and succeeding school years.
+
+Cross References. Section 8327 is referred to in sections 8326, 8327.1, 8502, 8506, 8535, 8535.1 of this title.
+
+24c8327.1s
+
+§ 8327.1. Nonparticipating employer withdrawal liability.
+
+(a) General rule.-- A nonparticipating employer is liable to the system for withdrawal liability in the amount determined under subsection (c). A nonparticipating employer is an employer that is determined by the board to have ceased:
+
+(1) covered operations under the system; or
+
+(2) to have an obligation to contribute under the system for all or any of the employer's school employees but continues covered operations.
+
+(b) Determination.-- An employer shall, within the time prescribed by the board in a written request, furnish such information as the board deems necessary to administer this section and to determine whether an employer is a nonparticipating employer. If the board determines that an employer is a nonparticipating employer, the board shall:
+
+(1) determine the nonparticipation date;
+
+(2) determine the amount of the employer's withdrawal liability;
+
+(3) notify the employer of the amount of the withdrawal liability; and
+
+(4) collect the amount of the withdrawal liability.
+
+(c) Calculation of withdrawal liability.-- A nonparticipating employer's withdrawal liability shall be determined as of the employer's nonparticipation date and shall be calculated as follows:
+
+(1) For a nonparticipating employer under subsection (a)(1), the excess of the actuarial present value of the vested accrued benefits of the system's members over the market value of assets, both as of the date of the last actuarial valuation adopted by the board prior to the employer's nonparticipation date, shall be multiplied by a withdrawal fraction, calculated as follows:
+
+(i) The numerator of the withdrawal fraction shall be the total present value of accrued benefits of all active members of the employer.
+
+(ii) The denominator of the withdrawal fraction shall be the total present value of accrued benefits of all active members of the system.
+
+(2) For a nonparticipating employer under subsection (a)(2), the excess of the actuarial accrued liability of the system's members over the market value of assets, both as of the date of the last actuarial valuation adopted by the board prior to the employer's nonparticipation date, shall be multiplied by a withdrawal fraction, calculated as follows:
+
+(i) The numerator of the withdrawal fraction shall be the total present value of accrued benefits of all active members of the employer.
+
+(ii) The denominator of the withdrawal fraction shall be the total present value of accrued benefits of all active members of the system.
+
+(d) Value of benefits.-- The actuarial present value of the vested accrued benefits and total present value of accrued benefits shall be determined based on the unit credit actuarial cost method, applying the system's provisions and actuarial assumptions used in the last actuarial valuation adopted by the board prior to the nonparticipation date. The actuarial accrued liability shall be determined based on the same actuarial cost method used to determine the actuarially required contribution rate in section 8328(i) (relating to actuarial cost method), applying the system's provisions and actuarial assumptions used in the last actuarial valuation adopted by the board prior to the nonparticipating date.
+
+(e) Interest rate assumption.-- For purposes of calculating the withdrawal liability in subsection (c)(1):
+
+(1) For a nonparticipating employer under subsection (a)(1), the interest rate assumption shall be reduced by an amount determined by the actuary to reflect the increased investment, mortality and other actuarial risk associated with the accrued benefit of the members of the nonparticipating employer on a basis approved by the board.
+
+(2) For a nonparticipating employer under subsection (a)(2), the interest rate assumption shall be the same annual interest rate used to determine the annual normal contribution rate under section 8328(b) as of the date of the last actuarial valuation adopted by the board prior to the employer's nonparticipation date.
+
+(f) Payment.-- A nonparticipating employer shall pay the withdrawal liability as follows:
+
+(1) The withdrawal liability for a nonparticipating employer under subsection (a)(1) shall be paid in a lump sum no later than the time prescribed by the board in the notice of the amount of the withdrawal liability.
+
+(2) The withdrawal liability for a nonparticipating employer under subsection (a)(2) shall be paid based on the schedule and method of payment determined by the board. In addition, the obligations of such nonparticipating employer under this section shall not impair the obligation of the nonparticipating employer to continue to pay the employer contribution rate under section 8328 as adjusted for the withdrawal liability. For purposes of this section, the board may determine whether a member should be treated as being employed by a single employer, regardless of whether the employer is a nonparticipating employer. In making such determination, the board may rely on the provisions of the IRC § 414(b), (c) and (m) and corresponding regulations or may establish other relevant factors the board deems necessary.
+
+(3) The board is authorized to pursue all causes of action and collection remedies as permitted under applicable law to collect the withdrawal liability and to seek relief under section 8327(b) (relating to payments by employers), each without regard to whether the nonparticipating employer has ceased all operations.
+
+24c8327.1v
+
+(July 2, 2019, P.L.434, No.72, eff. 60 days)
+
+2019 Amendment. Act 72 added section 8327.1. See section 6.2 of Act 72 in the appendix to this title for special provisions relating to severability.
+
+Cross References. Section 8327.1 is referred to in section 8327 of this title.
+
+24c8328s
+
+§ 8328. Actuarial cost method.
+
+(a) Employer contribution rate.-- The amount of the total employer contributions shall be computed by the actuary as a percentage of the total compensation of all active members and active participants, as applicable, during the period for which the amount is determined and shall be so certified by the board. The total employer contribution rate shall be the sum of paragraphs (1), (2) and (3) divided by the total compensation of all active members and active participants:
+
+(1) the final contribution amount computed by multiplying the final contribution rate calculated in subsection (h) by the total compensation of all active members;
+
+(2) the premium assistance contribution amount computed by multiplying the premium assistance contribution rate calculated in subsection (f) by the total compensation of all active members and active participants; and
+
+(3) the employer defined contributions as defined under section 8102 (relating to definitions).
+
+The actuarially required contribution shall be no less than the normal cost plus the cost to fully amortize the unfunded actuarial accrued liability calculated using actuarial methods and assumptions that are consistent with generally accepted actuarial standards and generally accepted accounting principles, including professional actuarial standards of practice.
+
+(b) Normal contribution rate.-- The normal contribution rate shall be determined after each actuarial valuation. Until all accrued liability contributions have been completed, the normal contribution rate shall be determined, on the basis of an annual interest rate and such mortality and other tables as shall be adopted by the board in accordance with generally accepted actuarial principles, as a level percentage of the compensation of all active members, which percentage, if contributed from the start of their employment on the basis of their prospective compensation through their entire period of active school service, would be sufficient to fund the liability for any prospective benefit payable to them, in excess of that portion funded by their prospective member contributions, excluding the shared-risk contributions. In no case shall the employer's normal cost be less than zero.
+
+(c) Accrued liability contribution rate.--
+
+(1) For the fiscal years beginning July 1, 2002, and ending June 30, 2011, the accrued liability contribution rate shall be computed as the rate of total compensation of all active members which shall be certified by the actuary as sufficient to fund over a period of ten years from July 1, 2002, the present value of the liabilities for all prospective benefits of active members, except for the supplemental benefits provided in sections 8348 (relating to supplemental annuities), 8348.1 (relating to additional supplemental annuities), 8348.2 (relating to further additional supplemental annuities), 8348.3 (relating to supplemental annuities commencing 1994), 8348.4 (relating to special supplemental postretirement adjustment), 8348.5 (relating to supplemental annuities commencing 1998), 8348.6 (relating to supplemental annuities commencing 2002) and 8348.7 (relating to supplemental annuities commencing 2003), in excess of the total assets in the fund (calculated by recognizing the actuarially expected investment return immediately and recognizing the difference between the actual investment return and the actuarially expected investment return over a five-year period), excluding the balance in the annuity reserve account, and of the present value of normal contributions and of member contributions payable with respect to all active members on July 1, 2002, during the remainder of their active service.
+
+(2) For the fiscal years beginning July 1, 2003, and ending June 30, 2011, the amount of each annual accrued liability contribution shall be equal to the amount of such contribution for the fiscal year, beginning July 1, 2002, except that, if the accrued liability is increased by legislation enacted subsequent to June 30, 2002, but before July 1, 2003, such additional liability shall be funded over a period of ten years from the first day of July, coincident with or next following the effective date of the increase. The amount of each annual accrued liability contribution for such additional legislative liabilities shall be equal to the amount of such contribution for the first annual payment.
+
+(3) Notwithstanding any other provision of law, beginning July 1, 2004, and ending June 30, 2011, the outstanding balance of the increase in accrued liability due to the change in benefits enacted in 2001 and the outstanding balance of the net actuarial loss incurred in fiscal year 2000-2001 shall be amortized in equal dollar annual contributions over a period that ends 30 years after July 1, 2002, and the outstanding balance of the net actuarial loss incurred in fiscal year 2001-2002 shall be amortized in equal dollar annual contributions over a period that ends 30 years after July 1, 2003. For fiscal years beginning on or after July 1, 2004, if the accrued liability is increased by legislation enacted subsequent to June 30, 2003, such additional liability shall be funded in equal dollar annual contributions over a period of ten years from the first day of July coincident with or next following the effective date of the increase.
+
+(4) For the fiscal year beginning July 1, 2011, the accrued liability contribution rate shall be computed as the rate of total compensation of all active members which shall be certified by the actuary as sufficient to fund as a level percentage of compensation over a period of 24 years from July 1, 2011, the present value of the liabilities for all prospective benefits calculated as of June 30, 2010, including the supplemental benefits as provided in sections 8348, 8348.1, 8348.2, 8348.3, 8348.4, 8348.5, 8348.6 and 8348.7, in excess of the actuarially calculated assets in the fund (calculated recognizing all realized and unrealized investment gains and losses each year in level annual installments over a ten-year period). In the event that the accrued liability is increased by legislation enacted subsequent to June 30, 2010, as a result of an increase in benefits determined on a total plan basis, such additional liability shall be funded as a level percentage of compensation over a period of ten years from the July 1 second succeeding the date such legislation is enacted.
+
+(5) For the fiscal year beginning on or after July 1, 2017, the actuarially calculated assets in the fund determined in accordance with paragraph (4) shall be no less than 70% and no more than 130% of market value.
+
+(d) Supplemental annuity contribution rate.--
+
+(1) For the period of July 1, 2002, to June 30, 2011, contributions from the Commonwealth and other employers required to provide for the payment of the supplemental annuities provided for in sections 8348, 8348.1, 8348.2, 8348.4 and 8348.5 shall be paid over a period of ten years from July 1, 2002. The funding for the supplemental annuities commencing 2002 provided for in section 8348.6 shall be as provided in section 8348.6(f). The funding for the supplemental annuities commencing 2003 provided for in section 8348.7 shall be as provided in section 8348.7(f). The amount of each annual supplemental annuities contribution shall be equal to the amount of such contribution for the fiscal year beginning July 1, 2002.
+
+(2) For fiscal years beginning July 1, 2011, contributions from the Commonwealth and other employers whose employees are members of the system required to provide for the payment of supplemental annuities as provided in sections 8348, 8348.1, 8348.2, 8348.3, 8348.4, 8348.5, 8348.6 and 8348.7 shall be paid as part of the accrued liability contribution rate as provided for in subsection (c)(4), and there shall not be a separate supplemental annuity contribution rate attributable to those supplemental annuities. In the event that supplemental annuities are increased by legislation enacted subsequent to June 30, 2010, the additional liability for the increase in benefits shall be funded as a level percentage of compensation over a period of ten years from the July 1 second succeeding the date such legislation is enacted.
+
+(e) Experience adjustment factor.--
+
+(1) For each fiscal year after the establishment of the accrued liability contribution rate for the fiscal year beginning July 1, 2011, any increase or decrease in the unfunded accrued liability, excluding the gains or losses on the assets of the health insurance account, due to actual experience differing from assumed experience, changes in actuarial assumptions, changes in contributions caused by the final contribution rate being different from the actuarially required contribution rate, active members making shared-risk contributions or changes in the terms and conditions of the benefits provided by the system by judicial, administrative or other processes other than legislation, including, but not limited to, reinterpretation of the provisions of this part, shall be amortized as a level percentage of compensation over a period of 24 years beginning with the July 1 second succeeding the actuarial valuation determining said increases or decreases.
+
+(2) (Reserved).
+
+(f) Premium assistance contribution rate.-- For each fiscal year beginning with July 1, 1991, the total contribution rate as calculated according to this section shall be increased annually in the full amount certified by the board as necessary to fund the premium assistance program in accordance with section 8509 (relating to health insurance premium assistance program), notwithstanding any other provisions of this section.
+
+(g) Temporary application of collared contribution rate.--
+
+(1) The collared contribution rate for each fiscal year shall be determined by comparing the actuarially required contribution rate, calculated without regard for the costs added by legislation, to the prior year's final contribution rate.
+
+(2) If, for any of the fiscal years beginning July 1, 2011, July 1, 2012, and on or after July 1, 2013, the actuarially required contribution rate, calculated without regard for the costs added by legislation, is more than 3%, 3.5% and 4.5%, respectively, of the total compensation of all active members greater than the prior year's final contribution rate, then the collared contribution rate shall be applied and be equal to the prior year's final contribution rate increased by 3%, 3.5% and 4.5%, respectively, of total compensation of all active members. Otherwise, and for all other fiscal years, the collared contribution rate shall not be applicable. In no case shall the collared contribution rate be less than 4% of the total compensation of all active members.
+
+(h) Final contribution rate.--
+
+(1) For the fiscal year beginning July 1, 2010, the final contribution rate is 5% of the total compensation of all active members. For each subsequent fiscal year for which the collared contribution rate is applicable, the final contribution rate shall be the collared contribution rate as calculated in subsection (g), plus the costs added by legislation.
+
+(2) For all other fiscal years, the final contribution rate shall be the actuarially required contribution rate, provided that the final contribution rate shall not be less than the normal contribution rate as provided in subsection (b).
+
+(i) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:
+
+"Actuarially required contribution rate." The sum of the following:
+
+(1) the normal contribution rate as calculated in subsection (b);
+
+(2) the accrued liability contribution rate as calculated in subsection (c);
+
+(3) the supplemental annuity contribution rate as calculated in subsection (d);
+
+(4) the experience adjustment factor as calculated in subsection (e); and
+
+(5) any costs added by legislation enacted prior to the last actuarial valuation.
+
+"Costs added by legislation." The sum, if positive, of all changes in the actuarially required contribution rate resulting from legislation enacted in the year since the last actuarial valuation and not included in the determination of the prior year's final contribution rate, computed as the rate of total compensation of all active members certified by the actuary as sufficient to make the employer normal contributions and sufficient to amortize legislatively created changes in the unfunded actuarial liability as a level percentage of compensation over a period of ten years from the July 1 second succeeding the date of enactment.
+
+24c8328v
+
+(Dec. 18, 1979, P.L.566, No.130, eff. imd.; June 29, 1984, P.L.450, No.95, eff. imd.; Oct. 21, 1988, P.L.844, No.112, eff. Jan. 1, 1989; Aug. 5, 1991, P.L.183, No.23, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. 60 days; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Apr. 23, 2002, P.L.272, No.38, eff. imd.; Dec. 10, 2003, P.L.228, No.40, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; June 12, 2017, P.L.11, No.5, eff. imd.; July 2, 2019, P.L.434, No.72, eff. 60 days)
+
+2019 Amendment. Act 72 amended subsec. (a). See section 6.2 of Act 72 in the appendix to this title for special provisions relating to severability.
+
+2017 Amendment. Act 5 amended subsecs. (a), (b), (c), (e)(1) and (g).
+
+2010 Amendment. See section 21 of Act 120 in the appendix to this title for special provisions relating to changes in accrued liability of Public School Employees' Retirement System.
+
+2002 Amendment. See section 20 of Act 38 in the appendix to this title for special provisions relating to calculation of actuarial value.
+
+Cross References. Section 8328 is referred to in sections 8321, 8323, 8324, 8326, 8327, 8327.1, 8345, 8346, 8348.1, 8348.2, 8348.3, 8348.5, 8348.6, 8348.7, 8502, 8509, 8525, 8526, 8535, 8535.1 of this title.
+
+24c8329s
+
+§ 8329. Payments on account of social security deductions from appropriations.
+
+(a) Payments by Commonwealth.-- Where the Secretary of Education enters into an agreement with the Commonwealth to place under the Federal Social Security Act members who have elected coverage, the Commonwealth shall pay to the employers one-half of the contributions payable under the employer's tax established by the Social Security Act (Public Law 74-271, 42 U.S.C. § 301 et seq.) on all covered wages which are not federally funded, except that after June 30, 1995, the Commonwealth shall pay to an employer that is a school entity an amount as follows:
+
+(1) For all employees whose effective dates of employment with their employing school entities are after June 30, 1994, and who also had not previously been employed by any school entity within this Commonwealth, the Commonwealth shall pay each school entity an amount equal to the total contributions payable under the employer's tax established by the Social Security Act on all covered wages which are not federally funded, multiplied by the market value/income aid ratio of the school entity. For no school year shall any school entity receive less than the amount that would result if the market value/income aid ratio as defined in section 2501(14.1) of the Public School Code of 1949 was 0.50.
+
+(2) For all employees who are not described in paragraph (1), the Commonwealth shall pay each school entity one-half of the contributions payable under the employer's tax established by the Social Security Act on all covered wages which are not federally funded.
+
+(b) Deduction from appropriations.-- The Secretary of Education and the State Treasurer are hereby authorized to cause to be deducted and paid into or retained in the State Treasury from any moneys due to any employer on account of appropriations for schools or other purposes the amounts payable under the provisions of this section.
+
+24c8329v
+
+(July 13, 1987, P.L.354, No.69, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. July 1, 1995)
+
+1994 Amendment. Act 29 amended subsec. (a). See section 18 of Act 29 in the appendix to this title for special provisions relating to applicability to 1995-1996 and succeeding school years.
+
+1987 Amendment. Section 4 of Act 69 provided that the provisions of section 7 of the act of July 9, 1981 (P.L.208, No.66), known as the Public Employee Retirement Study Commission Act, shall not apply to Act 69, and section 5 provided that Act 69 shall be retroactive to July 1, 1987.
+
+24c8330s
+
+§ 8330. Appropriations by the Commonwealth.
+
+(a) Annual submission of budget.-- The board shall prepare and through the Governor submit annually to the General Assembly an itemized budget consisting of the amounts necessary to be appropriated by the Commonwealth out of the General Fund required to meet the separate obligations to the fund and the trust accruing during the fiscal period beginning July 1 of the following year.
+
+(b) Appropriation and payment.-- The General Assembly shall make an appropriation sufficient to provide for the separate obligations of the Commonwealth to the fund and the trust as certified by the board. Such amount shall be paid by the State Treasurer through the Department of Revenue into the fund or the trust within 30 days of receipt of the requisition presented each quarter by the board.
+
+24c8330v
+
+(June 12, 2017, P.L.11, No.5, eff. imd.)
+
+Cross References. Section 8330 is referred to in section 8502 of this title.
+
+24c8341h
+
+SUBCHAPTER C
+
+BENEFITS
+
+Sec.
+
+8341. Return of accumulated deductions.
+
+8342. Maximum single life annuity.
+
+8343. Reduction of annuities on account of social security old-age insurance benefits.
+
+8344. Disability annuities.
+
+8345. Member's options.
+
+8346. Termination of annuities.
+
+8347. Death benefits.
+
+8348. Supplemental annuities.
+
+8348.1. Additional supplemental annuities.
+
+8348.2. Further additional supplemental annuities.
+
+8348.3. Supplemental annuities commencing 1994.
+
+8348.4. Special supplemental postretirement adjustment.
+
+8348.5. Supplemental annuities commencing 1998.
+
+8348.6. Supplemental annuities commencing 2002.
+
+8348.7. Supplemental annuities commencing 2003.
+
+8349. Payment of benefits from the system.
+
+24c8341s
+
+§ 8341. Return of accumulated deductions.
+
+Any member upon termination of service may, in lieu of all benefits payable from the system under this chapter to which he may be entitled, elect to receive his accumulated deductions by his required beginning date.
+
+24c8341v
+
+(Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+Cross References. Section 8341 is referred to in section 8505.1 of this title.
+
+24c8342s
+
+§ 8342. Maximum single life annuity.
+
+(a) General rule.-- Upon termination of service, any full coverage member who is eligible to receive an annuity pursuant to the provisions of section 8307(a) or (b) (relating to eligibility for annuities) and has made an application in accordance with the provisions of section 8507(f) (relating to rights and duties of school employees, members and participants) shall be entitled to receive a maximum single life annuity attributable to his credited service and equal to the sum of the following single life annuities beginning at the effective date of retirement and, in case the member on the effective date of retirement is under superannuation age, multiplied by a reduction factor calculated to provide benefits actuarially equivalent to an annuity starting at superannuation age: Provided however, That on or after July 1, 1976, in the case of any member other than a Class T-G or Class T-H member who has attained age 55 and has 25 or more eligibility points such sum of single life annuities shall be reduced by a percentage determined by multiplying the number of months, including a fraction of a month as a full month, by which the effective date of retirement precedes superannuation age by 1/4%: Further provided, That on or after July 1, 2019, in the case of any Class T-G member who terminates service on or after attaining age 57 and has 25 or more eligibility points, such sum of single life annuities shall be reduced by a percentage determined by multiplying the number of months, including a fraction of a month as a full month, by which the effective date of retirement precedes superannuation age by 1/4%: Further provided, That on or after July 1, 2019, in the case of any Class T-H member who has 25 or more eligibility points and who terminates service on or after attaining age 55, such sum of single life annuities shall be reduced by a percentage determined by multiplying the number of months, including a fraction of a month as a full month, by which the effective date of retirement precedes superannuation age by 1/4%: Further provided, In no event shall a Class T-E, Class T-F, Class T-G or Class T-H member receive an annual benefit, calculated as of the effective date of retirement, greater than the member's final average salary:
+
+(1) A single life annuity that is the sum of annuities determined separately for each class of service and calculated on the basis of the number of years of credited school service other than concurrent service.
+
+(2) A standard single life annuity multiplied by the class of service multiplier and calculated on the basis of the number of years of concurrent service and multiplied by the ratio of total compensation received in the school system during the period of concurrent service to the total compensation received during such period.
+
+(3) A supplemental annuity such that the total annuity prior to any optional modification or any reduction due to retirement prior to superannuation age shall be at least $100 for each full year of credited service.
+
+(b) Present value of annuity.-- The present value of the maximum single life annuity as calculated in accordance with subsection (a) shall be determined by multiplying the maximum single life annuity by the cost of a dollar annuity on the effective date of retirement. Such present value shall be decreased only as specifically provided in this part.
+
+(c) Limitation regarding annual benefit under IRC § 415(b).-- Notwithstanding any provision of this part to the contrary, no benefit shall be payable to the extent that such benefit exceeds any limitation under IRC § 415(b) in effect with respect to governmental plans, as such term is defined in IRC § 414(d), on the date the benefit payment becomes effective, provided that any increase in any limitation under IRC § 415 shall be applicable to all current and future annuitants and survivor annuitants.
+
+(d) Coordination of benefits.-- The determination and payment of the maximum single life annuity under this section shall be in addition to any payments a member may be entitled to receive, has received or is receiving as a result of being a participant in the plan.
+
+(e) Special calculation for Class T-G and Class T-H.-- For the calculation under subsection (a) for all Class T-G and Class T-H members who are under age 62 and have less than 25 years of credited service, the reduction factor used in the calculation for an annuity shall be determined so that a maximum single life annuity with an effective date of retirement before the member attains age 62 shall be actuarially equivalent to the maximum single life annuity the member would receive if the member had become a vestee and applied for an annuity with an effective date of retirement on the date the member attained age 62. For purposes of this subsection, the maximum single life annuity actually being received shall be actuarially equivalent to the maximum single life annuity with an effective date of attaining age 62 if the actual maximum single life annuity has the same present value as the maximum single life annuity at age 62, computed on the basis of interest at the rate as calculated by the board's actuary and the mortality tables adopted by the board.
+
+24c8342v
+
+(Dec. 18, 1979, P.L.566, No.130, eff. imd.; May 17, 2001, P.L.26, No.9, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsec. (a) and added subsecs. (d) and (e).
+
+2015 Amendment. Act 93 amended subsec. (c).
+
+Cross References. Section 8342 is referred to in sections 8312, 8313, 8343, 8344, 8345, 8505 of this title.
+
+24c8343s
+
+§ 8343. Reduction of annuities on account of social security old-age insurance benefits.
+
+(a) General rule.-- A joint coverage member who is eligible to receive an annuity under section 8307(a) or (b) (relating to eligibility for annuities) shall be entitled to receive the annuity provided for in section 8342 (relating to maximum single life annuity) and section 8348 (relating to supplemental annuities) which shall be reduced at the time at which the member would be entitled to receive full social security old-age insurance benefits whether or not he has applied for such benefits. The reduction shall be an amount equal to 40% of the primary insurance amount paid or payable to him and subject to the following provisions:
+
+(1) The eligibility of such member for the old-age insurance benefit and the amount of such benefit upon which the reduction in his annuity shall be based shall be determined by the board in accordance with the provisions of the Federal Social Security Act, 42 U.S.C.A. § 301 et seq., in effect on the effective date of retirement, except that in determining such eligibility and such amount only wages or compensation for services covered by the system shall be included.
+
+(2) The reduction shall not be more than one-half of the standard single life annuity multiplied by the ratio of the sum of the three years of highest taxable wages to an amount equal to three times the final average salary and by the ratio of the years of credited service after December 31, 1955 to total years of credited service.
+
+(3) Whenever the amount of the reduction from the annuity shall have been once determined, it shall remain fixed for the duration of the annuity except that any decrease in the old-age insurance benefit under the Federal Social Security Act, 42 U.S.C.A. § 301 et seq., shall result in a corresponding decrease in the amount of the reduction from the annuity.
+
+(b) Exception.-- The reduction provided for in subsection (a) shall not apply to disability annuities.
+
+24c8344s
+
+§ 8344. Disability annuities.
+
+(a) Amount of annuity.-- A member who has made application for a disability annuity as provided in section 8507(k) (relating to rights and duties of school employees, members and participants) and has been found to be eligible in accordance with the provisions of sections 8307(c) (relating to eligibility for annuities) and 8505(c)(1) (relating to duties of board regarding applications and elections of members and participants) shall receive a disability annuity payable from the effective date of disability and continued until a subsequent determination by the board that the annuitant is no longer entitled to a disability annuity. The disability annuity shall be a single life annuity that is equal to a sum of the standard single life annuities determined separately for each class of service if the total number of years of credited service is greater than 16.667, otherwise each standard single life annuity shall be multiplied by the lesser of the following ratios:
+
+Y*/Y or 16.667/Y
+
+where Y = total number of years of credited service and Y* = total years of credited service if the member were to continue as a school employee until attaining superannuation age, or if the member has attained superannuation age then the number of years of credited service. For purposes of calculating a disability annuity for a member of Class T-G or Class T-H, the standard single life annuity shall equal 2% of the final average salary, multiplied by the total number of years and fractional part of a year of service credited for such class of service. In no event shall the disability annuity plus any cost-of-living increases be less than $100 for each full year of credited service. The member shall be entitled to the election of a joint and survivor annuity on that portion of the disability annuity to which he is entitled under section 8342 (relating to maximum single life annuity).
+
+(b) Reduction on account of earned income.-- Payments on account of disability shall be reduced by that amount by which the earned income of the annuitant, as reported in accordance with section 8508(b) (relating to rights and duties of annuitants) for the preceding year together with the disability annuity payments for the year, exceeds the greater of $5,000 or the last year's salary of the annuitant as a member of the system, provided that the annuitant shall not receive less than his member's annuity or the amount to which he may be entitled under section 8342, whichever is greater.
+
+(c) Termination and modification of payments.-- Payment of that portion of the disability annuity in excess of the annuity to which the annuitant was entitled on the effective date of disability calculated in accordance with section 8342 shall cease if the annuitant is no longer eligible under the provisions of section 8505(c)(2) or section 8508(b) or (c) and if such annuitant on the date of termination of service was eligible for an annuity, he may file an application with the board for an election of an optional modification of the annuity to which he was entitled in accordance with section 8342.
+
+(d) Withdrawal of accumulated deductions.-- Upon termination of disability annuity payments in excess of an annuity calculated in accordance with section 8342, a disability annuitant who does not return to school service may file an application with the board for an amount equal to the accumulated deductions, shared-risk member contributions and statutory interest standing to his credit at the effective date of disability less the total payments received on account of his member's annuity.
+
+(e) Limitation regarding annual benefit under IRC § 415(b).-- Notwithstanding any provision of this part to the contrary, no benefit shall be payable to the extent that such benefit exceeds any limitation under IRC § 415(b) in effect with respect to governmental plans, as such term is defined in IRC § 414(d), on the date the benefit payment becomes effective, provided that any increase in any limitation under IRC § 415 shall be applicable to all current and future annuitants and survivor annuitants.
+
+(f) Coordination of benefits.-- The determination and payment of a disability annuity under this section shall be in addition to any payments a school employee may be entitled to receive, has received or is receiving as a result of being a participant in the plan.
+
+24c8344v
+
+(Apr. 29, 1994, P.L.159, No.29, eff. 60 days; May 17, 2001, P.L.26, No.9, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsecs. (a), (b) and (d) and added subsec. (f).
+
+2015 Amendment. Act 93 amended subsec. (e).
+
+Cross References. Section 8344 is referred to in section 8505 of this title.
+
+24c8345s
+
+§ 8345. Member's options.
+
+(a) General rule.-- Any Class T-C or Class T-D member who is a vestee with five or more eligibility points, any Class T-E, Class T-F, Class T-G or Class T-H member who is a vestee with ten or more eligibility points, or any eligible member upon termination of school service who is eligible to receive an annuity, may apply for and elect to receive either a maximum single life annuity, as calculated in accordance with the provisions of section 8342 (relating to maximum single life annuity), or a reduced annuity certified by the actuary to be actuarially equivalent to the maximum single life annuity and in accordance with one of the following options, except that no member shall elect an annuity payable to one or more survivor annuitants other than his spouse or alternate payee of such a magnitude that the present value of the annuity payable to him for life plus any lump sum payment he may have elected to receive is less than 50% of the present value of his maximum single life annuity and no member may elect a payment option that would provide benefits that do not satisfy the minimum distribution requirements or would violate the incidental death benefit rules of IRC § 401(a)(9). In no event shall a Class T-E or Class T-F member receive an annual benefit, calculated as of the effective date of retirement, greater than the member's final average salary.
+
+(1) Option 1.-- A life annuity to the member with a guaranteed total payment equal to the present value of the maximum single life annuity on the effective date of retirement with the provision that, if, at his death, he has received less than such present value, the unpaid balance shall be payable to his beneficiary.
+
+(2) Option 2.-- A joint and survivor annuity payable during the lifetime of the member with the full amount of such annuity payable thereafter to his survivor annuitant, if living at his death.
+
+(3) Option 3.-- A joint and fifty percent (50%) survivor annuity payable during the lifetime of the member with one-half of such annuity payable thereafter to his survivor annuitant, if living at his death.
+
+(4) Option 4.-- Some other benefit which shall be certified by the actuary to be actuarially equivalent to the maximum single life annuity, subject to the following restrictions:
+
+(i) Any annuity shall be payable without reduction during the lifetime of the member.
+
+(ii) The sum of all annuities payable to the designated survivor annuitants shall not be greater than the annuity payable to the member.
+
+(iii) A portion of the benefit may be payable as a lump sum, except that such lump sum payment shall not exceed an amount equal to the accumulated deductions standing to the credit of the member. The balance of the present value of the maximum single life annuity adjusted in accordance with section 8342(b) shall be paid in the form of an annuity with a guaranteed total payment, a single life annuity, or a joint and survivor annuity or any combination thereof but subject to the restrictions of subparagraphs (i) and (ii) of this paragraph. For purposes of this subparagraph:
+
+(A) The term "actuarially equivalent," as applied to any lump sum withdrawal attributable to contributions credited to the member's savings account of Class T-C and Class T-D members who elected membership in Class T-G or Class T-H pursuant to section 8305.5 (relating to election to become Class T-G, Class T-H or Class DC), on or after July 1, 2019, together with statutory interest thereon, shall mean equal present values, computed on the basis of the interest rate and such mortality and other tables as adopted by the board under section 8328(b) (relating to actuarial cost method) in effect on the effective date of retirement of the member.
+
+(B) the term "actuarially equivalent," as applied to any lump sum withdrawal attributable to contributions credited to the member's savings account of Class T-E, Class T-F, Class T-G or Class T-H members, together with statutory interest thereon, shall mean equal present values, computed on the basis of the interest rate and such mortality and other tables as adopted by the board under section 8328(b) in effect on the effective date of retirement of the member.
+
+(b) Present value of joint coverage annuity.-- The present value of an annuity payable to a member of the joint coverage group shall be determined by taking into account prospectively the reduction applicable upon the attainment of the age at which full social security benefits are payable.
+
+24c8345v
+
+(June 13, 1985, P.L.40, No.19, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. Jan. 1, 1995; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsec. (a).
+
+2001 Amendment. See section 36.1 of Act 9 in the appendix to this title for special provisions relating to applicability of amendment to Public School Employees' Retirement System members.
+
+Cross References. Section 8345 is referred to in sections 8302, 8305.5, 8306, 8324, 8346, 8349, 8502, 8505, 8505.1 of this title.
+
+24c8346s
+
+§ 8346. Termination of annuities.
+
+(a) General rule.-- If an annuitant returns to school service or enters or has entered State service and elects multiple service membership, any annuity payable to him under this part shall cease effective upon the date of his return to school service or entering State service without regard to whether he is a mandatory, optional or prohibited member of the system or participant in the plan or, if a multiple service member, whether he is a mandatory, optional or prohibited member or participant of the State Employees' Retirement System or State Employees' Defined Contribution Plan; and, in the case of an annuity other than a disability annuity the present value of such annuity, adjusted for full coverage in the case of a joint coverage member who makes the appropriate back contributions for full coverage, shall be frozen as of the date such annuity ceases. An annuitant who is credited with an additional 10% of membership service as provided in section 8302(b.2) (relating to credited school service) and who returns to school service, except as provided in subsection (b), shall forfeit such credited service and shall have his frozen present value adjusted as if his 10% retirement incentive had not been applied to his account. In the event that the cost-of-living increase enacted December 18, 1979, occurred during the period of such State or school employment, the frozen present value shall be increased, on or after the member attains superannuation age, by the percent applicable had he not returned to service.
+
+(a.1) Return of benefits.-- In the event an annuitant whose annuity from the system ceases pursuant to this section receives any annuity payment, including a lump sum payment pursuant to section 8345 (relating to member's options) on or after the date of his return to school service or entering State service, the annuitant shall return to the board the amount so received from the system plus statutory interest. The amount payable shall be certified in each case by the board in accordance with methods approved by the actuary and shall be paid in a lump sum within 90 days or in the case of an active member or a State employee who is an active member of the State Employees' Retirement System may be amortized with statutory interest through salary deductions to the system in amounts agreed upon by the member and the board. The salary deduction amortization plans agreed to by the member and the board may include a deferral of payment amounts and statutory interest until the termination of school service or State service as the board in its sole discretion decides to allow. The board may limit salary deduction amortization plans to such terms as the board in its sole discretion determines. In the case of a State employee who is an active member of the State Employees' Retirement System, the agreed upon salary deductions shall be remitted to the State Employees' Retirement Board, which shall certify and transfer to the board the amounts paid.
+
+(a.2) Return of benefits paid during USERRA leave.-- If a former school employee is reemployed from USERRA leave who had received any payments or annuity from the system during the USERRA leave, the employee shall return to the board the amount received plus statutory interest. The amount payable shall be certified by the board in accordance with methods approved by the actuary and:
+
+(1) shall be paid in a lump sum within 30 days; or
+
+(2) in the case of an active member, may be amortized with statutory interest through salary deductions in amounts agreed upon by the member and the board for not longer than a period that starts with the date of reemployment and continuing for up to three times the length of the member's immediate past period of USERRA leave. A repayment period under this paragraph may not exceed five years or a longer time as agreed to between the board and the member.
+
+(b) Return to school service during emergency.-- When, in the judgment of the employer, an emergency creates an increase in the work load such that there is serious impairment of service to the public or in the event of a shortage of appropriate subject certified teachers or other personnel, an annuitant or participant receiving distributions may be returned to school service for a period not to extend beyond the school year during which the emergency or shortage occurs, without loss of his annuity or distributions, provided that the annuitant meets the conditions set forth in subsection (b.2). The annuitant or participant receiving distributions shall not be entitled to earn any credited service, and no contributions may be made to the fund or the trust by the annuitant or participant receiving distributions, the employer or the Commonwealth on account of such employment. Such service shall not be subject to member or participant contributions or be eligible for qualification as creditable school service or for participation in the plan, mandatory pickup participant contributions, voluntary contributions or employer defined contributions.
+
+(b.1) Return to school service in an extracurricular position.--
+
+(1) An annuitant or participant receiving distributions may be employed under separate contract by a public school or charter school in an extracurricular position performed primarily outside regular instructional hours and not part of mandated curriculum without loss of annuity, provided that the annuitant meets the conditions set forth in subsection (b.2). The annuitant, the participant receiving distributions and the employer shall not make contributions to the member's savings account, the individual investment account or State accumulation account respectively for such service. Further, such contract shall contain a waiver whereby the annuitant waives any potential retirement benefits that could arise from the contract and releases the employer and the board from any liability for such benefits. Such service shall not be subject to member or participant contributions or be eligible for qualification as creditable school service or for participation in the plan, mandatory pickup participant contributions or employer defined contributions.
+
+(2) Nothing in this subsection shall be construed to abridge or limit any rights provided under a collective bargaining agreement or any rights provided under the act of July 23, 1970 (P.L.563, No.195), known as the Public Employe Relations Act.
+
+(3) For purposes of this subsection, the term "extracurricular position" means a contract position filled by an annuitant that is separate from the established academic course structure, including the position of athletic director.
+
+(b.2) Limitation on return to school service by an annuitant.--
+
+(1) An annuitant may return to school service under subsection (b), (b.1) or (b.3), provided the annuitant otherwise meets the requirements of subsection (b), (b.1) or (b.3) and has attained the age set forth in IRC § 401(a)(36) or the applicable "normal retirement age" in 26 C.F.R. § 1.401(a)-1(b)(2) (relating to post-ERISA qualified plans and qualified trusts; in general).
+
+(2) An annuitant who has not reached the age as set forth in IRC § 401(a)(36), or the applicable "normal retirement age" under 26 C.F.R. § 1.401(a)-1(b)(2), may return to service under subsection (b), (b.1) or (b.3) provided the annuitant otherwise meets the requirements of subsection (b), (b.1) or (b.3) and has had a break in service, as set forth in paragraph (3).
+
+(3) For purposes of this subsection, a break in service occurs when a member has a bona fide termination of service. The following factors will be considered in determining whether there had been a bona fide termination of service:
+
+(i) whether the change in the employment relationship is more than a formal or technical change, requiring the severing of the employment connection with the employer;
+
+(ii) whether there has been a reasonable anticipation or prearranged agreement between the member and the employer that a return to school service under this section shall take place;
+
+(iii) the amount of time that has elapsed from the date the member becomes an annuitant and the return to school service;
+
+(iv) whether the services are a continuation of the annuitant's previous service with the same employer; and
+
+(v) such other factors as the board may deem appropriate.
+
+(b.3) Return to school service as a police instructor or emergency medical services instructor.--
+
+(1) An annuitant or participant receiving distributions may be employed in the following capacity for a school employer without loss of annuity:
+
+(i) a part-time instructor teaching a basic police training course or an in-service police training course that is approved by the Municipal Police Officers' Education and Training Commission for any school employer; or
+
+(ii) a part-time emergency medical services instructor under 35 Pa.C.S. § 8124 (relating to emergency medical services instructors) for any school employer.
+
+(2) The annuitant or the participant receiving distributions under paragraph (1) and the school employer of the annuitant or participant shall not make contributions to the member's savings account, individual investment account or State accumulation account, respectively, for service under this subsection. Service under paragraph (1) shall not be subject to member or participant contributions or be eligible for qualification as creditable school service or for participation in the plan, mandatory pickup participant contributions or employer defined contributions.
+
+(c) Subsequent discontinuance of service.-- Upon subsequent discontinuance of service, such member other than a former annuitant who had the effect of his frozen present value eliminated in accordance with subsection (d) or a former disability annuitant shall be entitled to an annuity which is actuarially equivalent to the sum of the present value as determined under subsection (a) and the present value of a maximum single life annuity based on years of service credited subsequent to reentry in the system and his final average salary computed by reference to his compensation during his entire period of school and State service.
+
+(d) Elimination of the effect of frozen present value.--
+
+(1) An annuitant who returns to school service as an active member of the system and earns three eligibility points by performing credited school service or reemployment from USERRA leave following the most recent period of receipt of an annuity under this part, or an annuitant who enters State service and:
+
+(i) is a multiple service member; or
+
+(ii) who elects multiple service membership, and
+
+earns three eligibility points by performing credited State service, reemployment from USERRA leave or credited school service following the most recent period of receipt of an annuity under this part, and who had the present value of his annuity frozen in accordance with subsection (a), shall qualify to have the effect of the frozen present value resulting from all previous periods of retirement eliminated, provided that all payments under Option 4 and annuity payments payable during previous periods of retirement plus interest as set forth in paragraph (3) shall be returned to the fund in the form of an actuarial adjustment to his subsequent benefits or in such form as the board may otherwise direct.
+
+(2) Upon subsequent discontinuance of service and the filing of an application for an annuity from the system, a former annuitant who qualifies to have the effect of a frozen present value eliminated under this subsection shall be entitled to receive the higher of either:
+
+(i) an annuity (prior to optional modification) calculated as if the freezing of the former annuitant's account pursuant to subsection (a) had not occurred, adjusted by crediting Class T-C school service as Class T-D service as provided for in section 8305(c) (relating to classes of service) and further adjusted according to paragraph (3), provided that a former annuitant of the system or a former annuitant of the State Employees' Retirement System who retired under a provision of law granting additional service credit if termination of school or State service or retirement occurred during a specific period of time shall not be permitted to retain the additional service credit under the prior law when the annuity is computed for his most recent retirement; or
+
+(ii) an annuity (prior to optional modification) calculated as if the former annuitant did not qualify to have the effect on the frozen present value eliminated,
+
+unless the former annuitant notifies the board in writing by the later of the date the application for annuity is filed or the effective date of retirement that the former annuitant wishes to receive the lower annuity.
+
+(3) In addition to any other adjustment to the present value of the maximum single life annuity that a member may be entitled to receive that occurs as a result of any other provision of law, the present value of the maximum single life annuity shall be reduced by all amounts paid or payable to him during all previous periods of retirement plus interest on these amounts until the date of subsequent retirement. The interest for each year shall be calculated based upon the annual interest rate adopted for that school year by the board for the calculation of the normal contribution rate pursuant to section 8328(b) (relating to actuarial cost method).
+
+24c8346v
+
+(July 12, 1981, P.L.261, No.87, eff. imd.; Feb. 18, 1982, P.L.78, No.27, eff. 60 days; Aug. 5, 1991, P.L.183, No.23, eff. imd.; Dec. 22, 1992, P.L.1686, No.186, eff. imd.; Apr. 29, 1994, P.L.159, No.29, eff. July 1, 1994; Dec. 20, 1995, P.L.689, No.77, eff. 60 days; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Apr. 23, 2002, P.L.272, No.38, eff. imd.; Dec. 30, 2002, P.L.2082, No.234, eff. imd.; July 4, 2004, P.L.504, No.63, eff. imd.; July 1, 2013, P.L.174, No.32, eff. July 1, 2013; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.; Oct. 22, 2026, P.L.720, No.97, eff. imd.)
+
+2026 Amendment. Act 97 amended subsec. (b.2) hdg, (1) and (2) and added subsec. (b.3). Section 3 of Act 97 provied that Act 97 shall apply only to service as a State-certified fire instructor, police instructor or emergency medical services instructor performed after the effective date of Section 3 without regard to whether the service as an annuitant began before or after the effective date of Section 3.
+
+2017 Amendment. Act 5 amended subsecs. (a), (a.1), (b), (b.1)(1) and (d)(1) and (2).
+
+2015 Amendment. Act 93 amended subsecs. (b) and (b.1)(1) and added subsec. (b.2). See section 27 of Act 93 in the appendix to this title for special provisions relating to applicability of law.
+
+2013 Amendment. Act 32 amended subsec. (d) and added subsec. (a.2).
+
+2004 Amendment. Act 63 amended subsecs. (b) and (b.1).
+
+2001 Amendment. See section 22(a) of Act 9 in the appendix to this title for special provisions relating to calculation of return to service days.
+
+1995 Amendment. Section 15(3) of Act 77 provided that the amendment of section 8346 shall be retroactive to July 1, 1994, and provided that no annuities or other benefits greater than those payable shall be payable to the beneficiary or survivor annuitant of a deceased member of the Public School Employees' Retirement System if the death of the member is on or before 60 days after the enactment of Act 77. See section 13(c) of Act 77 in the appendix to this title for special provisions relating to applicability of provisions relating to termination of annuities.
+
+1994 Amendment. See section 24 of Act 29 in the appendix to this title for special provisions relating to effective date and funding of accrued liability.
+
+Special Provisions in Appendix. See section 3(1) of Act 96 of 1975 in the appendix to this title for applicability of provisions relating to calculation of annuities for certain annuitants who return to school service and subsequently retire.
+
+Cross References. Section 8346 is referred to in sections 8301, 8305.5, 8502, 8506 of this title.
+
+24c8347s
+
+§ 8347. Death benefits.
+
+(a) Members eligible for annuities.-- Any member or former member on USERRA leave, other than an annuitant, who dies and was eligible for an annuity in accordance with section 8307(a) or (b) (relating to eligibility for annuities) shall be considered as having applied for an annuity from the fund to become effective the day before his death; and, in the event he has not elected an option, it shall be assumed that he elected Option 1 and assigned as beneficiary that person last designated in writing to the board.
+
+(b) Members ineligible for annuities.-- In the event of the death of any member or former member on USERRA leave, other than an annuitant, who is not entitled to a death benefit as provided in subsection (a), his designated beneficiary shall be paid the full amount of his accumulated deductions payable from the fund.
+
+(c) Disability annuitants.-- In the event of the death of a disability annuitant who has elected to receive a maximum disability annuity before he has received in annuity payments an amount equal to the present value, on the effective date of disability, of the benefits to which he would have been entitled under subsection (a) had he died while in school service, the balance of such amount shall be paid to his designated beneficiary, except that in the event of the death of a disability annuitant who was not entitled to receive benefits under subsection (a), his beneficiary shall be paid the accumulated deductions standing to his credit on the effective date of disability less the total payments received on account of his member's annuity.
+
+(d) Other annuitants.-- In the event of the death of an annuitant who has elected to receive the maximum single life annuity before he has received in total annuity payments an amount equal to the full amount of the accumulated deductions standing to his credit on the effective date of retirement, the difference between the total payments made to the date of death and the accumulated deductions shall be paid to his designated beneficiary.
+
+(e) Required distributions.-- All payments pursuant to this section shall start and be made in compliance with the minimum distribution requirements and the incidental death benefit rules of IRC § 401(a)(9).
+
+24c8347v
+
+(July 1, 2013, P.L.174, No.32, eff. July 1, 2013; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended subsecs. (a) and (b).
+
+2015 Amendment. Act 93 added subsec. (e).
+
+Cross References. Section 8347 is referred to in sections 8309, 8349 of this title.
+
+24c8348s
+
+§ 8348. Supplemental annuities.
+
+(a) General rule.-- Every annuitant who is in receipt of a superannuation, withdrawal or disability annuity, shall continue to receive such annuity and beginning July 1, 1979, any annuitant who retired on or prior to July 1, 1978, shall receive a cost-of-living supplement determined as a percentage applied to the retirement annuity as of June 30, 1979. Such cost-of-living supplement shall be payable under the same terms and conditions as provided under the option plan in effect as of June 30, 1979.
+
+(b) Cost-of-living adjustment factors.-- The percentage which is to be applied in the determination of the cost-of-living supplements shall be determined on the basis of the effective date of retirement payable on the first $12,000 of annuity received per year. The applicable percentage factors are:
+
+Effective date of retirement | Percentage factor
+
+Effective date of retirement
+
+Percentage factor
+
+After July 1, 1977 through July 1, 1978 | 5%
+
+After July 1, 1977 through July 1, 1978
+
+5%
+
+After July 1, 1976 through July 1, 1977 | 10%
+
+After July 1, 1976 through July 1, 1977
+
+10%
+
+After July 1, 1975 through July 1, 1976 | 13%
+
+After July 1, 1975 through July 1, 1976
+
+13%
+
+After July 1, 1974 through July 1, 1975 | 20%
+
+After July 1, 1974 through July 1, 1975
+
+20%
+
+After July 1, 1973 through July 1, 1974 | 27%
+
+After July 1, 1973 through July 1, 1974
+
+27%
+
+On or prior to July 1, 1973 | 31%
+
+On or prior to July 1, 1973
+
+31%
+
+(c) Withdrawal annuitants.-- The cost-of-living supplement as determined in subsection (b) shall not be payable to an annuitant receiving a withdrawal annuity prior to the first day of July coincident with or following his attainment of superannuation age.
+
+(d) Disability annuitants.-- (Repealed).
+
+(e) Supplement enacted after death of member.-- No supplement enacted after the death of the member shall be payable to the beneficiary or survivor annuitant of such deceased former school employee, except when the effective date of the supplement shall predate the death of the member by virtue of retroactivity of the supplement.
+
+24c8348v
+
+(Dec. 18, 1979, P.L.566, No.130, eff. imd.; July 12, 1981, P.L.261, No.87, eff. imd.)
+
+2019 Abolishment. Section 1(3) of Act 92 provided that the joint committee to review the cost-of-living supplements under this section is abolished.
+
+1981 Amendment. Act 87 amended subsec. (e), retroactive to July 1, 1979.
+
+1979 Amendment. Act 130 amended subsecs. (a) and (b) and repealed subsec. (d).
+
+Special Provisions in Appendix. See section 3 of Act 130 of 1979 in the appendix to this title for special provisions relating to the biennial organization of a joint legislative committee to study cost-of-living supplements accruing under section 8348.
+
+See section 3(4) of Act 96 of 1975 in the appendix to this title for special provisions relating to the continuation of rights of former teachers to minimum benefits under former provisions of law.
+
+Cross References. Section 8348 is referred to in sections 8328, 8343, 8348.2, 8348.3, 8348.5, 8348.6, 8348.7, 8525 of this title.
+
+24c8348.1s
+
+§ 8348.1. Additional supplemental annuities.
+
+(a) Benefits.-- Commencing with the first monthly annuity payment after July 1, 1984, any eligible benefit recipient shall be entitled to receive an additional monthly supplemental annuity from the system.
+
+(b) Amount of additional supplemental annuity.-- The amount of the additional monthly supplemental annuity shall be the total of the following:
+
+(1) One dollar multiplied by the number of years of credited service.
+
+(2) Two dollars multiplied by the number of years on retirement.
+
+(3) Two percent of the monthly annuity being received on July 1, 1984, but not more than $20.
+
+(c) Payment.-- The additional monthly supplemental annuity provided for in this section shall be paid automatically unless the intended recipient files a written notice with the system requesting that the additional monthly supplemental annuity not be paid.
+
+(d) Conditions.-- The additional supplemental annuity provided for in this section shall be payable under the same terms and conditions as provided under the option plan in effect as of June 30, 1984.
+
+(e) Benefits paid to beneficiaries or survivors.-- No supplemental annuity enacted after the death of the member shall be payable to the beneficiary or survivor annuitant of the deceased member. However, when the effective date of the supplement predates the death of the member by virtue of retroactivity of the supplement, payments which were retroactively due the deceased annuitant shall be paid to the beneficiary or designated survivor, as the case may be.
+
+(f) Funding.-- The actuary shall annually certify the amount of Commonwealth appropriations for the next fiscal year needed to fund, over a period of ten years from July 1, 2002, the additional monthly supplemental annuity provided for in this section, which amounts shall be paid during the period beginning July 1, 2002, and ending June 30, 2011. For fiscal years beginning on or after July 1, 2011, the additional liability provided in this section shall be funded as part of the actuarial accrued liability as provided in section 8328 (relating to actuarial cost method).
+
+(g) Definitions.-- As used in this section the following words and phrases shall have the meanings given to them in this subsection:
+
+"Eligible benefit recipient." A person who is receiving a superannuation, withdrawal or disability annuity and who commenced receipt of that annuity on or prior to July 1, 1982, but the supplemental annuities shall not be payable to an annuitant receiving a withdrawal annuity prior to the first day of July coincident with or following the annuitant's attainment of superannuation age.
+
+"Years of credited service." The number of full years of service as a member to the credit of each benefit recipient, which years of service need not have been continuous.
+
+"Years on retirement." The number of full years as of July 1, 1983 which have elapsed since the eligible benefit recipient commenced the receipt of an annuity and during which the eligible benefit recipient received an annuity.
+
+24c8348.1v
+
+(June 29, 1984, P.L.450, No.95, eff. imd.; Aug. 5, 1991, P.L.183, No.23, eff. imd.; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011)
+
+2010 Amendment. Act 120 amended subsec. (f).
+
+1984 Amendment. Act 95 added section 8348.1.
+
+Cross References. Section 8348.1 is referred to in sections 8328, 8348.2, 8348.3, 8348.5, 8348.6, 8348.7, 8525 of this title.
+
+24c8348.2s
+
+§ 8348.2. Further additional supplemental annuities.
+
+(a) Benefits.-- Commencing with the first monthly annuity payment after January 1, 1989, any eligible benefit recipient shall be entitled to receive a further additional monthly supplemental annuity from the system. This shall be in addition to the supplemental annuities provided for in sections 8348 (relating to supplemental annuities) and 8348.1 (relating to additional supplemental annuities).
+
+(b) Amount of additional supplemental annuity.-- The amount of the additional monthly supplemental annuity shall be the total of the following:
+
+(1) Two dollars multiplied by the number of years of credited service.
+
+(2) Fifty cents multiplied by the number of years on retirement.
+
+(c) Payment.-- The additional monthly supplemental annuity provided for in this section shall be paid automatically unless the intended recipient files a written notice with the system requesting that the additional monthly supplemental annuity not be paid.
+
+(d) Conditions.-- The additional supplemental annuity provided for in this section shall be payable under the same terms and conditions as provided under the option plan in effect as of December 31, 1988.
+
+(e) Benefits paid to beneficiaries or survivors.-- No supplemental annuity effective after the death of the member shall be payable to the beneficiary or survivor annuitant of the deceased member.
+
+(f) Funding.-- The actuary shall annually estimate the amount of Commonwealth appropriations for the next fiscal year needed to fund, over a period of ten years from July 1, 2002, the additional monthly supplemental annuity provided for in this section, which amounts shall be paid during the period beginning July 1, 2002, and ending June 30, 2011. For fiscal years beginning on or after July 1, 2011, the additional liability provided in this section shall be funded as part of the actuarial accrued liability as provided in section 8328 (relating to actuarial cost method).
+
+(g) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection:
+
+"Eligible benefit recipient." A person who is receiving a superannuation, withdrawal or disability annuity and who commenced receipt of that annuity on or prior to July 1, 1987, but the supplemental annuities shall not be payable to an annuitant receiving a withdrawal annuity prior to the first day of July coincident with or following the annuitant's attainment of superannuation age.
+
+"Years of credited service." The number of full years of service as a member to the credit of each benefit recipient, which years of service need not have been continuous.
+
+"Years on retirement." The number of full years as of July 1, 1988, which have elapsed since the eligible benefit recipient commenced the receipt of an annuity and during which the eligible benefit recipient received an annuity.
+
+24c8348.2v
+
+(Oct. 21, 1988, P.L.844, No.112, eff. Jan. 1, 1989; Aug. 5, 1991, P.L.183, No.23, eff. imd.; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011)
+
+2010 Amendment. Act 120 amended subsec. (f).
+
+1988 Amendment. Act 112 added section 8348.2.
+
+Cross References. Section 8348.2 is referred to in sections 8328, 8348.3, 8348.5, 8348.6, 8348.7, 8525 of this title.
+
+24c8348.3s
+
+§ 8348.3. Supplemental annuities commencing 1994.
+
+(a) Benefits.-- Commencing with the first monthly annuity payment after July 1, 1994, any eligible benefit recipient shall be entitled to receive a further additional monthly supplemental annuity from the system. This shall be in addition to the supplemental annuities provided for in sections 8348 (relating to supplemental annuities), 8348.1 (relating to additional supplemental annuities) and 8348.2 (relating to further additional supplemental annuities).
+
+(b) Amount of additional supplemental annuity.-- The amount of the additional monthly supplemental annuity shall be determined on the basis of the most recent effective date of retirement and payable on the first $3,000 of annuity received per month, as follows:
+
+Most recent effective Percentage factor
+
+date of retirement
+
+July 1, 1991, through June 30, 1992 1.5%
+
+July 1, 1990, through June 30, 1991 2.8%
+
+July 1, 1989, through June 30, 1990 5.3%
+
+On or prior to June 30, 1989 7.9%
+
+In addition to the supplemental annuity payable as a result of the percentage factors as set forth in this subsection, there shall be a monthly longevity supplemental annuity payable as follows:
+
+(1) For those individuals whose most recent effective date of retirement is on or after July 1, 1969, and on or before July 1, 1984, and who have 20 or more eligibility points, the monthly longevity supplemental annuity shall be equal to 0.25% of the first $3,000 of annuity received per month multiplied by the number of years on retirement.
+
+(2) For those individuals whose most recent effective date of retirement is on or before June 30, 1969, and who have 20 or more eligibility points, the monthly longevity supplemental annuity shall be equal to 0.25% of the first $3,000 of annuity received per month multiplied by the number of years on retirement between July 1, 1969, and July 1, 1989, plus 0.50% of the first $3,000 of annuity received per month multiplied by the years on retirement on or before June 30, 1969.
+
+(c) Payment.-- The additional monthly supplemental annuity provided under this section shall be paid automatically unless the intended recipient files a written notice with the system requesting that the additional monthly supplemental annuity not be paid.
+
+(d) Conditions.-- The additional supplemental annuity provided under this section shall be payable under the same terms and conditions as provided under the option plan in effect June 30, 1994.
+
+(e) Benefits paid to beneficiaries or survivors.-- No supplemental annuity effective after the death of the member shall be payable to the beneficiary or survivor annuitant of the deceased member.
+
+(f) Funding.--
+
+(1) For the period beginning July 1, 2002, and ending June 30, 2011, the additional liability for the increase in benefits provided in this section shall be funded in equal dollar annual installments over a period of ten years beginning July 1, 2002.
+
+(2) For fiscal years beginning on or after July 1, 2011, the additional liability provided in this section shall be funded as part of the actuarial accrued liability as provided in section 8328 (relating to actuarial cost method).
+
+(g) Definitions.-- As used in this section, the following words and phrases shall have the meanings given to them in this subsection:
+
+"Eligible benefit recipient." A person who is receiving a superannuation, withdrawal or disability annuity and who commenced receipt of that annuity on or prior to June 30, 1992, but the supplemental annuities shall not be payable to an annuitant receiving a withdrawal annuity prior to the first day of July coincident with or following the annuitant's attainment of superannuation age. Notwithstanding the preceding, the term "eligible benefit recipient" shall not include those annuitants who were and currently are credited with an additional 10% of their credited service under section 8302(b.2) (relating to credited school service).
+
+"Years on retirement." The number of full years as of July 1, 1989, which have elapsed since the eligible benefit recipient most recently commenced the receipt of an annuity and during which the eligible benefit recipient received an annuity.
+
+24c8348.3v
+
+(Apr. 29, 1994, P.L.159, No.29, eff. 60 days; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011)
+
+2010 Amendment. Act 120 amended subsec. (f).
+
+1994 Amendment. Act 29 added section 8348.3.
+
+Cross References. Section 8348.3 is referred to in sections 8328, 8348.5, 8348.6, 8348.7, 8525 of this title.
+
+24c8348.4s
+
+§ 8348.4. Special supplemental postretirement adjustment.
+
+(a) Eligibility.-- An annuitant who:
+
+(1) retired after October 1, 1975, and before January 1, 1985;
+
+(2) has military service as set forth in section 8304(b)(1) or (2) (relating to creditable nonschool service);
+
+(3) is receiving or will receive retirement pay under 10 U.S.C. Ch. 67 (relating to retired pay for nonregular service) for this military service; and
+
+(4) has not purchased nonschool service credit for this military service;
+
+shall be eligible for this special supplemental postretirement adjustment.
+
+(b) Calculation of adjustment.-- The monthly amount of this special supplemental postretirement adjustment shall be equal to the final average salary multiplied by 2% multiplied by the years of this military service divided by 12 multiplied by any applicable early retirement or option factors.
+
+(c) Adjustment paid.-- Upon receipt of a timely request by an eligible annuitant, the system shall pay this special supplemental postretirement adjustment monthly from the effective date of this section.
+
+(d) Adjustment enacted after death of annuitant.-- No special supplemental postretirement adjustment enacted after the death of an annuitant shall be payable to the beneficiary or survivor annuitant of the deceased annuitant.
+
+(e) Future supplemental annuities.-- This special supplemental postretirement adjustment shall be included in the total annuity, and this military service shall be included in the total credited service in determining all future supplemental annuities.
+
+(f) Time limitations.-- An annuitant who is eligible for this special supplemental postretirement adjustment shall have two years from the effective date of this section within which to make a request to the system for the adjustment established in this section.
+
+(g) Court-ordered purchase of nonschool service.-- If a court of competent jurisdiction rules that an annuitant who is receiving or will receive retirement pay under 10 U.S.C. Ch. 67 for this military service is eligible under section 8304(b)(1) or (2) to purchase nonschool service credit for this military service, this special supplemental postretirement adjustment shall stop with the annuitant's purchase of nonschool service credit for this military service, and the total amount of this special supplemental postretirement paid to the annuitant from the effective date of this section shall be subtracted from any increase in the annuity caused by the court-ordered purchase of nonschool service credit for this military service.
+
+24c8348.4v
+
+(Dec. 18, 1996, P.L.1115, No.167, eff. imd.)
+
+1996 Amendment. Act 167 added section 8348.4. Section 3 of Act 167 provided that Act 167 shall be retroactive to January 1, 1974, only for the purpose of determining eligibility to receive special supplemental postretirement adjustments, and section 4 of Act 167 provided that no payments under section 8348.4 shall be made to any eligible annuitant for any period of time prior to the effective date of Act 167.
+
+Cross References. Section 8348.4 is referred to in sections 8328, 8348.5, 8348.6, 8348.7, 8525 of this title.
+
+24c8348.5s
+
+§ 8348.5. Supplemental annuities commencing 1998.
+
+(a) Benefits.-- Commencing with the first monthly annuity payment after July 1, 1998, any eligible benefit recipient shall be entitled to receive a further additional monthly supplemental annuity from the system. This shall be in addition to the supplemental annuities provided for in sections 8348 (relating to supplemental annuities), 8348.1 (relating to additional supplemental annuities), 8348.2 (relating to further additional supplemental annuities), 8348.3 (relating to supplemental annuities commencing 1994) and 8348.4 (relating to special supplemental postretirement adjustment).
+
+(b) Amount of supplemental annuity.-- The amount of the supplemental annuity payable pursuant to this section shall be a percentage of the amount of the monthly annuity payment on July 1, 1998, determined on the basis of the most recent effective date of retirement, as follows:
+
+Most recent effective date Percentage factor
+
+of retirement
+
+July 1, 1996, through June 30, 1997 1.86%
+
+July 1, 1995, through June 30, 1996 3.59%
+
+July 1, 1994, through June 30, 1995 4.95%
+
+July 1, 1993, through June 30, 1994 6.42%
+
+July 1, 1992, through June 30, 1993 7.97%
+
+July 1, 1979, through June 30, 1992 10%
+
+July 1, 1969, through June 30, 1979 20%
+
+On or prior to June 30, 1969 25%
+
+(c) Payment.-- The supplemental annuity provided under this section shall be paid automatically unless the annuitant files a written notice with the board requesting that the additional monthly supplemental annuity not be paid.
+
+(d) Conditions.-- The supplemental annuity provided under this section shall be payable under the same terms and conditions as provided under the option plan in effect as of July 1, 1998.
+
+(e) Benefits to beneficiaries or survivors.-- No supplemental annuity provided under this section shall be payable to the beneficiary or survivor annuitant of a member who dies before July 1, 1998.
+
+(f) Funding.--
+
+(1) For the period beginning July 1, 2002, and ending June 30, 2011, the additional liability for the increase in benefits provided in this section shall be funded in equal dollar annual installments over a period of ten years beginning July 1, 2002.
+
+(2) For fiscal years beginning on or after July 1, 2011, the additional liability provided in this section shall be funded as part of the actuarial accrued liability as provided in section 8328 (relating to actuarial cost method).
+
+(3) Notwithstanding the provisions of section 212 of the act of April 22, 1998 (P.L.1341, No.6A), known as the General Appropriation Act of 1998, regarding payment for cost-of-living increases for annuitants, payments for cost-of-living increases for annuitants shall be made under section 8535 (relating to payments to school entities by Commonwealth).
+
+(g) Eligible benefit recipient.-- As used in this section, the term "eligible benefit recipient" means a person who is receiving a superannuation, withdrawal or disability annuity on July 1, 1998, and whose most recent effective date of retirement is prior to July 1, 1997, but the supplemental annuities provided under this section shall not be payable to an annuitant receiving a withdrawal annuity prior to the first day of July coincident with or following the annuitant's attainment of superannuation age.
+
+24c8348.5v
+
+(June 18, 1998, P.L.685, No.88, eff. imd.; May 17, 2001, P.L.26, No.9, eff. July 1, 2001; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011)
+
+2010 Amendment. Act 120 amended subsec. (f).
+
+1998 Amendment. Act 88 added section 8348.5.
+
+Cross References. Section 8348.5 is referred to in sections 8328, 8348.6, 8348.7, 8525 of this title.
+
+24c8348.6s
+
+§ 8348.6. Supplemental annuities commencing 2002.
+
+(a) Benefits.-- Commencing with the first monthly annuity payment after July 1, 2002, any eligible benefit recipient shall be entitled to receive an additional monthly supplemental annuity from the system. This shall be in addition to the supplemental annuities provided for in sections 8348 (relating to supplemental annuities), 8348.1 (relating to additional supplemental annuities), 8348.2 (relating to further additional supplemental annuities), 8348.3 (relating to supplemental annuities commencing 1994), 8348.4 (relating to special supplemental postretirement adjustment) and 8348.5 (relating to supplemental annuities commencing 1998).
+
+(b) Amount of supplemental annuity.-- The amount of the supplemental annuity payable pursuant to this section shall be a percentage of the amount of the monthly annuity payment on July 1, 2002, determined on the basis of the most recent effective date of retirement, as follows:
+
+Most recent effective date Percentage factor
+
+of retirement
+
+July 2, 1988, through July 1, 1990 8.0%
+
+July 2, 1983, through July 1, 1988 10.0%
+
+July 2, 1980, through July 1, 1983 15.0%
+
+Prior to July 2, 1980 25.0%
+
+(c) Payment.-- The supplemental annuity provided under this section shall be paid automatically unless the annuitant files a written notice with the board requesting that the additional monthly supplemental annuity not be paid.
+
+(d) Conditions.-- The supplemental annuity provided under this section shall be payable under the same terms and conditions as provided under the option plan in effect as of July 1, 2002.
+
+(e) Benefits to beneficiaries or survivors.-- No supplemental annuity provided under this section shall be payable to the beneficiary or survivor annuitant of a member who dies before July 1, 2002.
+
+(f) Funding.--
+
+(1) For the period beginning July 1, 2002, and ending June 30, 2011, the additional liability for the increase in benefits provided in this section shall be funded in equal dollar annual installments over a period of ten years beginning July 1, 2003.
+
+(2) For fiscal years beginning on or after July 1, 2011, the additional liability provided in this section shall be funded as part of the actuarial accrued liability as provided in section 8328 (relating to actuarial cost method).
+
+(g) Eligible benefit recipient.-- As used in this section, the term "eligible benefit recipient" means a person who is receiving a superannuation, withdrawal or disability annuity on July 1, 2002, and whose most recent effective date of retirement is prior to July 2, 1990, but the supplemental annuities provided under this section shall not be payable to an annuitant receiving a withdrawal annuity prior to the first day of July coincident with or following the annuitant's attainment of superannuation age.
+
+24c8348.6v
+
+(Apr. 23, 2002, P.L.272, No.38, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011)
+
+2010 Amendment. Act 120 amended subsec. (f).
+
+2002 Amendment. Act 38 added section 8348.6.
+
+Cross References. Section 8348.6 is referred to in sections 8328, 8525 of this title.
+
+24c8348.7s
+
+§ 8348.7. Supplemental annuities commencing 2003.
+
+(a) Benefits.-- Commencing with the first monthly annuity payment after July 1, 2003, any eligible benefit recipient shall be entitled to receive an additional monthly supplemental annuity from the system. This shall be in addition to the supplemental annuities provided for in sections 8348 (relating to supplemental annuities), 8348.1 (relating to additional supplemental annuities), 8348.2 (relating to further additional supplemental annuities), 8348.3 (relating to supplemental annuities commencing 1994), 8348.4 (relating to special supplemental postretirement adjustment) and 8348.5 (relating to supplemental annuities commencing 1998).
+
+(b) Amount of supplemental annuity.-- The amount of the supplemental annuity payable pursuant to this section shall be a percentage of the amount of the monthly annuity payment on July 1, 2003, determined on the basis of the most recent effective date of retirement, as follows:
+
+Most recent effective date Percentage factor
+
+of retirement
+
+July 2, 2001, through July 1, 2002 2.27%
+
+July 2, 2000, through July 1, 2001 3.08%
+
+July 2, 1999, through July 1, 2000 4.87%
+
+July 2, 1998, through July 1, 1999 6.35%
+
+July 2, 1994, through July 1, 1998 7.50%
+
+July 2, 1990, through July 1, 1994 9.00%
+
+Prior to July 2, 1990 0.00%
+
+(c) Payment.-- The supplemental annuity provided under this section shall be paid automatically unless the annuitant files a written notice with the board requesting that the additional monthly supplemental annuity not be paid.
+
+(d) Conditions.-- The supplemental annuity provided under this section shall be payable under the same terms and conditions as provided under the option plan in effect as of July 1, 2003.
+
+(e) Benefits to beneficiaries or survivors.-- No supplemental annuity provided under this section shall be payable to the beneficiary or survivor annuitant of a member who dies before July 1, 2003.
+
+(f) Funding.--
+
+(1) For the period beginning July 1, 2002, and ending June 30, 2011, the additional liability for the increase in benefits provided in this section shall be funded in equal dollar annual installments over a period of ten years beginning July 1, 2004.
+
+(2) For fiscal years beginning on or after July 1, 2011, the additional liability provided in this section shall be funded as part of the actuarial accrued liability as provided in section 8328 (relating to actuarial cost method).
+
+(g) Eligible benefit recipient.-- As used in this section, the term "eligible benefit recipient" means a person:
+
+(1) who is receiving a superannuation, withdrawal or disability annuity on July 1, 2003;
+
+(2) whose most recent effective date of retirement is prior to July 2, 2002; and
+
+(3) whose credited service does not include any service credited as either Class T-D, Class D-4 or Class AA service.
+
+Notwithstanding the above, the supplemental annuities provided under this section shall not be payable to an annuitant receiving a withdrawal annuity prior to the first day of July coincident with or following the annuitant's attainment of superannuation age.
+
+24c8348.7v
+
+(Apr. 23, 2002, P.L.272, No.38, eff. imd.; Nov. 23, 2010, P.L.1269, No.120, eff. July 1, 2011)
+
+2010 Amendment. Act 120 amended subsec. (f).
+
+2002 Amendment. Act 38 added section 8348.7.
+
+Cross References. Section 8348.7 is referred to in sections 8328, 8525 of this title.
+
+24c8349s
+
+§ 8349. Payment of benefits from the system.
+
+(a) Annuities.-- Any annuity granted under the provisions of this part and paid from the fund shall be paid in equal monthly installments commencing by the required beginning date.
+
+(b) Death benefits.-- If the amount of a death benefit payable from the fund to a beneficiary of a member under section 8347 (relating to death benefits) or under the provisions of Option 1 of section 8345(a)(1) (relating to member's options) is $10,000 or more, such beneficiary may elect to receive payment according to one of the following options:
+
+(1) A lump sum payment.
+
+(2) An annuity actuarially equivalent to the amount payable.
+
+(3) A lump sum payment and an annuity such that the annuity is actuarially equivalent to the amount payable less the lump sum payment specified by the beneficiary.
+
+(c) Death or absence of beneficiary.-- If the beneficiary designated by a member should predecease him or die within 30 days of his death, or if a valid nomination of a beneficiary is not in effect at his death, any money payable to a beneficiary shall be paid to the estate of the member.
+
+(d) Required distributions.-- All payments pursuant to this section shall start and be made in compliance with the required beginning date, minimum distribution requirements and incidental death benefit rules of IRC § 401(a)(9).
+
+24c8349v
+
+(Apr. 23, 2002, P.L.272, No.38, eff. imd.; Dec. 28, 2015, P.L.529, No.93, eff. imd.; June 12, 2017, P.L.11, No.5, eff. imd.)
+
+2017 Amendment. Act 5 amended the section heading and subsecs. (a) and (b).
+
+2015 Amendment. Act 93 amended subsec. (a) and added subsec. (d).
+
+24c8401h
