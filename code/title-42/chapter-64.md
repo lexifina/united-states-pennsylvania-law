@@ -1,0 +1,277 @@
+# Title 42: JUDICIARY AND JUDICIAL PROCEDURE - CHAPTER 64
+
+CHAPTER 64
+
+COURT-ORDERED INVOLUNTARY TREATMENT OF CERTAIN SEXUALLY
+
+VIOLENT PERSONS
+
+Sec.
+
+6401. Scope of chapter.
+
+6402. Definitions.
+
+6403. Court-ordered involuntary treatment.
+
+6404. Duration of inpatient commitment and review.
+
+6404.1. Transfer to involuntary outpatient treatment.
+
+6404.2. Duration of outpatient commitment and review.
+
+6405. Right to counsel.
+
+6406. Duty of Department of Public Welfare.
+
+6407. Regulations.
+
+6408. Jurisdiction.
+
+6409. Immunity for good faith conduct.
+
+Enactment. Chapter 64 was added August 14, 2003, P.L.97, No.21, effective in 180 days.
+
+Cross References. Chapter 64 is referred to in sections 6358, 9799.12, 9799.15, 9799.16, 9799.19, 9799.34 of this title.
+
+42c6401s
+
+§ 6401. Scope of chapter.
+
+This chapter establishes rights and procedures for the civil commitment of sexually violent delinquent children who, due to a mental abnormality or personality disorder, have serious difficulty in controlling sexually violent behavior and thereby pose a danger to the public and further provides for additional periods of commitment for involuntary treatment for said persons.
+
+42c6402s
+
+§ 6402. Definitions.
+
+The following words and phrases when used in this chapter shall have the meanings given to them in this section unless the context clearly indicates otherwise:
+
+"Act of sexual violence." Any conduct prohibited under the following provisions of law:
+
+(1) 18 Pa.C.S. § 3121 (relating to rape).
+
+(2) 18 Pa.C.S. § 3123 (relating to involuntary deviate sexual intercourse).
+
+(3) 18 Pa.C.S. § 3124.1 (relating to sexual assault).
+
+(4) 18 Pa.C.S. § 3125 (relating to aggravated indecent assault).
+
+(5) 18 Pa.C.S. § 3126 (relating to indecent assault).
+
+(6) 18 Pa.C.S. § 4302 (relating to incest).
+
+"Board." The board as defined in section 6302 (relating to definitions).
+
+"County solicitor." The solicitor appointed by the county commissioners or a similar body in home rule counties.
+
+"Department." The Department of Public Welfare of the Commonwealth.
+
+"Mental abnormality." A congenital or acquired condition of a person affecting the person's emotional or volitional capacity.
+
+"Sexually violent delinquent child." A person who has been found delinquent for an act of sexual violence which if committed by an adult would be a violation of 18 Pa.C.S. § 3121 (relating to rape), 3123 (relating to involuntary deviate sexual intercourse), 3124.1 (relating to sexual assault), 3125 (relating to aggravated indecent assault), 3126 (relating to indecent assault) or 4302 (relating to incest) and who has been determined to be in need of commitment for involuntary treatment under this chapter.
+
+42c6402v
+
+References in Text. The Department of Public Welfare, referred to in this section, was redesignated as the Department of Human Services by Act 132 of 2014.
+
+Cross References. Section 6402 is referred to in sections 6358, 9799.12, 9799.24, 9799.58 of this title.
+
+42c6403s
+
+§ 6403. Court-ordered involuntary treatment.
+
+(a) Persons subject to involuntary treatment.-- A person may be subject to court-ordered commitment for involuntary treatment under this chapter if the person:
+
+(1) Has been adjudicated delinquent for an act of sexual violence which if committed by an adult would be a violation of 18 Pa.C.S. § 3121 (relating to rape), 3123 (relating to involuntary deviate sexual intercourse), 3124.1 (relating to sexual assault), 3125 (relating to aggravated indecent assault), 3126 (relating to indecent assault) or 4302 (relating to incest).
+
+(2) Has been committed to an institution or other facility pursuant to section 6352 (relating to disposition of delinquent child) and remains in any such institution or facility upon attaining 20 years of age as a result of having been adjudicated delinquent for the act of sexual violence.
+
+(3) Is in need of involuntary treatment due to a mental abnormality or personality disorder which results in serious difficulty in controlling sexually violent behavior that makes the person likely to engage in an act of sexual violence.
+
+(b) Procedures for initiating court-ordered involuntary commitment.--
+
+(1) Where, pursuant to the provisions of section 6358(f) (relating to assessment of delinquent children by the State Sexual Offenders Assessment Board), the court determines that a prima facie case has been presented that the child is in need of involuntary treatment under the provisions of this chapter, the court shall order that a petition be filed by the county solicitor or a designee before the court having jurisdiction of the person pursuant to Chapter 63 (relating to juvenile matters).
+
+(2) The petition shall be in writing in a form adopted by the department and shall set forth the facts constituting reasonable grounds to believe the individual is within the criteria for court-ordered involuntary treatment as set forth in subsection (a). The petition shall include the assessment of the person by the board as required in section 6358.
+
+(3) The court shall set a date for the hearing which shall be held within 30 days of the filing of the petition pursuant to paragraph (1) and direct the person to appear for the hearing. A copy of the petition and notice of the hearing date shall be served on the person, the attorney who represented the person at the most recent dispositional review hearing pursuant to section 6358(e) and the county solicitor or a designee. A copy of the petition, the assessment and notice of the hearing date shall also be provided to the director of the facility operated by the department pursuant to section 6406(a) (relating to duty of Department of Public Welfare). The person and the attorney who represented the person shall, along with copies of the petition, also be provided with written notice advising that the person has the right to counsel and that, if he cannot afford one, counsel shall be appointed for the person.
+
+(4) The person shall be informed that the person has a right to be assisted in the proceedings by an independent expert in the field of sexually violent behavior. If the person cannot afford to engage such an expert, the court shall allow a reasonable fee for such purpose.
+
+(c) Hearing.-- A hearing pursuant to this chapter shall be conducted as follows:
+
+(1) The person shall not be called as a witness without the person's consent.
+
+(2) The person shall have the right to confront and cross-examine all witnesses and to present evidence on the person's own behalf.
+
+(3) The hearing shall be public.
+
+(4) A stenographic or other sufficient record shall be made.
+
+(5) The hearing shall be conducted by the court.
+
+(6) A decision shall be rendered within five days after the conclusion of the hearing.
+
+(d) Determination and order.-- Upon a finding by clear and convincing evidence that the person has a mental abnormality or personality disorder which results in serious difficulty in controlling sexually violent behavior that makes the person likely to engage in an act of sexual violence, an order shall be entered directing the immediate commitment of the person for involuntary inpatient treatment to a facility designated by the department. The order shall be in writing and shall be consistent with the protection of the public safety and the appropriate control, care and treatment of the person. An appeal shall not stay the execution of the order. If the court does not order the person to be committed for involuntary inpatient treatment by the department, the court shall order the director of the facility operated by the department pursuant to section 6406(a) to destroy the facility's copy of the petition and the assessment.
+
+42c6403v
+
+(Dec. 20, 2011, P.L.446, No.111, eff. one year; July 5, 2012, P.L.880, No.91, eff. Dec. 20, 2012)
+
+2012 Amendment . Act 91 amended subsec. (a)(2).
+
+2011 Amendment. Act 111 amended subsecs. (a)(2), (b)(3) and (d).
+
+References in Text. The Department of Public Welfare, referred to in this section, was redesignated as the Department of Human Services by Act 132 of 2014.
+
+Cross References. Section 6403 is referred to in sections 6404, 6404.2, 9799.23 of this title.
+
+42c6404s
+
+§ 6404. Duration of inpatient commitment and review.
+
+(a) Initial period of commitment.-- The person shall be subject to a period of commitment for inpatient treatment for one year.
+
+(b) Annual review.--
+
+(1) Sixty days prior to the expiration of the one-year commitment period, the director of the facility or a designee shall submit an evaluation and the board shall submit an assessment of the person to the court.
+
+(2) The court shall schedule a review hearing which shall be conducted pursuant to section 6403(c) (relating to court-ordered involuntary treatment) and which shall be held no later than 30 days after receipt of both the evaluation and the assessment under paragraph (1). Notice of the review hearing shall be provided to the person, the attorney who represented the person at the previous hearing held pursuant to this subsection or section 6403, the district attorney and the county solicitor or a designee. The person and the person's attorney shall also be provided with written notice advising that the person has the right to counsel and that, if he cannot afford one, counsel shall be appointed for the person. If the court determines by clear and convincing evidence that the person continues to have serious difficulty controlling sexually violent behavior while committed for inpatient treatment due to a mental abnormality or personality disorder that makes the person likely to engage in an act of sexual violence, the court shall order an additional period of involuntary inpatient treatment of one year; otherwise, the court shall order the department, in consultation with the board, to develop an outpatient treatment plan for the person. The order shall be in writing and shall be consistent with the protection of the public safety and appropriate control, care and treatment of the person.
+
+(c) Outpatient treatment plan.--
+
+(1) If at any time the director or a designee of the facility to which the person was committed concludes the person no longer has serious difficulty in controlling sexually violent behavior in an inpatient setting, the director shall petition the court for a hearing. Notice of the petition shall be given to the person, the attorney who represented the person at the previous hearing held pursuant to subsection (b) or section 6403, the board, the district attorney and the county solicitor. The person and the person's attorney shall also be provided with written notice advising that the person has the right to counsel and that, if he cannot afford one, counsel shall be appointed for the person.
+
+(2) Upon receipt of notice under paragraph (1), the board shall conduct a new assessment within 30 days and provide that assessment to the court.
+
+(3) Within 15 days after the receipt of the assessment from the board, the court shall hold a hearing pursuant to section 6403(c). If the court determines by clear and convincing evidence that the person continues to have serious difficulty controlling sexually violent behavior while committed for inpatient treatment due to a mental abnormality or personality disorder that makes the person likely to engage in an act of sexual violence, the court shall order that the person be subject to the remainder of the period of inpatient commitment. Otherwise, the court shall order the department, in consultation with the board, to develop an outpatient treatment plan for the person.
+
+(4) The department shall provide the person with notice of the person's right to petition the court for transfer to involuntary outpatient treatment over the objection of the department. The court, after review of the petition, may schedule a hearing pursuant to section 6403(c).
+
+(5) An outpatient treatment plan shall be in writing and shall identify the specific entity that will provide each clinical and support service identified in the plan.
+
+(6) The department shall provide a copy of the outpatient treatment plan to the court, the person, the attorney who represented the person at the most recent hearing pursuant to section 6403, the board, the district attorney and the county solicitor or a designee.
+
+(d) Prohibition on discharge.-- The court shall not order discharge from involuntary treatment until the person has completed involuntary outpatient treatment pursuant to section 6404.2 (relating to duration of outpatient commitment and review).
+
+42c6404v
+
+(Nov. 29, 2004, P.L.1364, No.176, eff. imd.; Dec. 20, 2011, P.L.446, No.111, eff. one year)
+
+42c6404.1s
+
+§ 6404.1. Transfer to involuntary outpatient treatment.
+
+The court may approve or disapprove an outpatient treatment plan. Upon approval of an outpatient treatment plan, the court shall order transfer of the person to involuntary outpatient treatment pursuant to section 6404.2 (relating to duration of outpatient commitment and review).
+
+42c6404.1v
+
+(Dec. 20, 2011, P.L.446, No.111, eff. one year)
+
+2011 Amendment. Act 111 added section 6404.1.
+
+Cross References. Section 6404.1 is referred to in sections 6404.2, 9799.15, 9799.19 of this title.
+
+42c6404.2s
+
+§ 6404.2. Duration of outpatient commitment and review.
+
+(a) Terms and conditions.-- If a court has ordered the transfer of the person to involuntary outpatient treatment pursuant to section 6404.1 (relating to transfer to involuntary outpatient treatment), the court may, in its discretion, specify the terms and conditions of the outpatient commitment, including, but not limited to:
+
+(1) Absolute compliance with the outpatient treatment plan.
+
+(2) Restrictions and requirements regarding the location of the person's residence and the times the person must be physically present.
+
+(3) Restrictions and requirements regarding areas the person is not permitted to visit.
+
+(4) Restrictions and requirements regarding who the person may contact in any medium.
+
+(5) Periodic polygraph tests.
+
+(b) Duration.-- The court shall order involuntary outpatient treatment for a period of one year.
+
+(c) Status reports.-- An involuntary outpatient treatment provider shall submit a report on the person's status and clinical progress, on a form prescribed by the department, to the facility operated by the department pursuant to section 6406(a) (relating to duty of Department of Public Welfare), not less than every 30 days.
+
+(d) Failure to comply.-- If an involuntary outpatient treatment provider becomes aware that the person has violated any provision of the treatment plan or any term or condition specified pursuant to subsection (a) or the provider concludes that the person is having serious difficulty controlling sexually violent behavior in an outpatient setting due to a mental abnormality or personality disorder that makes the person likely to engage in an act of sexual violence, the provider shall immediately notify the facility operated by the department pursuant to section 6406(a). The facility shall notify the court by the close of the next business day.
+
+(e) Revocation of transfer.-- Upon receiving notice pursuant to subsection (d) that the person has violated a material term or condition of transfer specified pursuant to subsection (a) or that the person is having serious difficulty controlling sexually violent behavior in an outpatient setting due to a mental abnormality or personality disorder that makes the person likely to engage in an act of sexual violence, the court shall revoke the transfer to involuntary outpatient treatment and order the immediate return to involuntary inpatient treatment without a prior hearing. The court may issue a warrant requiring any law enforcement officer or any person authorized by the court to take the person into custody and return the person to involuntary inpatient treatment. The person may file a written request for a hearing after revocation of the transfer to involuntary treatment. The court shall conduct a hearing pursuant to section 6403(c) (relating to court-ordered involuntary treatment) within ten days of filing of the request.
+
+(f) Annual review and discharge.--
+
+(1) Sixty days prior to the expiration of the one-year outpatient commitment period, the director of the facility or a designee shall submit an evaluation, and the board shall submit an assessment of the person to the court.
+
+(2) The court shall schedule a review hearing which shall be conducted pursuant to section 6403(c) and which shall be held no later than 30 days after receipt of both the evaluation and the assessment under paragraph (1). Notice of the review hearing shall be provided to the person, the attorney who represented the person at the previous hearing held pursuant to section 6403, the district attorney and the county solicitor or a designee. The person and the person's attorney shall also be provided with written notice advising that the person has the right to counsel and that, if the person cannot afford one, counsel shall be appointed for the person. If the court determines by clear and convincing evidence that the person has serious difficulty controlling sexually violent behavior due to a mental abnormality or personality disorder that makes the person likely to engage in an act of sexual violence, the court shall order an additional period of involuntary inpatient treatment of one year; otherwise, the court shall order the discharge of the person and inform the person on the record and in open court of the person's obligation to attend counseling under subsection (g), including the penalty for failing to attend counseling under 18 Pa.C.S. § 4915.1 (relating to failure to comply with registration requirements). The order shall be in writing and shall be consistent with the protection of the public safety and appropriate control, care and treatment of the person. Upon discharge, the person shall attend counseling under subsection (g).
+
+(g) Counseling of sexually violent delinquent children.-- For the time period under section 9799.15 (relating to period of registration), a sexually violent delinquent child shall attend at least monthly counseling sessions in a program approved by the board and shall be financially responsible for all fees assessed from the counseling sessions. The board shall monitor compliance. If the sexually violent delinquent child can prove to the satisfaction of the court inability to afford to pay for the counseling sessions, the sexually violent delinquent child shall attend the counseling sessions; and the board shall pay the requisite fees.
+
+42c6404.2v
+
+(Dec. 20, 2011, P.L.446, No.111, eff. one year; July 5, 2012, P.L.880, No.91, eff. Dec. 20, 2012)
+
+2012 Amendment . Act 91 amended subsec. (g).
+
+2011 Amendment. Act 111 added section 6404.2.
+
+References in Text. The Department of Public Welfare, referred to in this section, was redesignated as the Department of Human Services by Act 132 of 2014.
+
+Cross References. Section 6404.2 is referred to in sections 6404, 6404.1, 9799.23 of this title; section 4915.1 of Title 18 (Crimes and Offenses).
+
+42c6405s
+
+§ 6405. Right to counsel.
+
+At each proceeding conducted pursuant to the provisions of this chapter, the person who is the subject of the proceeding shall have the right to assistance of counsel.
+
+42c6406s
+
+§ 6406. Duty of Department of Public Welfare.
+
+(a) General rule.-- The department shall have the duty to provide a separate, secure State-owned facility or unit utilized solely for the control, care and treatment of persons committed pursuant to this chapter. The department shall be responsible for all costs relating to the control, care and treatment of persons committed to involuntary treatment pursuant to this chapter.
+
+(b) Interim facility.-- (Expired).
+
+(c) Treatment plans.-- The department, in consultation with the Juvenile Court Judges' Commission and the board, shall develop policies and procedures for providing individualized treatment and discharge plans based on clinical guidelines and professional standards in the fields of sexual offender treatment and mental health.
+
+42c6406v
+
+(Dec. 20, 2011, P.L.446, No.111, eff. one year)
+
+2011 Amendment. Act 111 amended subsec. (a).
+
+2006 Expiration. Subsec. (b) expired July 1, 2006. See Act 21 of 2003.
+
+References in Text. The Department of Public Welfare, referred to in this section, was redesignated as the Department of Human Services by Act 132 of 2014.
+
+Cross References. Section 6406 is referred to in sections 6403, 6404.2 of this title.
+
+42c6407s
+
+§ 6407. Regulations.
+
+The department shall adopt in consultation with the Juvenile Court Judges' Commission and the board such regulations as are necessary to effectuate the provisions of this chapter.
+
+42c6408s
+
+§ 6408. Jurisdiction.
+
+The court of common pleas for the county which entered the order for commitment of the person for a delinquent act pursuant to Chapter 63 (relating to juvenile matters) shall have jurisdiction for proceedings under this chapter, including subsequent proceedings.
+
+42c6409s
+
+§ 6409. Immunity for good faith conduct.
+
+The following entities shall be immune from liability for good faith conduct under this subchapter:
+
+(1) Members of the board and its agents and employees.
+
+(2) The department and its agents and employees.
+
+(3) County probation departments and their agents and employees.
+
+(4) Providers of involuntary outpatient treatment and their agents and employees.
+
+42c6409v
+
+(Dec. 20, 2011, P.L.446, No.111, eff. one year)
+
+42c6501h
